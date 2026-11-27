@@ -2454,3 +2454,39 @@ a.join-path:hover { border-color: var(--gold); background: var(--gold-dim); }
 @media (max-width: 600px) {
   .plan-item { grid-template-columns: 1fr; gap: 0.5rem; }
 }
+
+/* ---- Homepage: jump links under the hero ---- */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline);
+  max-width: 38rem;
+}
+.jump a {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.jump a:hover { color: var(--gold); }
+
+/* ---- Homepage: an old translation beside a Lectio edition ---- */
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.75rem; }
+@media (max-width: 700px) { .compare { grid-template-columns: 1fr; } }
+.compare figure { margin: 0; border: 1px solid var(--hairline); padding: 1.4rem 1.5rem; }
+.compare figcaption {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.9rem;
+}
+.compare .is-new figcaption { color: var(--gold); }
+.compare blockquote { margin: 0; font-family: var(--font-display); font-size: 1.12rem; line-height: 1.6; }

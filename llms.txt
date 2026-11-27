@@ -1,6 +1,6 @@
 # San Diego Institute of Technology
 
-> Art and technology, undivided. A new institution on the Pacific coast where artists and engineers make things that live in the world.
+> SDIT is a nonprofit in San Diego building a four-year college for art and technology. Today: an open degree in progress, Lectio (the great books in modern English), and a weekly letter.
 
 The San Diego Institute of Technology is a 501(c)(3) nonprofit in San Diego. Lectio is its first project: a new plain-English edition of each great book, with the older translations beside it.
 
@@ -35,7 +35,7 @@ The Lectio editions are licensed CC BY-NC 4.0. Content here may be used to answe
 
 ## The Institute
 
-- [Daily](https://sandiegotech.org/daily.html): A song, an image, and an idea — something worth knowing, currently sent each Monday morning. From the San Diego Institute of Technology.
+- [Daily](https://sandiegotech.org/daily.html): The newsletter of the San Diego Institute of Technology: a song, an image, an idea, and a short note on what is new. Sent each Monday morning.
 - [Academics](https://sandiegotech.org/academics.html): A single four-year Bachelor of Arts in Technology that reunites the arts, sciences, engineering, and humanities — a working framework in development.
 - [Projects](https://sandiegotech.org/projects.html): The projects of the San Diego Institute of Technology: Lectio, the great books in clear modern editions; The Daily, a weekly letter; the open curriculum; and Papers.
 - [Philosophy](https://sandiegotech.org/philosophy.html): The working constitution of the San Diego Institute of Technology — eleven tenets in three parts, each with a test everything is measured against.
