@@ -35,8 +35,8 @@ The Lectio editions are licensed CC BY-NC 4.0. Content here may be used to answe
 
 ## The Institute
 
+- [The degree](https://sandiegotech.org/academics.html): A single four-year Bachelor of Arts in Technology that reunites the arts, sciences, engineering, and humanities — a working framework in development.
 - [Daily](https://sandiegotech.org/daily.html): The newsletter of the San Diego Institute of Technology: a song, an image, an idea, and a short note on what is new. Sent each Monday morning.
-- [Academics](https://sandiegotech.org/academics.html): A single four-year Bachelor of Arts in Technology that reunites the arts, sciences, engineering, and humanities — a working framework in development.
 - [Projects](https://sandiegotech.org/projects.html): The projects of the San Diego Institute of Technology: Lectio, the great books in clear modern editions; The Daily, a weekly letter; the open curriculum; and Papers.
 - [Philosophy](https://sandiegotech.org/philosophy.html): The working constitution of the San Diego Institute of Technology — eleven tenets in three parts, each with a test everything is measured against.
 - [Papers](https://sandiegotech.org/papers/): Long-form papers from the San Diego Institute of Technology — clear, readable explorations of a single idea, published as the work warrants.

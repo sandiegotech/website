@@ -37,9 +37,9 @@
       <a href="/" class="wordmark"><img class="masthead-crest" src="/assets/sdit-shield-ink.png" alt="" width="19" height="23" /><span>San Diego Institute of Technology</span></a>
       <button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
       <nav class="toc" id="site-nav" aria-label="Site">
+        <a href="/academics.html">Degree</a>
+        <a href="/lectio/">Lectio</a>
         <a href="/daily.html">Daily</a>
-        <a href="/academics.html">Academics</a>
-        <a href="/projects.html" class="is-active">Projects</a>
         <a href="/events.html">Events</a>
         <a href="/philosophy.html">Philosophy</a>
         <a href="/apply.html" class="is-apply">Join</a>
@@ -49,74 +49,135 @@
 
   <main id="top">
 
-    <section class="charter charter--deep">
-      <div class="frame">
+    <section class="hero hero--short">
+      <img class="hero-art" src="/assets/visuals/melencolia.jpg" alt="" width="760" height="981" />
+      <div class="frame hero-inner">
         <p class="eyebrow rise">Projects · The work</p>
-        <h1 class="rise d1">What the Institute <em>makes</em>.</h1>
-        <p class="standfirst rise d2">The Institute builds things and puts them in public while they are being built. There are four today.</p>
+        <h1 class="rise d1">What the Institute <em>makes.</em></h1>
+        <p class="hero-standfirst rise d2">Four things, each unfinished and each in public. The Institute holds itself to the assignment it gives its students: make something that has never existed.</p>
+        <nav class="jump jump--light rise d3" aria-label="On this page">
+          <a href="#lectio">Lectio</a>
+          <a href="#daily">The Daily</a>
+          <a href="#curriculum">Curriculum</a>
+          <a href="#papers">Papers</a>
+        </nav>
+      </div>
+      <p class="hero-credit">Albrecht Dürer · Melencolia I · 1514 · A maker among her tools</p>
+    </section>
+
+    <!-- ============ LECTIO ============ -->
+    <section class="band-tint" id="lectio">
+      <div class="frame">
+        <p class="kicker">01 · Lectio · The first project</p>
+        <h2 class="band-title">The great books, in editions people can read.</h2>
+        <div class="lectio-grid">
+          <div class="feature-text">
+            <p class="lede">The great works are free and almost nobody reads them. The free copy of each is a translation a century or more old.</p>
+            <p>Lectio gives each book a new edition in plain current English, faithful to the original, and keeps the historical translations and the original language beside it.</p>
+            <dl class="stats">
+              <div><dd>17</dd><dt>Editions in beta</dt></div>
+              <div><dd>458</dd><dt>Pages of text online</dt></div>
+              <div><dd>Jan 4, 2027</dd><dt>One new book each Monday from</dt></div>
+            </dl>
+          </div>
+          <div class="compare compare--stack">
+            <figure>
+              <figcaption>Meditations · George Long · 1862</figcaption>
+              <blockquote>Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial.</blockquote>
+            </figure>
+            <figure class="is-new">
+              <figcaption>Meditations · Lectio Edition · 2026</figcaption>
+              <blockquote>Begin each morning by telling yourself: today I will meet people who are meddling, ungrateful, arrogant, dishonest, envious, and unsociable.</blockquote>
+            </figure>
+          </div>
+        </div>
+        <ul class="shelf shelf--8">
+          <li><a href="/lectio/meditations/"><img src="/lectio/meditations/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: meditations"></a></li>
+          <li><a href="/lectio/iliad/"><img src="/lectio/iliad/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: iliad"></a></li>
+          <li><a href="/lectio/odyssey/"><img src="/lectio/odyssey/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: odyssey"></a></li>
+          <li><a href="/lectio/republic/"><img src="/lectio/republic/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: republic"></a></li>
+          <li><a href="/lectio/aeneid/"><img src="/lectio/aeneid/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: aeneid"></a></li>
+          <li><a href="/lectio/divine-comedy/"><img src="/lectio/divine-comedy/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: divine comedy"></a></li>
+          <li><a href="/lectio/tao-te-ching/"><img src="/lectio/tao-te-ching/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: tao te ching"></a></li>
+          <li><a href="/lectio/hamlet/"><img src="/lectio/hamlet/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition: hamlet"></a></li>
+        </ul>
+        <nav class="ledger ledger--row" aria-label="Lectio">
+          <a href="/lectio/"><span class="l-name">Lectio</span><span class="l-meta">The project and the library →</span></a>
+          <a href="/lectio/mission/"><span class="l-name">The translation mission</span><span class="l-meta">How an edition is made →</span></a>
+          <a href="/lectio/#scholars"><span class="l-name">The Scholars</span><span class="l-meta">Join the readers' review →</span></a>
+        </nav>
       </div>
     </section>
 
-    <section class="wide" id="all">
-      <div class="frame">
-        <div class="cards cards--2">
-          <a class="card" href="/lectio/" id="lectio">
-            <span class="card-art card-art--book"><img src="/lectio/iliad/cover.jpg" alt="" loading="lazy" /></span>
-            <span class="card-kicker">Lectio · The first project</span>
-            <span class="card-title">The great books, in editions people can read.</span>
-            <span class="card-text">A new edition of each book in plain current English, with the older translations and the original beside it. Seventeen are in beta. The reading app is built and not yet released.</span>
-            <span class="card-more">The project and the library →</span>
-          </a>
-          <a class="card" href="/daily.html" id="daily">
-            <span class="card-art"><img src="/assets/visuals/great-wave.jpg" alt="" loading="lazy" /></span>
-            <span class="card-kicker">The Daily · A letter</span>
-            <span class="card-title">A song, an image, and an idea.</span>
-            <span class="card-text">One short letter on Monday mornings. It is also where new Lectio books and public sessions are announced first.</span>
-            <span class="card-more">Read it and subscribe →</span>
-          </a>
-          <a class="card" href="https://learn.sandiegotech.org" target="_blank" rel="noopener" id="curriculum">
-            <span class="card-art card-art--plate"><img src="/assets/visuals/plate-harmonic.svg" alt="" loading="lazy" /></span>
-            <span class="card-kicker">Curriculum · Open</span>
-            <span class="card-title">The degree, written in the open.</span>
-            <span class="card-text">The four-year curriculum is being written in public as a working draft. Anyone can read it and learn from it now.</span>
-            <span class="card-more">learn.sandiegotech.org →</span>
-          </a>
-          <a class="card" href="/papers/" id="papers">
-            <span class="card-art card-art--plate"><img src="/assets/visuals/plate-kepler.svg" alt="" loading="lazy" /></span>
-            <span class="card-kicker">Papers · At length</span>
-            <span class="card-title">Ideas and arguments, written out.</span>
-            <span class="card-text">Where an idea gets the room it needs: why the Institute began, and how to live and work in the age of artificial intelligence.</span>
-            <span class="card-more">Read them →</span>
-          </a>
+    <!-- ============ THE DAILY ============ -->
+    <section class="daily-band" id="daily">
+      <div class="frame daily-grid">
+        <div class="daily-text">
+          <p class="kicker">02 · The Daily · A letter</p>
+          <h2>A song, an image, and an idea.</h2>
+          <p class="lede">One short letter on Monday mornings. It is also where new Lectio books and public sessions are announced first.</p>
+          <p>The first letter carried this photograph. In 1857 no camera could hold the sea and the sky at once, so Le Gray printed two negatives as one image.</p>
+          <div class="hero-actions">
+            <a class="btn-solid" href="/daily.html#subscribe">Subscribe →</a>
+            <a class="btn-line" href="/daily.html">About the Daily</a>
+          </div>
         </div>
+        <figure class="daily-figure">
+          <img src="/assets/visuals/great-wave.jpg" alt="A wave breaking against the sea-wall at Sète in 1857." width="1280" height="1042" loading="lazy" />
+          <figcaption>No. 001 · Gustave Le Gray, The Great Wave, Sète, 1857</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CURRICULUM ============ -->
+    <section class="feature feature--plate" id="curriculum">
+      <div class="frame feature-grid">
+        <div class="feature-text">
+          <p class="kicker">03 · Curriculum · Open</p>
+          <h2>The degree, written in the open.</h2>
+          <p class="lede">The four-year curriculum is being written in public as a working draft. Anyone can read it and learn from it now.</p>
+          <dl class="stats">
+            <div><dd>44</dd><dt>Courses drafted</dt></div>
+            <div><dd>8</dd><dt>Semesters</dt></div>
+            <div><dd>120</dd><dt>Units</dt></div>
+          </dl>
+          <p>Every concept is taught as a thing before it is taught as a formula. This plate is one: a note and its overtone, added together.</p>
+          <nav class="ledger" aria-label="Curriculum">
+            <a href="https://learn.sandiegotech.org" target="_blank" rel="noopener"><span class="l-name">The open curriculum</span><span class="l-meta">learn.sandiegotech.org →</span></a>
+            <a href="/academics.html"><span class="l-name">The degree</span><span class="l-meta">What it is building toward →</span></a>
+          </nav>
+        </div>
+        <figure class="feature-art">
+          <img src="/assets/visuals/plate-harmonic.svg" alt="Diagram: a sine wave, its second harmonic, and their sum." width="1800" height="1200" loading="lazy" />
+          <figcaption>Plate 01, from the degree's teaching of calculus through sound.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ PAPERS ============ -->
+    <section class="feature feature--plate feature--flip is-tint" id="papers">
+      <div class="frame feature-grid">
+        <div class="feature-text">
+          <p class="kicker">04 · Papers · At length</p>
+          <h2>Ideas and arguments, written out.</h2>
+          <p class="lede">Papers are where an idea gets the room it needs.</p>
+          <ul class="tiles tiles--2 tiles--tight">
+            <li><span class="tile-n">I</span><h3><a href="/papers/why-the-institute-began.html">Why the Institute Began</a></h3><p>The end of industrial education, and what comes next.</p></li>
+            <li><span class="tile-n">II</span><h3><a href="/papers/living-in-the-age-of-ai.html">Living in the Age of AI</a></h3><p>What it means to live well. Evidence on meaning and flourishing.</p></li>
+          </ul>
+        </div>
+        <figure class="feature-art">
+          <img src="/assets/visuals/plate-kepler.svg" alt="Diagram: a planet's elliptical orbit divided into equal intervals of time." width="1800" height="1200" loading="lazy" />
+          <figcaption>Kepler spent years on the orbit of Mars before the ellipse fit. Some ideas need the room.</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="statement">
       <div class="frame">
         <p class="statement-line">Make something that has <em>never existed.</em></p>
-        <p class="statement-sub">The Institute holds itself to the assignment it gives its students. Each of these is unfinished and public.</p>
-      </div>
-    </section>
-
-    <section class="feature feature--wide">
-      <div class="frame feature-grid">
-        <div class="feature-text">
-          <p class="kicker">Lectio, in more depth</p>
-          <h2>Start with one book.</h2>
-          <p class="lede">The great works are free and almost nobody reads them. The free copy of each is a translation a century or more old.</p>
-          <p>Each Lectio edition has its own page, with how it begins, the choices it makes, and the record of how it was drafted and checked. The plan is about twenty books at launch, then one new book each Monday from January 4, 2027.</p>
-          <nav class="ledger" aria-label="Lectio">
-            <a href="/lectio/meditations/"><span class="l-name">Read Meditations</span><span class="l-meta">The whole text →</span></a>
-            <a href="/lectio/mission/"><span class="l-name">The translation mission</span><span class="l-meta">How an edition is made →</span></a>
-            <a href="/lectio/#scholars"><span class="l-name">The Scholars</span><span class="l-meta">Join the readers' review →</span></a>
-          </nav>
-        </div>
-        <ul class="shelf shelf--3">
-          <li><a href="/lectio/meditations/"><img src="/lectio/meditations/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition of Meditations"></a></li>
-          <li><a href="/lectio/divine-comedy/"><img src="/lectio/divine-comedy/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition of The Divine Comedy"></a></li>
-          <li><a href="/lectio/tao-te-ching/"><img src="/lectio/tao-te-ching/cover.jpg" width="582" height="900" loading="lazy" alt="Cover of the Lectio Edition of The Tao Te Ching"></a></li>
-        </ul>
+        <p class="statement-sub">New work is announced in the Daily first.</p>
+        <div class="hero-actions"><a class="btn-solid" href="/daily.html#subscribe">Subscribe to the Daily →</a></div>
       </div>
     </section>
 

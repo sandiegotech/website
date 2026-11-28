@@ -2799,3 +2799,22 @@ a.join-path:hover { border-color: var(--gold); background: var(--gold-dim); }
 .btn-ink { display: inline-block; font-family: var(--font-body); font-size: 0.95rem; letter-spacing: 0.02em; text-decoration: none; padding: 0.8rem 1.4rem; background: var(--ink); color: var(--paper); border: 1px solid var(--ink); transition: background 0.2s ease; }
 .btn-ink:hover { background: var(--marine); border-color: var(--marine); }
 .daily-grid .shelf--3 img { box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45); }
+
+/* ---- Projects page ---- */
+.hero--short .hero-inner { padding-top: clamp(4rem, 9vw, 7rem); padding-bottom: clamp(4rem, 8vw, 6rem); }
+.hero--short .hero-art { object-position: 50% 30%; filter: grayscale(0.2); }
+.hero--short::after { background: linear-gradient(90deg, rgba(16,28,44,0.95) 0%, rgba(16,28,44,0.86) 48%, rgba(16,28,44,0.5) 100%); }
+.jump--light { border-top-color: var(--warm-white-15); }
+.jump--light a { color: var(--warm-white-60); }
+.jump--light a:hover { color: var(--gold-bright); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1.5rem; margin: 2rem 0; border-top: 1px solid var(--gray-300); }
+.stats div { padding-top: 1.1rem; }
+.stats dd { margin: 0; font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.1; color: var(--ink); }
+.stats dt { margin-top: 0.4rem; font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.5; color: var(--muted); }
+.band-tint .shelf.shelf--8 { grid-template-columns: repeat(8, 1fr); gap: 1.1rem; }
+@media (max-width: 860px) { .band-tint .shelf.shelf--8 { grid-template-columns: repeat(4, 1fr); } }
+.daily-figure { margin: 0; }
+.daily-figure img { display: block; width: 100%; height: auto; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); }
+.daily-figure figcaption { margin-top: 0.9rem; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--warm-white-60); }
+.tiles--tight { margin-top: 1.5rem; }
+.statement .hero-actions { margin-top: 2rem; }
