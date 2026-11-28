@@ -2818,3 +2818,5 @@ a.join-path:hover { border-color: var(--gold); background: var(--gold-dim); }
 .daily-figure figcaption { margin-top: 0.9rem; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--warm-white-60); }
 .tiles--tight { margin-top: 1.5rem; }
 .statement .hero-actions { margin-top: 2rem; }
+.card-credit { margin-top: 0.7rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray-400); }
+.card-text strong { color: var(--ink); font-weight: 600; }
