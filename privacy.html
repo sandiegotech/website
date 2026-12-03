@@ -50,7 +50,7 @@
     <div class="page-header__inner">
       <span class="page-header__eyebrow">Legal</span>
       <h1 class="page-header__title">Privacy Policy</h1>
-      <p class="page-header__meta">San Diego Institute of Technology · Effective January 1, 2026</p>
+      <p class="page-header__meta">San Diego Institute of Technology · Effective December 3, 2026</p>
     </div>
   </header>
 
@@ -92,7 +92,7 @@
         <h3>Information collected automatically</h3>
         <ul>
           <li><strong>Usage data:</strong> We collect anonymized information about how visitors interact with the Site — pages visited, time spent, and referring URLs — to improve the experience.</li>
-          <li><strong>Analytics:</strong> We use no third-party analytics of any kind. If that ever changes, this policy will name the tool before it runs.</li>
+          <li><strong>Analytics:</strong> We use Cloudflare Web Analytics to count page views and measure how pages load. It is cookieless, it does not follow you across other sites, and Cloudflare states that it does not collect or use visitors' personal data.</li>
           <li><strong>Cookies:</strong> The Site uses essential cookies required for basic functionality. We do not use advertising or cross-site tracking cookies.</li>
           <li><strong>Log data:</strong> Our servers automatically record standard log data including IP addresses, browser type, and access times. Log data is retained for a limited period for security and diagnostic purposes.</li>
         </ul>
@@ -111,13 +111,13 @@
 
         <h2 id="cookies">Cookies and Analytics</h2>
         <p>The Site uses a small number of essential cookies that enable core functionality such as session management. These cookies do not track you across other websites.</p>
-        <p>We do not use advertising cookies, social media tracking pixels, or any technology designed to follow you across the web. The one measurement tool in use is cookieless and is described below.</p>
+        <p>We do not use advertising cookies, social media tracking pixels, or any technology designed to follow you across the web. The one measurement tool in use, Cloudflare Web Analytics, is cookieless and is described below.</p>
         <p>You may configure your browser to refuse cookies. Note that some Site features may not function correctly if cookies are disabled.</p>
 
         <h2 id="third-party-requests">What Your Browser Loads</h2>
-        <p>Everything this Site is built from — fonts, stylesheets, images, scripts — is served from our own infrastructure. We do not use a font service, a tag manager, an analytics script, or an advertising network, because a request to a third party is a record of your visit held by someone who made you no promises. Reading a page here tells no one but us.</p>
-        <p>Two things do reach outside, and we would rather name them than let you discover them:</p>
+        <p>Everything this Site is built from — fonts, stylesheets, images, and our own scripts — is served from our own infrastructure. We do not use a font service, a tag manager, or an advertising network, because a request to a third party is a record of your visit held by someone who made you no promises. Three things do reach outside, and we would rather name them than let you discover them:</p>
         <ul>
+          <li><strong>Cloudflare Web Analytics, on every page.</strong> The page loads a cookieless script from Cloudflare that reports the page view and how the page loaded. It sets no cookie and does not follow you onto other sites. Cloudflare states that Web Analytics does not collect or use visitors' personal data.</li>
           <li><strong>Buttondown, when you subscribe.</strong> The Daily&rsquo;s subscription form sends your email address to Buttondown, the service that delivers the letters. That is all it receives, and only when you submit the form — reading any page sends it nothing.</li>
           <li><strong>Zeffy, on one page only.</strong> The <a href="/support.html">support page</a> embeds a donation form from Zeffy, our payment processor. Opening that page loads Zeffy's script and iframe, and anything you enter there is handled by Zeffy under their privacy policy. No other page contacts them.</li>
         </ul>
@@ -197,5 +197,8 @@
       document.querySelector('.masthead .toc').classList.toggle('is-open');
     });
   </script>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1243dff8c6b949f390b5adbf673df3cb"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>

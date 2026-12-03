@@ -164,9 +164,14 @@ Resources:
   # ── Response headers ────────────────────────────────────────────────────────
   # A static site has little to exploit, but these are free and they close the
   # obvious gaps: protocol downgrade, MIME sniffing, and framing. The CSP is
-  # deliberately strict because the site loads nothing from anywhere else —
-  # fonts are self-hosted. The one exception is Zeffy on the support page, so
-  # its script, frame, and connections are named rather than allowing all.
+  # deliberately strict: fonts and our own scripts are self-hosted. Two
+  # origins are named rather than opened up. Zeffy is the donation form on
+  # the support page (script, frame, and connect). Cloudflare Web Analytics
+  # is the manual beacon on every page: script-src is the exact beacon URL,
+  # and connect-src is https://cloudflareinsights.com, which is where that
+  # snippet posts (automatic injection would post to this origin's
+  # /cdn-cgi/rum instead, already covered by 'self'). See
+  # https://developers.cloudflare.com/web-analytics/faq/
   SecurityHeaders:
     Type: AWS::CloudFront::ResponseHeadersPolicy
     Properties:
@@ -193,9 +198,9 @@ Resources:
               img-src 'self' data:;
               style-src 'self' 'unsafe-inline';
               font-src 'self';
-              script-src 'self' 'unsafe-inline' https://www.zeffy.com;
+              script-src 'self' 'unsafe-inline' https://www.zeffy.com https://static.cloudflareinsights.com/beacon.min.js;
               frame-src https://www.zeffy.com;
-              connect-src 'self' https://www.zeffy.com;
+              connect-src 'self' https://www.zeffy.com https://cloudflareinsights.com;
               form-action 'self' mailto: https://buttondown.com;
               base-uri 'self';
               object-src 'none'
