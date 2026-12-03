@@ -167,10 +167,13 @@ Resources:
   # deliberately strict: fonts and our own scripts are self-hosted. Two
   # origins are named rather than opened up. Zeffy is the donation form on
   # the support page (script, frame, and connect). Cloudflare Web Analytics
-  # is the manual beacon on every page: script-src is the exact beacon URL,
-  # and connect-src is https://cloudflareinsights.com, which is where that
-  # snippet posts (automatic injection would post to this origin's
-  # /cdn-cgi/rum instead, already covered by 'self'). See
+  # is the manual beacon on every page. Its data-cf-beacon JSON includes
+  # "version", which is what makes that script post to this origin's
+  # /cdn-cgi/rum ('self') instead of cloudflareinsights.com (that host 404s
+  # for this proxied zone). script-src is the exact beacon.min.js URL on
+  # purpose: Cloudflare also injects beacon.min.js/<version-hash>, and that
+  # path stays blocked so the two copies cannot both run. Do not widen
+  # script-src to the whole host without removing one of them. See
   # https://developers.cloudflare.com/web-analytics/faq/
   SecurityHeaders:
     Type: AWS::CloudFront::ResponseHeadersPolicy
