@@ -167,10 +167,13 @@ Resources:
   # deliberately strict: fonts and our own scripts are self-hosted. Two
   # origins are named rather than opened up. Zeffy is the donation form on
   # the support page (script, frame, and connect). Cloudflare Web Analytics
-  # is the manual beacon on every page: script-src is the exact beacon URL,
-  # and connect-src is https://cloudflareinsights.com, which is where that
-  # snippet posts (automatic injection would post to this origin's
-  # /cdn-cgi/rum instead, already covered by 'self'). See
+  # is injected by the proxy for real browsers, as
+  # beacon.min.js/<version-hash> on static.cloudflareinsights.com, and it
+  # reports to this origin's /cdn-cgi/rum ('self'). The host has to be
+  # allowed, not the bare beacon.min.js path: the hash is not that path,
+  # and it changes. Do not also embed the manual snippet. It runs first,
+  # takes the single beacon slot, and its report to cloudflareinsights.com
+  # is rejected on this proxied zone. See
   # https://developers.cloudflare.com/web-analytics/faq/
   SecurityHeaders:
     Type: AWS::CloudFront::ResponseHeadersPolicy
@@ -198,9 +201,9 @@ Resources:
               img-src 'self' data:;
               style-src 'self' 'unsafe-inline';
               font-src 'self';
-              script-src 'self' 'unsafe-inline' https://www.zeffy.com https://static.cloudflareinsights.com/beacon.min.js;
+              script-src 'self' 'unsafe-inline' https://www.zeffy.com https://static.cloudflareinsights.com;
               frame-src https://www.zeffy.com;
-              connect-src 'self' https://www.zeffy.com https://cloudflareinsights.com;
+              connect-src 'self' https://www.zeffy.com;
               form-action 'self' mailto: https://buttondown.com;
               base-uri 'self';
               object-src 'none'
