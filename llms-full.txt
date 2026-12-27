@@ -339,6 +339,15 @@ Marcus Aurelius
 
 The private notebook of a Roman emperor. Marcus Aurelius wrote it in Greek, at night and on campaign, to remind himself how to live: with reason, with justice, and without fear of death. He did not mean anyone to read it.
 
+**Marcus to Himself** · Audiobook · 4 hr 54 min  
+A re-creation of Marcus Aurelius speaking to himself in English.
+
+[Listen to the recording](https://books.sandiegotech.org/meditations/#listen)
+
+[Read along in Book I](https://books.sandiegotech.org/meditations/book-1/#listen)
+
+[How we re-created the voice](https://books.sandiegotech.org/meditations/#voice)
+
 ## A man talking to himself should sound like one.
 
 Most readers meet Marcus in George Long's translation of 1862. It is accurate and it is stiff. "Begin the morning by saying to thyself" is not how anyone speaks to himself, and the book is nothing but a man speaking to himself.
@@ -383,6 +392,50 @@ All 12 books, free, one page each. It is the same text the app reads, and it is 
 10. [Book X](https://sandiegotech.org/meditations/book-10/)
 11. [Book XI](https://sandiegotech.org/meditations/book-11/)
 12. [Book XII](https://sandiegotech.org/meditations/book-12/)
+
+## How should Marcus sound?
+
+“Put your books aside.” It is an odd order to hear in the middle of a book. Listen for whom Marcus is interrupting. He has caught himself reaching for another book when he already knows what he needs to do.
+
+That turn in [Book II, 2](https://books.sandiegotech.org/meditations/book-2/#seg-0002) gave us the direction for *Marcus to Himself*. We wanted the calm of a practiced speaker and the intimacy of a man who can hear his own excuses. This is a historically informed re-creation of how Marcus might have sounded speaking English to himself. We used AI to give voice to the Lectio translation. No recording of Marcus survives.
+
+### What his teacher heard
+
+Fronto, who taught Marcus Latin rhetoric, had heard him speak in public. In [a letter to the emperor, I.2, §4](https://scholarly.romanletters.org/letters/fronto/fronto.ad.ant.imp.i.2/), he describes how eagerly the Senate and the Roman people listened and counts Marcus’s voice among his charms. It is affectionate praise. It gives us a reason to try warmth, but it cannot tell us how high or low his voice was.
+
+Another passage looks more promising than it is. In [Fronto’s *On Eloquence*](https://latin.packhum.org/loc/1248/4/3), a list of ways to describe speech precedes *tua vox*, “your voice.” The text breaks off there. We cannot safely take that whole list as a description of Marcus.
+
+### How Marcus wanted to speak
+
+In [VIII.30](https://books.sandiegotech.org/meditations/book-8/#seg-0032), Marcus reminds himself to speak plainly even in the Senate. In [VI.26](https://books.sandiegotech.org/meditations/book-6/#seg-0026), he imagines spelling out his name one letter at a time while someone else grows angry. His task is to keep going calmly. These are instructions he gave himself. They tell us what he was practicing.
+
+We tried a low, weary voice for a commander on campaign. But [the private purpose of the *Meditations*](https://plato.stanford.edu/entries/marcus-aurelius/) suggested a quieter reading. The morning in the first line is when Marcus means to use the exercise. We do not know what time he wrote it or how tired he felt.
+
+### Why an Italian accent in English?
+
+Marcus wrote these reflections in Greek and studied rhetoric in Latin. [A. S. L. Farquharson’s introduction](https://en.wikisource.org/wiki/The_Meditations_of_the_Emperor_Marcus_Antoninus/Introduction) describes his education in both languages. There is no historical English accent we can assign to him.
+
+We asked the model for English with a present-day Roman Italian accent. Listen for steady vowels, consonants formed near the teeth and a light roll of the *r*. [Linguists Ranjan Sen and Nicholas Zair](https://eprints.whiterose.ac.uk/id/eprint/173069/) trace changes in Latin *r*, including evidence for trilling. Their research cannot tell us how Marcus would say an English word like “grateful.” The modern Italian accent, age and pitch are our casting choices.
+
+### Twelve auditions, one passage
+
+To compare candidates, we kept the words fixed. Each voice read the first three sentences of Book II, ending at “fragment of the divine.” We listened for the shift from listing other people’s faults to recognizing a kinship with them. A voice that sounded splendid delivering the list could still sound implausible making that admission to itself.
+
+We tried nine voices in Voice Design v4, then three in Voice Design v3. We chose the first of the final three. We used 68% guidance, which controls how closely the model follows the written direction. We designed the voice from words, without cloning a speaker.
+
+Read the exact voice direction
+
+Native Italian male, 52, speaking English with a noticeable Italian accent from Rome. Gently trilled R, clear pure vowels, crisp dental consonants. An educated and articulate speaker. Quiet, natural, warm, mid-pitched, unhurried and self-reflective. Talking to himself with tenderness and precise, matter-of-fact reasoning. Pristine dry studio recording.
+
+### From three reflections to twelve books
+
+We tested the voice on the first three reflections of Book II. In that trial we added a direction for an Italian accent. For the complete reading we used the same designed voice throughout and let the accent come from the voice itself. You can hear how the delivery changes between the names Marcus recalls in [Book I](https://books.sandiegotech.org/meditations/book-1/#listen) and the short orders he gives himself in [Book II](https://books.sandiegotech.org/meditations/book-2/#listen).
+
+We divided the Lectio translation into twelve recordings, with a one-second break between paragraphs. We kept the original pace, adjusted the volume of each book and added no music. We restored a clipped final word in Book VII, paragraph 27, and recorded Book XII, paragraph 12, again after the voice skipped a phrase. We used speech recognition to match the spoken words to all 517 paragraphs. Those timings let you follow the text and return to an individual passage.
+
+[Listen to the recording ↑](https://books.sandiegotech.org/meditations/#listen)
+
+**Production credit.** Lectio Edition, *Meditations*, Books I–XII. Voice design by Lectio using ElevenLabs Voice Design v3. Speech generated with Eleven v3.
 
 ## What this edition decided.
 
@@ -484,10 +537,10 @@ Cite this edition: Marcus Aurelius. Meditations. Lectio Edition. San Diego Insti
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/meditations/meditations.epub) 231 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/meditations/meditations.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/meditations/meditations.txt) 229 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/meditations/meditations.md) 229 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/meditations-5ecdbf8a63ef.zip) 587 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/meditations-73bee31c5eda.zip) 1.4 MB
 - [This edition's record as data](https://sandiegotech.org/meditations/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/meditations/fixes.json)
 
@@ -709,10 +762,10 @@ Cite this edition: Homer. The Iliad. Lectio Edition. San Diego Institute of Tech
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/iliad/iliad.epub) 400 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/iliad/iliad.epub) 1.2 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/iliad/iliad.txt) 784 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/iliad/iliad.md) 784 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/iliad-abf7887db8e0.zip) 1.2 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/iliad-b9102f686434.zip) 2.0 MB
 - [This edition's record as data](https://sandiegotech.org/iliad/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/iliad/fixes.json)
 
@@ -915,10 +968,10 @@ Cite this edition: Homer. The Odyssey. Lectio Edition. San Diego Institute of Te
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/odyssey/odyssey.epub) 354 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/odyssey/odyssey.epub) 1.2 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/odyssey/odyssey.txt) 616 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/odyssey/odyssey.md) 616 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/odyssey-689564242a40.zip) 668 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/odyssey-7029dba71163.zip) 1.5 MB
 - [This edition's record as data](https://sandiegotech.org/odyssey/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/odyssey/fixes.json)
 
@@ -1117,10 +1170,10 @@ Cite this edition: Plato. The Republic. Lectio Edition. San Diego Institute of T
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/republic/republic.epub) 719 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/republic/republic.epub) 1.2 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/republic/republic.txt) 604 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/republic/republic.md) 604 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/republic-cd431157800c.zip) 1.2 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/republic-0a6d8659505e.zip) 1.7 MB
 - [This edition's record as data](https://sandiegotech.org/republic/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/republic/fixes.json)
 
@@ -1319,10 +1372,10 @@ Cite this edition: Virgil. The Aeneid. Lectio Edition. San Diego Institute of Te
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/aeneid/aeneid.epub) 598 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/aeneid/aeneid.epub) 1.2 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/aeneid/aeneid.txt) 530 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/aeneid/aeneid.md) 530 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/aeneid-187e2a29be03.zip) 893 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/aeneid-4e7ddbae8a8b.zip) 1.5 MB
 - [This edition's record as data](https://sandiegotech.org/aeneid/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/aeneid/fixes.json)
 
@@ -1544,10 +1597,10 @@ Cite this edition: Niccolò Machiavelli. The Prince. Lectio Edition. San Diego I
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/the-prince/the-prince.epub) 253 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/the-prince/the-prince.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/the-prince/the-prince.txt) 160 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/the-prince/the-prince.md) 160 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/the-prince-4010344d955f.zip) 340 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/the-prince-64c5d79c9e36.zip) 1.2 MB
 - [This edition's record as data](https://sandiegotech.org/the-prince/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/the-prince/fixes.json)
 
@@ -1766,10 +1819,10 @@ Cite this edition: Confucius. The Analects. Lectio Edition. San Diego Institute 
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/analects/analects.epub) 185 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/analects/analects.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/analects/analects.txt) 124 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/analects/analects.md) 124 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/analects-12224d43fda6.zip) 266 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/analects-497a9cfb5265.zip) 1.2 MB
 - [This edition's record as data](https://sandiegotech.org/analects/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/analects/fixes.json)
 
@@ -2056,10 +2109,10 @@ Cite this edition: Laozi. The Tao Te Ching. Lectio Edition. San Diego Institute 
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/tao-te-ching/tao-te-ching.epub) 114 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/tao-te-ching/tao-te-ching.epub) 1.0 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/tao-te-ching/tao-te-ching.txt) 47 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/tao-te-ching/tao-te-ching.md) 47 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/tao-te-ching-278377371fac.zip) 160 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/tao-te-ching-11f30f0fd860.zip) 1.1 MB
 - [This edition's record as data](https://sandiegotech.org/tao-te-ching/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/tao-te-ching/fixes.json)
 
@@ -2273,10 +2326,10 @@ Cite this edition: The Dhammapada. Lectio Edition. San Diego Institute of Techno
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/dhammapada/dhammapada.epub) 119 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/dhammapada/dhammapada.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/dhammapada/dhammapada.txt) 66 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/dhammapada/dhammapada.md) 66 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/dhammapada-4bbb620a57e6.zip) 167 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/dhammapada-671536a76578.zip) 1.1 MB
 - [This edition's record as data](https://sandiegotech.org/dhammapada/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/dhammapada/fixes.json)
 
@@ -2476,10 +2529,10 @@ Cite this edition: The Bhagavad Gita. Lectio Edition. San Diego Institute of Tec
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.epub) 128 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.txt) 110 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.md) 110 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/bhagavad-gita-8499ee29b21d.zip) 198 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/bhagavad-gita-7738bb430192.zip) 1.2 MB
 - [This edition's record as data](https://sandiegotech.org/bhagavad-gita/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/bhagavad-gita/fixes.json)
 
@@ -2676,10 +2729,10 @@ Cite this edition: The Epic of Gilgamesh. Lectio Edition. San Diego Institute of
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/gilgamesh/gilgamesh.epub) 172 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/gilgamesh/gilgamesh.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/gilgamesh/gilgamesh.txt) 79 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/gilgamesh/gilgamesh.md) 79 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/gilgamesh-9d9de96d5108.zip) 186 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/gilgamesh-d3b097a6d7e5.zip) 1.1 MB
 - [This edition's record as data](https://sandiegotech.org/gilgamesh/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/gilgamesh/fixes.json)
 
@@ -2886,10 +2939,10 @@ Cite this edition: Aristotle. Nicomachean Ethics. Lectio Edition. San Diego Inst
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.epub) 626 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.epub) 1.2 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.txt) 408 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.md) 408 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/nicomachean-ethics-6ab37502dc8e.zip) 844 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/nicomachean-ethics-859300acac94.zip) 1.4 MB
 - [This edition's record as data](https://sandiegotech.org/nicomachean-ethics/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/nicomachean-ethics/fixes.json)
 
@@ -3094,10 +3147,10 @@ Cite this edition: Saint Augustine. Confessions. Lectio Edition. San Diego Insti
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/confessions/confessions.epub) 398 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/confessions/confessions.epub) 1.3 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/confessions/confessions.txt) 606 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/confessions/confessions.md) 606 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/confessions-488293137c31.zip) 662 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/confessions-86d9dac7deb4.zip) 1.5 MB
 - [This edition's record as data](https://sandiegotech.org/confessions/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/confessions/fixes.json)
 
@@ -3418,10 +3471,10 @@ Cite this edition: Dante Alighieri. The Divine Comedy. Lectio Edition. San Diego
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/divine-comedy/divine-comedy.epub) 425 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/divine-comedy/divine-comedy.epub) 1.3 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/divine-comedy/divine-comedy.txt) 611 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/divine-comedy/divine-comedy.md) 630 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/divine-comedy-859979a00bcd.zip) 923 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/divine-comedy-96cbd0a09005.zip) 1.8 MB
 - [This edition's record as data](https://sandiegotech.org/divine-comedy/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/divine-comedy/fixes.json)
 
@@ -3666,10 +3719,10 @@ Cite this edition: William Shakespeare. Hamlet. Lectio Edition. San Diego Instit
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/hamlet/hamlet.epub) 128 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/hamlet/hamlet.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/hamlet/hamlet.txt) 178 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/hamlet/hamlet.md) 185 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/hamlet-d02570ffd644.zip) 307 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/hamlet-b955b7079792.zip) 1.2 MB
 - [This edition's record as data](https://sandiegotech.org/hamlet/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/hamlet/fixes.json)
 
@@ -3880,10 +3933,10 @@ Cite this edition: The Gospel of Mark. Lectio Edition. San Diego Institute of Te
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/mark/mark.epub) 74 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/mark/mark.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/mark/mark.txt) 74 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/mark/mark.md) 74 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/mark-eb57e6dfd1a8.zip) 107 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/mark-9c3d85ab50a3.zip) 1.1 MB
 - [This edition's record as data](https://sandiegotech.org/mark/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/mark/fixes.json)
 
@@ -4125,10 +4178,10 @@ Cite this edition: Genesis. Lectio Edition. San Diego Institute of Technology, 2
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/genesis/genesis.epub) 125 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/genesis/genesis.epub) 1.0 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/genesis/genesis.txt) 191 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/genesis/genesis.md) 191 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/genesis-f1e80ad514c1.zip) 191 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/genesis-ecc25291e7ec.zip) 1.1 MB
 - [This edition's record as data](https://sandiegotech.org/genesis/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/genesis/fixes.json)
 
@@ -4330,10 +4383,10 @@ Cite this edition: Plato. Apology, Crito & Phaedo. Lectio Edition. San Diego Ins
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.epub) 170 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.txt) 241 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.md) 241 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/apology-crito-phaedo-0302c7e10203.zip) 289 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/apology-crito-phaedo-2bda102f475f.zip) 1.2 MB
 - [This edition's record as data](https://sandiegotech.org/apology-crito-phaedo/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/apology-crito-phaedo/fixes.json)
 
@@ -4549,10 +4602,10 @@ Cite this edition: Sun Tzu. The Art of War. Lectio Edition. San Diego Institute 
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/the-art-of-war/the-art-of-war.epub) 95 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/the-art-of-war/the-art-of-war.epub) 1.0 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/the-art-of-war/the-art-of-war.txt) 46 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/the-art-of-war/the-art-of-war.md) 46 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/the-art-of-war-76a1a3390e19.zip) 138 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/the-art-of-war-73471cfe22da.zip) 1.1 MB
 - [This edition's record as data](https://sandiegotech.org/the-art-of-war/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/the-art-of-war/fixes.json)
 
@@ -4757,10 +4810,10 @@ Cite this edition: Epictetus. The Golden Sayings. Lectio Edition. San Diego Inst
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/golden-sayings/golden-sayings.epub) 128 KB
+- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/golden-sayings/golden-sayings.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/golden-sayings/golden-sayings.txt) 123 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/golden-sayings/golden-sayings.md) 123 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/golden-sayings-13588043d4ed.zip) 191 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/golden-sayings-0b6ad803a5fb.zip) 1.2 MB
 - [This edition's record as data](https://sandiegotech.org/golden-sayings/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/golden-sayings/fixes.json)
 
