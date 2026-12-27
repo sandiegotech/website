@@ -378,20 +378,20 @@ The first 225 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 12 books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/meditations/book-1/)
+[Start at Book I](https://books.sandiegotech.org/meditations/book-1/)
 
-1. [Book I](https://sandiegotech.org/meditations/book-1/)
-2. [Book II](https://sandiegotech.org/meditations/book-2/)
-3. [Book III](https://sandiegotech.org/meditations/book-3/)
-4. [Book IV](https://sandiegotech.org/meditations/book-4/)
-5. [Book V](https://sandiegotech.org/meditations/book-5/)
-6. [Book VI](https://sandiegotech.org/meditations/book-6/)
-7. [Book VII](https://sandiegotech.org/meditations/book-7/)
-8. [Book VIII](https://sandiegotech.org/meditations/book-8/)
-9. [Book IX](https://sandiegotech.org/meditations/book-9/)
-10. [Book X](https://sandiegotech.org/meditations/book-10/)
-11. [Book XI](https://sandiegotech.org/meditations/book-11/)
-12. [Book XII](https://sandiegotech.org/meditations/book-12/)
+1. [Book I](https://books.sandiegotech.org/meditations/book-1/)
+2. [Book II](https://books.sandiegotech.org/meditations/book-2/)
+3. [Book III](https://books.sandiegotech.org/meditations/book-3/)
+4. [Book IV](https://books.sandiegotech.org/meditations/book-4/)
+5. [Book V](https://books.sandiegotech.org/meditations/book-5/)
+6. [Book VI](https://books.sandiegotech.org/meditations/book-6/)
+7. [Book VII](https://books.sandiegotech.org/meditations/book-7/)
+8. [Book VIII](https://books.sandiegotech.org/meditations/book-8/)
+9. [Book IX](https://books.sandiegotech.org/meditations/book-9/)
+10. [Book X](https://books.sandiegotech.org/meditations/book-10/)
+11. [Book XI](https://books.sandiegotech.org/meditations/book-11/)
+12. [Book XII](https://books.sandiegotech.org/meditations/book-12/)
 
 ## How should Marcus sound?
 
@@ -450,7 +450,7 @@ The review of November 2026 set these rules for the whole work and applied them.
 
 ### Where it differs from the older translations
 
-The edition records 3 divergences: places where it departs from the older English, each with its reason. These are all of them, with 1 correction from the review added. [The full record is on the translation page](https://sandiegotech.org/meditations/translation/#differences), and in the app one tap from the text.
+The edition records 3 divergences: places where it departs from the older English, each with its reason. These are all of them, with 1 correction from the review added. [The full record is on the translation page](https://books.sandiegotech.org/meditations/translation/#differences), and in the app one tap from the text.
 
 ### Τὰ εἰς ἑαυτόν
 
@@ -502,7 +502,7 @@ The Lectio Edition is what opens by default. Three other editions of Meditations
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/meditations/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/meditations/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -537,12 +537,12 @@ Cite this edition: Marcus Aurelius. Meditations. Lectio Edition. San Diego Insti
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/meditations/meditations.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/meditations/meditations.txt) 229 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/meditations/meditations.md) 229 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/meditations-ba7870f01139.zip) 1.4 MB
-- [This edition's record as data](https://sandiegotech.org/meditations/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/meditations/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/meditations/meditations.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/meditations/meditations.txt) 229 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/meditations/meditations.md) 229 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/meditations-ba7870f01139.zip) 1.4 MB
+- [This edition's record as data](https://books.sandiegotech.org/meditations/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/meditations/fixes.json)
 
 ## A PDF exists. A printed book does not yet.
 
@@ -552,9 +552,9 @@ The book is set from the same bundle the app reads, so the page and the screen c
 
 Meditations is the first book Lectio has set for print: 5.5 by 8.5 inches, the app's serif, the translation notes at the back. One proof exists. Only a release is printed. The readers' review and the editor's read come first. Then the editor reads the proof on paper and signs it.
 
-[The shelf](https://sandiegotech.org/)[The Iliad](https://sandiegotech.org/iliad/)
+[The shelf](https://books.sandiegotech.org/)[The Iliad](https://books.sandiegotech.org/iliad/)
 
-Read next: [Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/), [The Republic](https://sandiegotech.org/republic/), [The Tao Te Ching](https://sandiegotech.org/tao-te-ching/)
+Read next: [Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/), [The Republic](https://books.sandiegotech.org/republic/), [The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/)
 
 ---
 
@@ -597,32 +597,32 @@ The first 161 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 24 books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/iliad/book-1/)
+[Start at Book I](https://books.sandiegotech.org/iliad/book-1/)
 
-1. [Book I](https://sandiegotech.org/iliad/book-1/) The Quarrel
-2. [Book II](https://sandiegotech.org/iliad/book-2/) The Dream and the Ships
-3. [Book III](https://sandiegotech.org/iliad/book-3/) The Duel for Helen
-4. [Book IV](https://sandiegotech.org/iliad/book-4/) The Broken Truce
-5. [Book V](https://sandiegotech.org/iliad/book-5/) The Day of Diomedes
-6. [Book VI](https://sandiegotech.org/iliad/book-6/) Hector and Andromache
-7. [Book VII](https://sandiegotech.org/iliad/book-7/) The Duel of Hector and Ajax
-8. [Book VIII](https://sandiegotech.org/iliad/book-8/) The Tide of Battle Turns
-9. [Book IX](https://sandiegotech.org/iliad/book-9/) The Embassy to Achilles
-10. [Book X](https://sandiegotech.org/iliad/book-10/) The Night Raid
-11. [Book XI](https://sandiegotech.org/iliad/book-11/) The Day of Agamemnon
-12. [Book XII](https://sandiegotech.org/iliad/book-12/) The Storming of the Wall
-13. [Book XIII](https://sandiegotech.org/iliad/book-13/) Poseidon at the Ships
-14. [Book XIV](https://sandiegotech.org/iliad/book-14/) The Deception of Zeus
-15. [Book XV](https://sandiegotech.org/iliad/book-15/) The Battle at the Ships
-16. [Book XVI](https://sandiegotech.org/iliad/book-16/) The Death of Patroclus
-17. [Book XVII](https://sandiegotech.org/iliad/book-17/) The Fight over Patroclus
-18. [Book XVIII](https://sandiegotech.org/iliad/book-18/) The Shield of Achilles
-19. [Book XIX](https://sandiegotech.org/iliad/book-19/) The Rage Laid Down
-20. [Book XX](https://sandiegotech.org/iliad/book-20/) The Gods Go to War
-21. [Book XXI](https://sandiegotech.org/iliad/book-21/) The Battle at the River
-22. [Book XXII](https://sandiegotech.org/iliad/book-22/) The Death of Hector
-23. [Book XXIII](https://sandiegotech.org/iliad/book-23/) The Funeral Games for Patroclus
-24. [Book XXIV](https://sandiegotech.org/iliad/book-24/) The Ransom of Hector
+1. [Book I](https://books.sandiegotech.org/iliad/book-1/) The Quarrel
+2. [Book II](https://books.sandiegotech.org/iliad/book-2/) The Dream and the Ships
+3. [Book III](https://books.sandiegotech.org/iliad/book-3/) The Duel for Helen
+4. [Book IV](https://books.sandiegotech.org/iliad/book-4/) The Broken Truce
+5. [Book V](https://books.sandiegotech.org/iliad/book-5/) The Day of Diomedes
+6. [Book VI](https://books.sandiegotech.org/iliad/book-6/) Hector and Andromache
+7. [Book VII](https://books.sandiegotech.org/iliad/book-7/) The Duel of Hector and Ajax
+8. [Book VIII](https://books.sandiegotech.org/iliad/book-8/) The Tide of Battle Turns
+9. [Book IX](https://books.sandiegotech.org/iliad/book-9/) The Embassy to Achilles
+10. [Book X](https://books.sandiegotech.org/iliad/book-10/) The Night Raid
+11. [Book XI](https://books.sandiegotech.org/iliad/book-11/) The Day of Agamemnon
+12. [Book XII](https://books.sandiegotech.org/iliad/book-12/) The Storming of the Wall
+13. [Book XIII](https://books.sandiegotech.org/iliad/book-13/) Poseidon at the Ships
+14. [Book XIV](https://books.sandiegotech.org/iliad/book-14/) The Deception of Zeus
+15. [Book XV](https://books.sandiegotech.org/iliad/book-15/) The Battle at the Ships
+16. [Book XVI](https://books.sandiegotech.org/iliad/book-16/) The Death of Patroclus
+17. [Book XVII](https://books.sandiegotech.org/iliad/book-17/) The Fight over Patroclus
+18. [Book XVIII](https://books.sandiegotech.org/iliad/book-18/) The Shield of Achilles
+19. [Book XIX](https://books.sandiegotech.org/iliad/book-19/) The Rage Laid Down
+20. [Book XX](https://books.sandiegotech.org/iliad/book-20/) The Gods Go to War
+21. [Book XXI](https://books.sandiegotech.org/iliad/book-21/) The Battle at the River
+22. [Book XXII](https://books.sandiegotech.org/iliad/book-22/) The Death of Hector
+23. [Book XXIII](https://books.sandiegotech.org/iliad/book-23/) The Funeral Games for Patroclus
+24. [Book XXIV](https://books.sandiegotech.org/iliad/book-24/) The Ransom of Hector
 
 ## What this edition decided.
 
@@ -638,7 +638,7 @@ These are the rules the review settled for the whole poem.
 
 ### Where it differs from the older translations
 
-The edition records 73 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/iliad/translation/#differences), and in the app one tap from the text.
+The edition records 73 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/iliad/translation/#differences), and in the app one tap from the text.
 
 ### μῆνις (*menis*)
 
@@ -721,7 +721,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/iliad/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/iliad/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -762,20 +762,20 @@ Cite this edition: Homer. The Iliad. Lectio Edition. San Diego Institute of Tech
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/iliad/iliad.epub) 1.2 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/iliad/iliad.txt) 784 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/iliad/iliad.md) 784 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/iliad-b9102f686434.zip) 2.0 MB
-- [This edition's record as data](https://sandiegotech.org/iliad/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/iliad/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/iliad/iliad.epub) 1.2 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/iliad/iliad.txt) 784 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/iliad/iliad.md) 784 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/iliad-b9102f686434.zip) 2.0 MB
+- [This edition's record as data](https://books.sandiegotech.org/iliad/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/iliad/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[Meditations](https://sandiegotech.org/meditations/)[The Odyssey](https://sandiegotech.org/odyssey/)
+[Meditations](https://books.sandiegotech.org/meditations/)[The Odyssey](https://books.sandiegotech.org/odyssey/)
 
-Read next: [The Odyssey](https://sandiegotech.org/odyssey/), [The Aeneid](https://sandiegotech.org/aeneid/), [The Epic of Gilgamesh](https://sandiegotech.org/gilgamesh/)
+Read next: [The Odyssey](https://books.sandiegotech.org/odyssey/), [The Aeneid](https://books.sandiegotech.org/aeneid/), [The Epic of Gilgamesh](https://books.sandiegotech.org/gilgamesh/)
 
 ---
 
@@ -816,32 +816,32 @@ The first 227 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 24 books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/odyssey/book-1/)
+[Start at Book I](https://books.sandiegotech.org/odyssey/book-1/)
 
-1. [Book I](https://sandiegotech.org/odyssey/book-1/) Athena Visits Ithaca
-2. [Book II](https://sandiegotech.org/odyssey/book-2/) Telemachus Calls the Assembly
-3. [Book III](https://sandiegotech.org/odyssey/book-3/) Nestor at Pylos
-4. [Book IV](https://sandiegotech.org/odyssey/book-4/) Menelaus and Helen at Sparta
-5. [Book V](https://sandiegotech.org/odyssey/book-5/) Calypso, and the Raft
-6. [Book VI](https://sandiegotech.org/odyssey/book-6/) Nausicaa
-7. [Book VII](https://sandiegotech.org/odyssey/book-7/) The Palace of Alcinous
-8. [Book VIII](https://sandiegotech.org/odyssey/book-8/) The Games of the Phaeacians
-9. [Book IX](https://sandiegotech.org/odyssey/book-9/) The Cicones, the Lotus-Eaters, and the Cyclops
-10. [Book X](https://sandiegotech.org/odyssey/book-10/) Aeolus, the Laestrygonians, and Circe
-11. [Book XI](https://sandiegotech.org/odyssey/book-11/) The Land of the Dead
-12. [Book XII](https://sandiegotech.org/odyssey/book-12/) The Sirens, Scylla and Charybdis, and the Cattle of the Sun
-13. [Book XIII](https://sandiegotech.org/odyssey/book-13/) The Return to Ithaca
-14. [Book XIV](https://sandiegotech.org/odyssey/book-14/) In the Hut of Eumaeus
-15. [Book XV](https://sandiegotech.org/odyssey/book-15/) Telemachus Sails Home
-16. [Book XVI](https://sandiegotech.org/odyssey/book-16/) Father and Son
-17. [Book XVII](https://sandiegotech.org/odyssey/book-17/) The Beggar at His Own Door
-18. [Book XVIII](https://sandiegotech.org/odyssey/book-18/) The Beggars’ Fight
-19. [Book XIX](https://sandiegotech.org/odyssey/book-19/) By the Fire, and the Scar
-20. [Book XX](https://sandiegotech.org/odyssey/book-20/) The Last Night Before the Reckoning
-21. [Book XXI](https://sandiegotech.org/odyssey/book-21/) The Contest of the Bow
-22. [Book XXII](https://sandiegotech.org/odyssey/book-22/) The Killing of the Suitors
-23. [Book XXIII](https://sandiegotech.org/odyssey/book-23/) The Sign of the Bed
-24. [Book XXIV](https://sandiegotech.org/odyssey/book-24/) Peace in Ithaca
+1. [Book I](https://books.sandiegotech.org/odyssey/book-1/) Athena Visits Ithaca
+2. [Book II](https://books.sandiegotech.org/odyssey/book-2/) Telemachus Calls the Assembly
+3. [Book III](https://books.sandiegotech.org/odyssey/book-3/) Nestor at Pylos
+4. [Book IV](https://books.sandiegotech.org/odyssey/book-4/) Menelaus and Helen at Sparta
+5. [Book V](https://books.sandiegotech.org/odyssey/book-5/) Calypso, and the Raft
+6. [Book VI](https://books.sandiegotech.org/odyssey/book-6/) Nausicaa
+7. [Book VII](https://books.sandiegotech.org/odyssey/book-7/) The Palace of Alcinous
+8. [Book VIII](https://books.sandiegotech.org/odyssey/book-8/) The Games of the Phaeacians
+9. [Book IX](https://books.sandiegotech.org/odyssey/book-9/) The Cicones, the Lotus-Eaters, and the Cyclops
+10. [Book X](https://books.sandiegotech.org/odyssey/book-10/) Aeolus, the Laestrygonians, and Circe
+11. [Book XI](https://books.sandiegotech.org/odyssey/book-11/) The Land of the Dead
+12. [Book XII](https://books.sandiegotech.org/odyssey/book-12/) The Sirens, Scylla and Charybdis, and the Cattle of the Sun
+13. [Book XIII](https://books.sandiegotech.org/odyssey/book-13/) The Return to Ithaca
+14. [Book XIV](https://books.sandiegotech.org/odyssey/book-14/) In the Hut of Eumaeus
+15. [Book XV](https://books.sandiegotech.org/odyssey/book-15/) Telemachus Sails Home
+16. [Book XVI](https://books.sandiegotech.org/odyssey/book-16/) Father and Son
+17. [Book XVII](https://books.sandiegotech.org/odyssey/book-17/) The Beggar at His Own Door
+18. [Book XVIII](https://books.sandiegotech.org/odyssey/book-18/) The Beggars’ Fight
+19. [Book XIX](https://books.sandiegotech.org/odyssey/book-19/) By the Fire, and the Scar
+20. [Book XX](https://books.sandiegotech.org/odyssey/book-20/) The Last Night Before the Reckoning
+21. [Book XXI](https://books.sandiegotech.org/odyssey/book-21/) The Contest of the Bow
+22. [Book XXII](https://books.sandiegotech.org/odyssey/book-22/) The Killing of the Suitors
+23. [Book XXIII](https://books.sandiegotech.org/odyssey/book-23/) The Sign of the Bed
+24. [Book XXIV](https://books.sandiegotech.org/odyssey/book-24/) Peace in Ithaca
 
 ## What this edition decided.
 
@@ -856,7 +856,7 @@ The review swept all twenty-four books for each of these and corrected every dep
 
 ### Where it differs from the older translations
 
-The edition records 72 divergences: places where it departs from the older English, each with its reason. Here are 5, with 1 correction from the review added. [The full record is on the translation page](https://sandiegotech.org/odyssey/translation/#differences), and in the app one tap from the text.
+The edition records 72 divergences: places where it departs from the older English, each with its reason. Here are 5, with 1 correction from the review added. [The full record is on the translation page](https://books.sandiegotech.org/odyssey/translation/#differences), and in the app one tap from the text.
 
 ### πολύτροπος (*polytropos*)
 
@@ -928,7 +928,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/odyssey/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/odyssey/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -968,20 +968,20 @@ Cite this edition: Homer. The Odyssey. Lectio Edition. San Diego Institute of Te
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/odyssey/odyssey.epub) 1.2 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/odyssey/odyssey.txt) 616 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/odyssey/odyssey.md) 616 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/odyssey-7029dba71163.zip) 1.5 MB
-- [This edition's record as data](https://sandiegotech.org/odyssey/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/odyssey/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/odyssey/odyssey.epub) 1.2 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/odyssey/odyssey.txt) 616 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/odyssey/odyssey.md) 616 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/odyssey-7029dba71163.zip) 1.5 MB
+- [This edition's record as data](https://books.sandiegotech.org/odyssey/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/odyssey/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Iliad](https://sandiegotech.org/iliad/)[The Republic](https://sandiegotech.org/republic/)
+[The Iliad](https://books.sandiegotech.org/iliad/)[The Republic](https://books.sandiegotech.org/republic/)
 
-Read next: [The Iliad](https://sandiegotech.org/iliad/), [The Aeneid](https://sandiegotech.org/aeneid/), [The Divine Comedy](https://sandiegotech.org/divine-comedy/)
+Read next: [The Iliad](https://books.sandiegotech.org/iliad/), [The Aeneid](https://books.sandiegotech.org/aeneid/), [The Divine Comedy](https://books.sandiegotech.org/divine-comedy/)
 
 ---
 
@@ -1024,18 +1024,18 @@ The first 176 words of the Lectio Edition, as they stand in the bundle the app r
 
 All ten books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/republic/book-1/)
+[Start at Book I](https://books.sandiegotech.org/republic/book-1/)
 
-1. [Book I](https://sandiegotech.org/republic/book-1/) What Is Justice?
-2. [Book II](https://sandiegotech.org/republic/book-2/) The Ring of Gyges
-3. [Book III](https://sandiegotech.org/republic/book-3/) The Noble Lie
-4. [Book IV](https://sandiegotech.org/republic/book-4/) Justice Found
-5. [Book V](https://sandiegotech.org/republic/book-5/) The Three Waves
-6. [Book VI](https://sandiegotech.org/republic/book-6/) The Sun and the Divided Line
-7. [Book VII](https://sandiegotech.org/republic/book-7/) The Cave
-8. [Book VIII](https://sandiegotech.org/republic/book-8/) The Decay of Regimes
-9. [Book IX](https://sandiegotech.org/republic/book-9/) The Tyrant's Soul
-10. [Book X](https://sandiegotech.org/republic/book-10/) Poetry and the Myth of Er
+1. [Book I](https://books.sandiegotech.org/republic/book-1/) What Is Justice?
+2. [Book II](https://books.sandiegotech.org/republic/book-2/) The Ring of Gyges
+3. [Book III](https://books.sandiegotech.org/republic/book-3/) The Noble Lie
+4. [Book IV](https://books.sandiegotech.org/republic/book-4/) Justice Found
+5. [Book V](https://books.sandiegotech.org/republic/book-5/) The Three Waves
+6. [Book VI](https://books.sandiegotech.org/republic/book-6/) The Sun and the Divided Line
+7. [Book VII](https://books.sandiegotech.org/republic/book-7/) The Cave
+8. [Book VIII](https://books.sandiegotech.org/republic/book-8/) The Decay of Regimes
+9. [Book IX](https://books.sandiegotech.org/republic/book-9/) The Tyrant's Soul
+10. [Book X](https://books.sandiegotech.org/republic/book-10/) Poetry and the Myth of Er
 
 ## What this edition decided.
 
@@ -1050,7 +1050,7 @@ The review found that this edition's terms drifted from book to book. These are 
 
 ### Where it differs from the older translations
 
-The edition records 30 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/republic/translation/#differences), and in the app one tap from the text.
+The edition records 30 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/republic/translation/#differences), and in the app one tap from the text.
 
 ### τὸ τοῦ κρείττονος συμφέρον
 
@@ -1132,7 +1132,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/republic/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/republic/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -1170,20 +1170,20 @@ Cite this edition: Plato. The Republic. Lectio Edition. San Diego Institute of T
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/republic/republic.epub) 1.2 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/republic/republic.txt) 604 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/republic/republic.md) 604 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/republic-0a6d8659505e.zip) 1.7 MB
-- [This edition's record as data](https://sandiegotech.org/republic/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/republic/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/republic/republic.epub) 1.2 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/republic/republic.txt) 604 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/republic/republic.md) 604 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/republic-0a6d8659505e.zip) 1.7 MB
+- [This edition's record as data](https://books.sandiegotech.org/republic/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/republic/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Odyssey](https://sandiegotech.org/odyssey/)[The Aeneid](https://sandiegotech.org/aeneid/)
+[The Odyssey](https://books.sandiegotech.org/odyssey/)[The Aeneid](https://books.sandiegotech.org/aeneid/)
 
-Read next: [Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/), [The Prince](https://sandiegotech.org/the-prince/), [Meditations](https://sandiegotech.org/meditations/)
+Read next: [Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/), [The Prince](https://books.sandiegotech.org/the-prince/), [Meditations](https://books.sandiegotech.org/meditations/)
 
 ---
 
@@ -1224,20 +1224,20 @@ The first 221 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 12 books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/aeneid/book-1/)
+[Start at Book I](https://books.sandiegotech.org/aeneid/book-1/)
 
-1. [Book I](https://sandiegotech.org/aeneid/book-1/) The Storm, and Carthage
-2. [Book II](https://sandiegotech.org/aeneid/book-2/) The Fall of Troy
-3. [Book III](https://sandiegotech.org/aeneid/book-3/) The Wanderings, and the Death of Anchises
-4. [Book IV](https://sandiegotech.org/aeneid/book-4/) The Tragedy of Dido
-5. [Book V](https://sandiegotech.org/aeneid/book-5/) The Games for Anchises, and the Loss of Palinurus
-6. [Book VI](https://sandiegotech.org/aeneid/book-6/) The Descent to the Underworld
-7. [Book VII](https://sandiegotech.org/aeneid/book-7/) Latium, and the Opening of the War
-8. [Book VIII](https://sandiegotech.org/aeneid/book-8/) Evander, and the Shield of Aeneas
-9. [Book IX](https://sandiegotech.org/aeneid/book-9/) Turnus at the Walls, and the Night of Nisus and Euryalus
-10. [Book X](https://sandiegotech.org/aeneid/book-10/) The Council of the Gods, the Death of Pallas, and the End of Mezentius
-11. [Book XI](https://sandiegotech.org/aeneid/book-11/) The Death of Pallas, the Council, and Camilla
-12. [Book XII](https://sandiegotech.org/aeneid/book-12/) The Single Combat, and the Death of Turnus
+1. [Book I](https://books.sandiegotech.org/aeneid/book-1/) The Storm, and Carthage
+2. [Book II](https://books.sandiegotech.org/aeneid/book-2/) The Fall of Troy
+3. [Book III](https://books.sandiegotech.org/aeneid/book-3/) The Wanderings, and the Death of Anchises
+4. [Book IV](https://books.sandiegotech.org/aeneid/book-4/) The Tragedy of Dido
+5. [Book V](https://books.sandiegotech.org/aeneid/book-5/) The Games for Anchises, and the Loss of Palinurus
+6. [Book VI](https://books.sandiegotech.org/aeneid/book-6/) The Descent to the Underworld
+7. [Book VII](https://books.sandiegotech.org/aeneid/book-7/) Latium, and the Opening of the War
+8. [Book VIII](https://books.sandiegotech.org/aeneid/book-8/) Evander, and the Shield of Aeneas
+9. [Book IX](https://books.sandiegotech.org/aeneid/book-9/) Turnus at the Walls, and the Night of Nisus and Euryalus
+10. [Book X](https://books.sandiegotech.org/aeneid/book-10/) The Council of the Gods, the Death of Pallas, and the End of Mezentius
+11. [Book XI](https://books.sandiegotech.org/aeneid/book-11/) The Death of Pallas, the Council, and Camilla
+12. [Book XII](https://books.sandiegotech.org/aeneid/book-12/) The Single Combat, and the Death of Turnus
 
 ## What this edition decided.
 
@@ -1252,7 +1252,7 @@ The review set these rules and applied them across the twelve books.
 
 ### Where it differs from the older translations
 
-The edition records 36 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/aeneid/translation/#differences), and in the app one tap from the text.
+The edition records 36 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/aeneid/translation/#differences), and in the app one tap from the text.
 
 ### *pietas*
 
@@ -1334,7 +1334,7 @@ The original Latin is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/aeneid/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/aeneid/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -1372,20 +1372,20 @@ Cite this edition: Virgil. The Aeneid. Lectio Edition. San Diego Institute of Te
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/aeneid/aeneid.epub) 1.2 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/aeneid/aeneid.txt) 530 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/aeneid/aeneid.md) 530 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/aeneid-4e7ddbae8a8b.zip) 1.5 MB
-- [This edition's record as data](https://sandiegotech.org/aeneid/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/aeneid/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/aeneid/aeneid.epub) 1.2 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/aeneid/aeneid.txt) 530 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/aeneid/aeneid.md) 530 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/aeneid-4e7ddbae8a8b.zip) 1.5 MB
+- [This edition's record as data](https://books.sandiegotech.org/aeneid/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/aeneid/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Republic](https://sandiegotech.org/republic/)[The Prince](https://sandiegotech.org/the-prince/)
+[The Republic](https://books.sandiegotech.org/republic/)[The Prince](https://books.sandiegotech.org/the-prince/)
 
-Read next: [The Iliad](https://sandiegotech.org/iliad/), [The Odyssey](https://sandiegotech.org/odyssey/), [The Divine Comedy](https://sandiegotech.org/divine-comedy/)
+Read next: [The Iliad](https://books.sandiegotech.org/iliad/), [The Odyssey](https://books.sandiegotech.org/odyssey/), [The Divine Comedy](https://books.sandiegotech.org/divine-comedy/)
 
 ---
 
@@ -1436,34 +1436,34 @@ The first 227 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 26 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter I](https://sandiegotech.org/the-prince/chapter-1/)
+[Start at Chapter I](https://books.sandiegotech.org/the-prince/chapter-1/)
 
-1. [Chapter I](https://sandiegotech.org/the-prince/chapter-1/) The Kinds of Principalities
-2. [Chapter II](https://sandiegotech.org/the-prince/chapter-2/) Hereditary Principalities
-3. [Chapter III](https://sandiegotech.org/the-prince/chapter-3/) Mixed Principalities
-4. [Chapter IV](https://sandiegotech.org/the-prince/chapter-4/) Why Darius's Kingdom Did Not Rebel
-5. [Chapter V](https://sandiegotech.org/the-prince/chapter-5/) Cities That Lived Free
-6. [Chapter VI](https://sandiegotech.org/the-prince/chapter-6/) By Your Own Arms and Virtù
-7. [Chapter VII](https://sandiegotech.org/the-prince/chapter-7/) By Others' Arms and Fortune
-8. [Chapter VIII](https://sandiegotech.org/the-prince/chapter-8/) Rising by Crime
-9. [Chapter IX](https://sandiegotech.org/the-prince/chapter-9/) The Civil Principality
-10. [Chapter X](https://sandiegotech.org/the-prince/chapter-10/) Measuring a State's Strength
-11. [Chapter XI](https://sandiegotech.org/the-prince/chapter-11/) Ecclesiastical Principalities
-12. [Chapter XII](https://sandiegotech.org/the-prince/chapter-12/) The Kinds of Troops, and Mercenaries
-13. [Chapter XIII](https://sandiegotech.org/the-prince/chapter-13/) Auxiliaries, Mixed Troops, and One's Own
-14. [Chapter XIV](https://sandiegotech.org/the-prince/chapter-14/) The Prince and the Art of War
-15. [Chapter XV](https://sandiegotech.org/the-prince/chapter-15/) What Princes Are Praised or Blamed For
-16. [Chapter XVI](https://sandiegotech.org/the-prince/chapter-16/) Generosity and Miserliness
-17. [Chapter XVII](https://sandiegotech.org/the-prince/chapter-17/) Cruelty and Mercy: Loved or Feared
-18. [Chapter XVIII](https://sandiegotech.org/the-prince/chapter-18/) How Princes Should Keep Their Word
-19. [Chapter XIX](https://sandiegotech.org/the-prince/chapter-19/) Avoiding Contempt and Hatred
-20. [Chapter XX](https://sandiegotech.org/the-prince/chapter-20/) Fortresses and Other Expedients
-21. [Chapter XXI](https://sandiegotech.org/the-prince/chapter-21/) How a Prince Wins Esteem
-22. [Chapter XXII](https://sandiegotech.org/the-prince/chapter-22/) A Prince's Ministers
-23. [Chapter XXIII](https://sandiegotech.org/the-prince/chapter-23/) Avoiding Flatterers
-24. [Chapter XXIV](https://sandiegotech.org/the-prince/chapter-24/) Why Italy's Princes Lost Their States
-25. [Chapter XXV](https://sandiegotech.org/the-prince/chapter-25/) Fortune, and How to Resist Her
-26. [Chapter XXVI](https://sandiegotech.org/the-prince/chapter-26/) Exhortation to Free Italy
+1. [Chapter I](https://books.sandiegotech.org/the-prince/chapter-1/) The Kinds of Principalities
+2. [Chapter II](https://books.sandiegotech.org/the-prince/chapter-2/) Hereditary Principalities
+3. [Chapter III](https://books.sandiegotech.org/the-prince/chapter-3/) Mixed Principalities
+4. [Chapter IV](https://books.sandiegotech.org/the-prince/chapter-4/) Why Darius's Kingdom Did Not Rebel
+5. [Chapter V](https://books.sandiegotech.org/the-prince/chapter-5/) Cities That Lived Free
+6. [Chapter VI](https://books.sandiegotech.org/the-prince/chapter-6/) By Your Own Arms and Virtù
+7. [Chapter VII](https://books.sandiegotech.org/the-prince/chapter-7/) By Others' Arms and Fortune
+8. [Chapter VIII](https://books.sandiegotech.org/the-prince/chapter-8/) Rising by Crime
+9. [Chapter IX](https://books.sandiegotech.org/the-prince/chapter-9/) The Civil Principality
+10. [Chapter X](https://books.sandiegotech.org/the-prince/chapter-10/) Measuring a State's Strength
+11. [Chapter XI](https://books.sandiegotech.org/the-prince/chapter-11/) Ecclesiastical Principalities
+12. [Chapter XII](https://books.sandiegotech.org/the-prince/chapter-12/) The Kinds of Troops, and Mercenaries
+13. [Chapter XIII](https://books.sandiegotech.org/the-prince/chapter-13/) Auxiliaries, Mixed Troops, and One's Own
+14. [Chapter XIV](https://books.sandiegotech.org/the-prince/chapter-14/) The Prince and the Art of War
+15. [Chapter XV](https://books.sandiegotech.org/the-prince/chapter-15/) What Princes Are Praised or Blamed For
+16. [Chapter XVI](https://books.sandiegotech.org/the-prince/chapter-16/) Generosity and Miserliness
+17. [Chapter XVII](https://books.sandiegotech.org/the-prince/chapter-17/) Cruelty and Mercy: Loved or Feared
+18. [Chapter XVIII](https://books.sandiegotech.org/the-prince/chapter-18/) How Princes Should Keep Their Word
+19. [Chapter XIX](https://books.sandiegotech.org/the-prince/chapter-19/) Avoiding Contempt and Hatred
+20. [Chapter XX](https://books.sandiegotech.org/the-prince/chapter-20/) Fortresses and Other Expedients
+21. [Chapter XXI](https://books.sandiegotech.org/the-prince/chapter-21/) How a Prince Wins Esteem
+22. [Chapter XXII](https://books.sandiegotech.org/the-prince/chapter-22/) A Prince's Ministers
+23. [Chapter XXIII](https://books.sandiegotech.org/the-prince/chapter-23/) Avoiding Flatterers
+24. [Chapter XXIV](https://books.sandiegotech.org/the-prince/chapter-24/) Why Italy's Princes Lost Their States
+25. [Chapter XXV](https://books.sandiegotech.org/the-prince/chapter-25/) Fortune, and How to Resist Her
+26. [Chapter XXVI](https://books.sandiegotech.org/the-prince/chapter-26/) Exhortation to Free Italy
 
 ## What this edition decided.
 
@@ -1477,7 +1477,7 @@ The review graded twenty of twenty-six chapters as needing no change. The rules 
 
 ### Where it differs from the older translations
 
-The edition records 62 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/the-prince/translation/#differences), and in the app one tap from the text.
+The edition records 62 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/the-prince/translation/#differences), and in the app one tap from the text.
 
 ### *o per fortuna o per virtù*
 
@@ -1559,7 +1559,7 @@ The original Italian is not in the bundle yet. Bundling the original for every w
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/the-prince/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/the-prince/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -1597,20 +1597,20 @@ Cite this edition: Niccolò Machiavelli. The Prince. Lectio Edition. San Diego I
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/the-prince/the-prince.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/the-prince/the-prince.txt) 160 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/the-prince/the-prince.md) 160 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/the-prince-64c5d79c9e36.zip) 1.2 MB
-- [This edition's record as data](https://sandiegotech.org/the-prince/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/the-prince/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/the-prince/the-prince.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/the-prince/the-prince.txt) 160 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/the-prince/the-prince.md) 160 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/the-prince-64c5d79c9e36.zip) 1.2 MB
+- [This edition's record as data](https://books.sandiegotech.org/the-prince/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/the-prince/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Aeneid](https://sandiegotech.org/aeneid/)[The Analects](https://sandiegotech.org/analects/)
+[The Aeneid](https://books.sandiegotech.org/aeneid/)[The Analects](https://books.sandiegotech.org/analects/)
 
-Read next: [The Republic](https://sandiegotech.org/republic/), [The Analects](https://sandiegotech.org/analects/), [Hamlet](https://sandiegotech.org/hamlet/)
+Read next: [The Republic](https://books.sandiegotech.org/republic/), [The Analects](https://books.sandiegotech.org/analects/), [Hamlet](https://books.sandiegotech.org/hamlet/)
 
 ---
 
@@ -1655,28 +1655,28 @@ The first 164 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 20 books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/analects/book-1/)
+[Start at Book I](https://books.sandiegotech.org/analects/book-1/)
 
-1. [Book I](https://sandiegotech.org/analects/book-1/) Learning
-2. [Book II](https://sandiegotech.org/analects/book-2/) Governing
-3. [Book III](https://sandiegotech.org/analects/book-3/) Eight Rows of Dancers
-4. [Book IV](https://sandiegotech.org/analects/book-4/) Human-Heartedness
-5. [Book V](https://sandiegotech.org/analects/book-5/) Weighing Men
-6. [Book VI](https://sandiegotech.org/analects/book-6/) Knowing, Loving, Delighting
-7. [Book VII](https://sandiegotech.org/analects/book-7/) The Transmitter
-8. [Book VIII](https://sandiegotech.org/analects/book-8/) A Heavy Load, a Long Road
-9. [Book IX](https://sandiegotech.org/analects/book-9/) The Passing Stream
-10. [Book X](https://sandiegotech.org/analects/book-10/) At Home and at Court
-11. [Book XI](https://sandiegotech.org/analects/book-11/) Men of Former Times
-12. [Book XII](https://sandiegotech.org/analects/book-12/) Yen Yuan
-13. [Book XIII](https://sandiegotech.org/analects/book-13/) Setting Names Right
-14. [Book XIV](https://sandiegotech.org/analects/book-14/) Hsien Asked
-15. [Book XV](https://sandiegotech.org/analects/book-15/) One Word to Walk With
-16. [Book XVI](https://sandiegotech.org/analects/book-16/) The Chi Family
-17. [Book XVII](https://sandiegotech.org/analects/book-17/) Yang Ho
-18. [Book XVIII](https://sandiegotech.org/analects/book-18/) The Viscount of Wei
-19. [Book XIX](https://sandiegotech.org/analects/book-19/) Tsze-chang
-20. [Book XX](https://sandiegotech.org/analects/book-20/) Yao Said
+1. [Book I](https://books.sandiegotech.org/analects/book-1/) Learning
+2. [Book II](https://books.sandiegotech.org/analects/book-2/) Governing
+3. [Book III](https://books.sandiegotech.org/analects/book-3/) Eight Rows of Dancers
+4. [Book IV](https://books.sandiegotech.org/analects/book-4/) Human-Heartedness
+5. [Book V](https://books.sandiegotech.org/analects/book-5/) Weighing Men
+6. [Book VI](https://books.sandiegotech.org/analects/book-6/) Knowing, Loving, Delighting
+7. [Book VII](https://books.sandiegotech.org/analects/book-7/) The Transmitter
+8. [Book VIII](https://books.sandiegotech.org/analects/book-8/) A Heavy Load, a Long Road
+9. [Book IX](https://books.sandiegotech.org/analects/book-9/) The Passing Stream
+10. [Book X](https://books.sandiegotech.org/analects/book-10/) At Home and at Court
+11. [Book XI](https://books.sandiegotech.org/analects/book-11/) Men of Former Times
+12. [Book XII](https://books.sandiegotech.org/analects/book-12/) Yen Yuan
+13. [Book XIII](https://books.sandiegotech.org/analects/book-13/) Setting Names Right
+14. [Book XIV](https://books.sandiegotech.org/analects/book-14/) Hsien Asked
+15. [Book XV](https://books.sandiegotech.org/analects/book-15/) One Word to Walk With
+16. [Book XVI](https://books.sandiegotech.org/analects/book-16/) The Chi Family
+17. [Book XVII](https://books.sandiegotech.org/analects/book-17/) Yang Ho
+18. [Book XVIII](https://books.sandiegotech.org/analects/book-18/) The Viscount of Wei
+19. [Book XIX](https://books.sandiegotech.org/analects/book-19/) Tsze-chang
+20. [Book XX](https://books.sandiegotech.org/analects/book-20/) Yao Said
 
 ## What this edition decided.
 
@@ -1691,7 +1691,7 @@ The review graded fourteen of twenty books as needing no change. Most of its fix
 
 ### Where it differs from the older translations
 
-The edition records 48 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/analects/translation/#differences), and in the app one tap from the text.
+The edition records 48 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/analects/translation/#differences), and in the app one tap from the text.
 
 ### 仁 (*ren*)
 
@@ -1783,7 +1783,7 @@ The original Classical Chinese is not in the bundle yet. Bundling the original f
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/analects/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/analects/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -1819,20 +1819,20 @@ Cite this edition: Confucius. The Analects. Lectio Edition. San Diego Institute 
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/analects/analects.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/analects/analects.txt) 124 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/analects/analects.md) 124 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/analects-497a9cfb5265.zip) 1.2 MB
-- [This edition's record as data](https://sandiegotech.org/analects/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/analects/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/analects/analects.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/analects/analects.txt) 124 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/analects/analects.md) 124 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/analects-497a9cfb5265.zip) 1.2 MB
+- [This edition's record as data](https://books.sandiegotech.org/analects/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/analects/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Prince](https://sandiegotech.org/the-prince/)[The Tao Te Ching](https://sandiegotech.org/tao-te-ching/)
+[The Prince](https://books.sandiegotech.org/the-prince/)[The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/)
 
-Read next: [The Tao Te Ching](https://sandiegotech.org/tao-te-ching/), [The Dhammapada](https://sandiegotech.org/dhammapada/), [Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/)
+Read next: [The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/), [The Dhammapada](https://books.sandiegotech.org/dhammapada/), [Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/)
 
 ---
 
@@ -1883,89 +1883,89 @@ The first 172 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 81 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter 1](https://sandiegotech.org/tao-te-ching/chapter-1/)
+[Start at Chapter 1](https://books.sandiegotech.org/tao-te-ching/chapter-1/)
 
-1. [Chapter 1](https://sandiegotech.org/tao-te-ching/chapter-1/) The Way and the Name
-2. [Chapter 2](https://sandiegotech.org/tao-te-ching/chapter-2/) The Mutual Arising of Opposites
-3. [Chapter 3](https://sandiegotech.org/tao-te-ching/chapter-3/) Keeping the Heart Unstirred
-4. [Chapter 4](https://sandiegotech.org/tao-te-ching/chapter-4/) The Bottomless Well
-5. [Chapter 5](https://sandiegotech.org/tao-te-ching/chapter-5/) Straw Dogs
-6. [Chapter 6](https://sandiegotech.org/tao-te-ching/chapter-6/) The Valley Spirit
-7. [Chapter 7](https://sandiegotech.org/tao-te-ching/chapter-7/) Living for No Self
-8. [Chapter 8](https://sandiegotech.org/tao-te-ching/chapter-8/) Like Water
-9. [Chapter 9](https://sandiegotech.org/tao-te-ching/chapter-9/) Knowing When to Stop
-10. [Chapter 10](https://sandiegotech.org/tao-te-ching/chapter-10/) Mysterious Power
-11. [Chapter 11](https://sandiegotech.org/tao-te-ching/chapter-11/) The Use of Emptiness
-12. [Chapter 12](https://sandiegotech.org/tao-te-ching/chapter-12/) The Belly, Not the Eye
-13. [Chapter 13](https://sandiegotech.org/tao-te-ching/chapter-13/) Favor and Disgrace
-14. [Chapter 14](https://sandiegotech.org/tao-te-ching/chapter-14/) The Form of the Formless
-15. [Chapter 15](https://sandiegotech.org/tao-te-ching/chapter-15/) The Ancient Masters
-16. [Chapter 16](https://sandiegotech.org/tao-te-ching/chapter-16/) Returning to the Root
-17. [Chapter 17](https://sandiegotech.org/tao-te-ching/chapter-17/) The Best Ruler Is Barely Known
-18. [Chapter 18](https://sandiegotech.org/tao-te-ching/chapter-18/) When the Way Is Lost
-19. [Chapter 19](https://sandiegotech.org/tao-te-ching/chapter-19/) Return to the Uncarved Block
-20. [Chapter 20](https://sandiegotech.org/tao-te-ching/chapter-20/) Alone and Adrift
-21. [Chapter 21](https://sandiegotech.org/tao-te-ching/chapter-21/) The Essence Within
-22. [Chapter 22](https://sandiegotech.org/tao-te-ching/chapter-22/) Yield and Remain Whole
-23. [Chapter 23](https://sandiegotech.org/tao-te-ching/chapter-23/) Few Words Are Natural
-24. [Chapter 24](https://sandiegotech.org/tao-te-ching/chapter-24/) Standing on Tiptoe
-25. [Chapter 25](https://sandiegotech.org/tao-te-ching/chapter-25/) Something Formed Before Heaven and Earth
-26. [Chapter 26](https://sandiegotech.org/tao-te-ching/chapter-26/) The Heavy and the Still
-27. [Chapter 27](https://sandiegotech.org/tao-te-ching/chapter-27/) Leaving No Track
-28. [Chapter 28](https://sandiegotech.org/tao-te-ching/chapter-28/) Know the Masculine, Keep to the Feminine
-29. [Chapter 29](https://sandiegotech.org/tao-te-ching/chapter-29/) The Sacred Vessel
-30. [Chapter 30](https://sandiegotech.org/tao-te-ching/chapter-30/) Against Force of Arms
-31. [Chapter 31](https://sandiegotech.org/tao-te-ching/chapter-31/) Weapons Are Instruments of Ill Omen
-32. [Chapter 32](https://sandiegotech.org/tao-te-ching/chapter-32/) The Uncarved Block
-33. [Chapter 33](https://sandiegotech.org/tao-te-ching/chapter-33/) Knowing Yourself
-34. [Chapter 34](https://sandiegotech.org/tao-te-ching/chapter-34/) Small and Great
-35. [Chapter 35](https://sandiegotech.org/tao-te-ching/chapter-35/) Hold the Great Image
-36. [Chapter 36](https://sandiegotech.org/tao-te-ching/chapter-36/) The Subtle Light
-37. [Chapter 37](https://sandiegotech.org/tao-te-ching/chapter-37/) Nothing Left Undone
-38. [Chapter 38](https://sandiegotech.org/tao-te-ching/chapter-38/) Power and Its Decline
-39. [Chapter 39](https://sandiegotech.org/tao-te-ching/chapter-39/) Those That Attained the One
-40. [Chapter 40](https://sandiegotech.org/tao-te-ching/chapter-40/) Returning Is the Movement of the Way
-41. [Chapter 41](https://sandiegotech.org/tao-te-ching/chapter-41/) How the Way Is Heard
-42. [Chapter 42](https://sandiegotech.org/tao-te-ching/chapter-42/) The Way Bore the One
-43. [Chapter 43](https://sandiegotech.org/tao-te-ching/chapter-43/) The Softest Overcomes the Hardest
-44. [Chapter 44](https://sandiegotech.org/tao-te-ching/chapter-44/) Your Name or Your Self
-45. [Chapter 45](https://sandiegotech.org/tao-te-ching/chapter-45/) Great Perfection Seems Flawed
-46. [Chapter 46](https://sandiegotech.org/tao-te-ching/chapter-46/) Knowing You Have Enough
-47. [Chapter 47](https://sandiegotech.org/tao-te-ching/chapter-47/) Knowing Without Going Out
-48. [Chapter 48](https://sandiegotech.org/tao-te-ching/chapter-48/) Less and Less
-49. [Chapter 49](https://sandiegotech.org/tao-te-ching/chapter-49/) The Sage Has No Fixed Mind
-50. [Chapter 50](https://sandiegotech.org/tao-te-ching/chapter-50/) No Room for Death
-51. [Chapter 51](https://sandiegotech.org/tao-te-ching/chapter-51/) The Way Gives Life, Power Nurtures
-52. [Chapter 52](https://sandiegotech.org/tao-te-ching/chapter-52/) The Mother and Her Children
-53. [Chapter 53](https://sandiegotech.org/tao-te-ching/chapter-53/) The Robber's Boast
-54. [Chapter 54](https://sandiegotech.org/tao-te-ching/chapter-54/) What Is Well Rooted
-55. [Chapter 55](https://sandiegotech.org/tao-te-ching/chapter-55/) Full of Power, Like a Newborn Child
-56. [Chapter 56](https://sandiegotech.org/tao-te-ching/chapter-56/) Those Who Know Do Not Speak
-57. [Chapter 57](https://sandiegotech.org/tao-te-ching/chapter-57/) Win the World by Not Meddling
-58. [Chapter 58](https://sandiegotech.org/tao-te-ching/chapter-58/) Fortune and Misfortune
-59. [Chapter 59](https://sandiegotech.org/tao-te-ching/chapter-59/) Sparing
-60. [Chapter 60](https://sandiegotech.org/tao-te-ching/chapter-60/) Like Cooking a Small Fish
-61. [Chapter 61](https://sandiegotech.org/tao-te-ching/chapter-61/) Lying Low
-62. [Chapter 62](https://sandiegotech.org/tao-te-ching/chapter-62/) The Refuge of All Things
-63. [Chapter 63](https://sandiegotech.org/tao-te-ching/chapter-63/) The Hard Begins Easy
-64. [Chapter 64](https://sandiegotech.org/tao-te-ching/chapter-64/) A Journey of a Thousand Miles
-65. [Chapter 65](https://sandiegotech.org/tao-te-ching/chapter-65/) Ruling Without Cleverness
-66. [Chapter 66](https://sandiegotech.org/tao-te-ching/chapter-66/) Why Rivers and Seas Are Kings
-67. [Chapter 67](https://sandiegotech.org/tao-te-ching/chapter-67/) The Three Treasures
-68. [Chapter 68](https://sandiegotech.org/tao-te-ching/chapter-68/) The Power of Not Contending
-69. [Chapter 69](https://sandiegotech.org/tao-te-ching/chapter-69/) The Side That Grieves Wins
-70. [Chapter 70](https://sandiegotech.org/tao-te-ching/chapter-70/) Coarse Cloth, Jade Within
-71. [Chapter 71](https://sandiegotech.org/tao-te-ching/chapter-71/) Knowing That You Do Not Know
-72. [Chapter 72](https://sandiegotech.org/tao-te-ching/chapter-72/) When the People Stop Fearing
-73. [Chapter 73](https://sandiegotech.org/tao-te-ching/chapter-73/) Heaven's Wide Net
-74. [Chapter 74](https://sandiegotech.org/tao-te-ching/chapter-74/) The Master Carpenter
-75. [Chapter 75](https://sandiegotech.org/tao-te-ching/chapter-75/) Why the People Go Hungry
-76. [Chapter 76](https://sandiegotech.org/tao-te-ching/chapter-76/) The Soft and the Living
-77. [Chapter 77](https://sandiegotech.org/tao-te-ching/chapter-77/) Drawing the Bow
-78. [Chapter 78](https://sandiegotech.org/tao-te-ching/chapter-78/) Nothing Softer Than Water
-79. [Chapter 79](https://sandiegotech.org/tao-te-ching/chapter-79/) Holding the Left of the Tally
-80. [Chapter 80](https://sandiegotech.org/tao-te-ching/chapter-80/) A Small Country
-81. [Chapter 81](https://sandiegotech.org/tao-te-ching/chapter-81/) True Words
+1. [Chapter 1](https://books.sandiegotech.org/tao-te-ching/chapter-1/) The Way and the Name
+2. [Chapter 2](https://books.sandiegotech.org/tao-te-ching/chapter-2/) The Mutual Arising of Opposites
+3. [Chapter 3](https://books.sandiegotech.org/tao-te-ching/chapter-3/) Keeping the Heart Unstirred
+4. [Chapter 4](https://books.sandiegotech.org/tao-te-ching/chapter-4/) The Bottomless Well
+5. [Chapter 5](https://books.sandiegotech.org/tao-te-ching/chapter-5/) Straw Dogs
+6. [Chapter 6](https://books.sandiegotech.org/tao-te-ching/chapter-6/) The Valley Spirit
+7. [Chapter 7](https://books.sandiegotech.org/tao-te-ching/chapter-7/) Living for No Self
+8. [Chapter 8](https://books.sandiegotech.org/tao-te-ching/chapter-8/) Like Water
+9. [Chapter 9](https://books.sandiegotech.org/tao-te-ching/chapter-9/) Knowing When to Stop
+10. [Chapter 10](https://books.sandiegotech.org/tao-te-ching/chapter-10/) Mysterious Power
+11. [Chapter 11](https://books.sandiegotech.org/tao-te-ching/chapter-11/) The Use of Emptiness
+12. [Chapter 12](https://books.sandiegotech.org/tao-te-ching/chapter-12/) The Belly, Not the Eye
+13. [Chapter 13](https://books.sandiegotech.org/tao-te-ching/chapter-13/) Favor and Disgrace
+14. [Chapter 14](https://books.sandiegotech.org/tao-te-ching/chapter-14/) The Form of the Formless
+15. [Chapter 15](https://books.sandiegotech.org/tao-te-ching/chapter-15/) The Ancient Masters
+16. [Chapter 16](https://books.sandiegotech.org/tao-te-ching/chapter-16/) Returning to the Root
+17. [Chapter 17](https://books.sandiegotech.org/tao-te-ching/chapter-17/) The Best Ruler Is Barely Known
+18. [Chapter 18](https://books.sandiegotech.org/tao-te-ching/chapter-18/) When the Way Is Lost
+19. [Chapter 19](https://books.sandiegotech.org/tao-te-ching/chapter-19/) Return to the Uncarved Block
+20. [Chapter 20](https://books.sandiegotech.org/tao-te-ching/chapter-20/) Alone and Adrift
+21. [Chapter 21](https://books.sandiegotech.org/tao-te-ching/chapter-21/) The Essence Within
+22. [Chapter 22](https://books.sandiegotech.org/tao-te-ching/chapter-22/) Yield and Remain Whole
+23. [Chapter 23](https://books.sandiegotech.org/tao-te-ching/chapter-23/) Few Words Are Natural
+24. [Chapter 24](https://books.sandiegotech.org/tao-te-ching/chapter-24/) Standing on Tiptoe
+25. [Chapter 25](https://books.sandiegotech.org/tao-te-ching/chapter-25/) Something Formed Before Heaven and Earth
+26. [Chapter 26](https://books.sandiegotech.org/tao-te-ching/chapter-26/) The Heavy and the Still
+27. [Chapter 27](https://books.sandiegotech.org/tao-te-ching/chapter-27/) Leaving No Track
+28. [Chapter 28](https://books.sandiegotech.org/tao-te-ching/chapter-28/) Know the Masculine, Keep to the Feminine
+29. [Chapter 29](https://books.sandiegotech.org/tao-te-ching/chapter-29/) The Sacred Vessel
+30. [Chapter 30](https://books.sandiegotech.org/tao-te-ching/chapter-30/) Against Force of Arms
+31. [Chapter 31](https://books.sandiegotech.org/tao-te-ching/chapter-31/) Weapons Are Instruments of Ill Omen
+32. [Chapter 32](https://books.sandiegotech.org/tao-te-ching/chapter-32/) The Uncarved Block
+33. [Chapter 33](https://books.sandiegotech.org/tao-te-ching/chapter-33/) Knowing Yourself
+34. [Chapter 34](https://books.sandiegotech.org/tao-te-ching/chapter-34/) Small and Great
+35. [Chapter 35](https://books.sandiegotech.org/tao-te-ching/chapter-35/) Hold the Great Image
+36. [Chapter 36](https://books.sandiegotech.org/tao-te-ching/chapter-36/) The Subtle Light
+37. [Chapter 37](https://books.sandiegotech.org/tao-te-ching/chapter-37/) Nothing Left Undone
+38. [Chapter 38](https://books.sandiegotech.org/tao-te-ching/chapter-38/) Power and Its Decline
+39. [Chapter 39](https://books.sandiegotech.org/tao-te-ching/chapter-39/) Those That Attained the One
+40. [Chapter 40](https://books.sandiegotech.org/tao-te-ching/chapter-40/) Returning Is the Movement of the Way
+41. [Chapter 41](https://books.sandiegotech.org/tao-te-ching/chapter-41/) How the Way Is Heard
+42. [Chapter 42](https://books.sandiegotech.org/tao-te-ching/chapter-42/) The Way Bore the One
+43. [Chapter 43](https://books.sandiegotech.org/tao-te-ching/chapter-43/) The Softest Overcomes the Hardest
+44. [Chapter 44](https://books.sandiegotech.org/tao-te-ching/chapter-44/) Your Name or Your Self
+45. [Chapter 45](https://books.sandiegotech.org/tao-te-ching/chapter-45/) Great Perfection Seems Flawed
+46. [Chapter 46](https://books.sandiegotech.org/tao-te-ching/chapter-46/) Knowing You Have Enough
+47. [Chapter 47](https://books.sandiegotech.org/tao-te-ching/chapter-47/) Knowing Without Going Out
+48. [Chapter 48](https://books.sandiegotech.org/tao-te-ching/chapter-48/) Less and Less
+49. [Chapter 49](https://books.sandiegotech.org/tao-te-ching/chapter-49/) The Sage Has No Fixed Mind
+50. [Chapter 50](https://books.sandiegotech.org/tao-te-ching/chapter-50/) No Room for Death
+51. [Chapter 51](https://books.sandiegotech.org/tao-te-ching/chapter-51/) The Way Gives Life, Power Nurtures
+52. [Chapter 52](https://books.sandiegotech.org/tao-te-ching/chapter-52/) The Mother and Her Children
+53. [Chapter 53](https://books.sandiegotech.org/tao-te-ching/chapter-53/) The Robber's Boast
+54. [Chapter 54](https://books.sandiegotech.org/tao-te-ching/chapter-54/) What Is Well Rooted
+55. [Chapter 55](https://books.sandiegotech.org/tao-te-ching/chapter-55/) Full of Power, Like a Newborn Child
+56. [Chapter 56](https://books.sandiegotech.org/tao-te-ching/chapter-56/) Those Who Know Do Not Speak
+57. [Chapter 57](https://books.sandiegotech.org/tao-te-ching/chapter-57/) Win the World by Not Meddling
+58. [Chapter 58](https://books.sandiegotech.org/tao-te-ching/chapter-58/) Fortune and Misfortune
+59. [Chapter 59](https://books.sandiegotech.org/tao-te-ching/chapter-59/) Sparing
+60. [Chapter 60](https://books.sandiegotech.org/tao-te-ching/chapter-60/) Like Cooking a Small Fish
+61. [Chapter 61](https://books.sandiegotech.org/tao-te-ching/chapter-61/) Lying Low
+62. [Chapter 62](https://books.sandiegotech.org/tao-te-ching/chapter-62/) The Refuge of All Things
+63. [Chapter 63](https://books.sandiegotech.org/tao-te-ching/chapter-63/) The Hard Begins Easy
+64. [Chapter 64](https://books.sandiegotech.org/tao-te-ching/chapter-64/) A Journey of a Thousand Miles
+65. [Chapter 65](https://books.sandiegotech.org/tao-te-ching/chapter-65/) Ruling Without Cleverness
+66. [Chapter 66](https://books.sandiegotech.org/tao-te-ching/chapter-66/) Why Rivers and Seas Are Kings
+67. [Chapter 67](https://books.sandiegotech.org/tao-te-ching/chapter-67/) The Three Treasures
+68. [Chapter 68](https://books.sandiegotech.org/tao-te-ching/chapter-68/) The Power of Not Contending
+69. [Chapter 69](https://books.sandiegotech.org/tao-te-ching/chapter-69/) The Side That Grieves Wins
+70. [Chapter 70](https://books.sandiegotech.org/tao-te-ching/chapter-70/) Coarse Cloth, Jade Within
+71. [Chapter 71](https://books.sandiegotech.org/tao-te-ching/chapter-71/) Knowing That You Do Not Know
+72. [Chapter 72](https://books.sandiegotech.org/tao-te-ching/chapter-72/) When the People Stop Fearing
+73. [Chapter 73](https://books.sandiegotech.org/tao-te-ching/chapter-73/) Heaven's Wide Net
+74. [Chapter 74](https://books.sandiegotech.org/tao-te-ching/chapter-74/) The Master Carpenter
+75. [Chapter 75](https://books.sandiegotech.org/tao-te-ching/chapter-75/) Why the People Go Hungry
+76. [Chapter 76](https://books.sandiegotech.org/tao-te-ching/chapter-76/) The Soft and the Living
+77. [Chapter 77](https://books.sandiegotech.org/tao-te-ching/chapter-77/) Drawing the Bow
+78. [Chapter 78](https://books.sandiegotech.org/tao-te-ching/chapter-78/) Nothing Softer Than Water
+79. [Chapter 79](https://books.sandiegotech.org/tao-te-ching/chapter-79/) Holding the Left of the Tally
+80. [Chapter 80](https://books.sandiegotech.org/tao-te-ching/chapter-80/) A Small Country
+81. [Chapter 81](https://books.sandiegotech.org/tao-te-ching/chapter-81/) True Words
 
 ## What this edition decided.
 
@@ -1981,7 +1981,7 @@ The review set these rules. The first is the one a reader will notice.
 
 ### Where it differs from the older translations
 
-The edition records 169 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/tao-te-ching/translation/#differences), and in the app one tap from the text.
+The edition records 169 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/tao-te-ching/translation/#differences), and in the app one tap from the text.
 
 ### 道可道，非常道
 
@@ -2073,7 +2073,7 @@ The original Classical Chinese is not in the bundle yet. Bundling the original f
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/tao-te-ching/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/tao-te-ching/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -2109,20 +2109,20 @@ Cite this edition: Laozi. The Tao Te Ching. Lectio Edition. San Diego Institute 
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/tao-te-ching/tao-te-ching.epub) 1.0 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/tao-te-ching/tao-te-ching.txt) 47 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/tao-te-ching/tao-te-ching.md) 47 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/tao-te-ching-11f30f0fd860.zip) 1.1 MB
-- [This edition's record as data](https://sandiegotech.org/tao-te-ching/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/tao-te-ching/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/tao-te-ching/tao-te-ching.epub) 1.0 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/tao-te-ching/tao-te-ching.txt) 47 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/tao-te-ching/tao-te-ching.md) 47 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/tao-te-ching-11f30f0fd860.zip) 1.1 MB
+- [This edition's record as data](https://books.sandiegotech.org/tao-te-ching/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/tao-te-ching/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Analects](https://sandiegotech.org/analects/)[The Dhammapada](https://sandiegotech.org/dhammapada/)
+[The Analects](https://books.sandiegotech.org/analects/)[The Dhammapada](https://books.sandiegotech.org/dhammapada/)
 
-Read next: [The Analects](https://sandiegotech.org/analects/), [The Dhammapada](https://sandiegotech.org/dhammapada/), [Meditations](https://sandiegotech.org/meditations/)
+Read next: [The Analects](https://books.sandiegotech.org/analects/), [The Dhammapada](https://books.sandiegotech.org/dhammapada/), [Meditations](https://books.sandiegotech.org/meditations/)
 
 ---
 
@@ -2167,34 +2167,34 @@ The first 155 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 26 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter I](https://sandiegotech.org/dhammapada/chapter-1/)
+[Start at Chapter I](https://books.sandiegotech.org/dhammapada/chapter-1/)
 
-1. [Chapter I](https://sandiegotech.org/dhammapada/chapter-1/) The Twin Verses
-2. [Chapter II](https://sandiegotech.org/dhammapada/chapter-2/) Heedfulness
-3. [Chapter III](https://sandiegotech.org/dhammapada/chapter-3/) The Mind
-4. [Chapter IV](https://sandiegotech.org/dhammapada/chapter-4/) Flowers
-5. [Chapter V](https://sandiegotech.org/dhammapada/chapter-5/) The Fool
-6. [Chapter VI](https://sandiegotech.org/dhammapada/chapter-6/) The Wise
-7. [Chapter VII](https://sandiegotech.org/dhammapada/chapter-7/) The Arhat
-8. [Chapter VIII](https://sandiegotech.org/dhammapada/chapter-8/) The Thousands
-9. [Chapter IX](https://sandiegotech.org/dhammapada/chapter-9/) Evil
-10. [Chapter X](https://sandiegotech.org/dhammapada/chapter-10/) The Rod
-11. [Chapter XI](https://sandiegotech.org/dhammapada/chapter-11/) Old Age
-12. [Chapter XII](https://sandiegotech.org/dhammapada/chapter-12/) Self
-13. [Chapter XIII](https://sandiegotech.org/dhammapada/chapter-13/) The World
-14. [Chapter XIV](https://sandiegotech.org/dhammapada/chapter-14/) The Awakened One
-15. [Chapter XV](https://sandiegotech.org/dhammapada/chapter-15/) Happiness
-16. [Chapter XVI](https://sandiegotech.org/dhammapada/chapter-16/) What We Hold Dear
-17. [Chapter XVII](https://sandiegotech.org/dhammapada/chapter-17/) Anger
-18. [Chapter XVIII](https://sandiegotech.org/dhammapada/chapter-18/) Impurity
-19. [Chapter XIX](https://sandiegotech.org/dhammapada/chapter-19/) The Just
-20. [Chapter XX](https://sandiegotech.org/dhammapada/chapter-20/) The Path
-21. [Chapter XXI](https://sandiegotech.org/dhammapada/chapter-21/) Miscellaneous Verses
-22. [Chapter XXII](https://sandiegotech.org/dhammapada/chapter-22/) The Downward Course
-23. [Chapter XXIII](https://sandiegotech.org/dhammapada/chapter-23/) The Elephant
-24. [Chapter XXIV](https://sandiegotech.org/dhammapada/chapter-24/) Craving
-25. [Chapter XXV](https://sandiegotech.org/dhammapada/chapter-25/) The Monk
-26. [Chapter XXVI](https://sandiegotech.org/dhammapada/chapter-26/) The True Brahmin
+1. [Chapter I](https://books.sandiegotech.org/dhammapada/chapter-1/) The Twin Verses
+2. [Chapter II](https://books.sandiegotech.org/dhammapada/chapter-2/) Heedfulness
+3. [Chapter III](https://books.sandiegotech.org/dhammapada/chapter-3/) The Mind
+4. [Chapter IV](https://books.sandiegotech.org/dhammapada/chapter-4/) Flowers
+5. [Chapter V](https://books.sandiegotech.org/dhammapada/chapter-5/) The Fool
+6. [Chapter VI](https://books.sandiegotech.org/dhammapada/chapter-6/) The Wise
+7. [Chapter VII](https://books.sandiegotech.org/dhammapada/chapter-7/) The Arhat
+8. [Chapter VIII](https://books.sandiegotech.org/dhammapada/chapter-8/) The Thousands
+9. [Chapter IX](https://books.sandiegotech.org/dhammapada/chapter-9/) Evil
+10. [Chapter X](https://books.sandiegotech.org/dhammapada/chapter-10/) The Rod
+11. [Chapter XI](https://books.sandiegotech.org/dhammapada/chapter-11/) Old Age
+12. [Chapter XII](https://books.sandiegotech.org/dhammapada/chapter-12/) Self
+13. [Chapter XIII](https://books.sandiegotech.org/dhammapada/chapter-13/) The World
+14. [Chapter XIV](https://books.sandiegotech.org/dhammapada/chapter-14/) The Awakened One
+15. [Chapter XV](https://books.sandiegotech.org/dhammapada/chapter-15/) Happiness
+16. [Chapter XVI](https://books.sandiegotech.org/dhammapada/chapter-16/) What We Hold Dear
+17. [Chapter XVII](https://books.sandiegotech.org/dhammapada/chapter-17/) Anger
+18. [Chapter XVIII](https://books.sandiegotech.org/dhammapada/chapter-18/) Impurity
+19. [Chapter XIX](https://books.sandiegotech.org/dhammapada/chapter-19/) The Just
+20. [Chapter XX](https://books.sandiegotech.org/dhammapada/chapter-20/) The Path
+21. [Chapter XXI](https://books.sandiegotech.org/dhammapada/chapter-21/) Miscellaneous Verses
+22. [Chapter XXII](https://books.sandiegotech.org/dhammapada/chapter-22/) The Downward Course
+23. [Chapter XXIII](https://books.sandiegotech.org/dhammapada/chapter-23/) The Elephant
+24. [Chapter XXIV](https://books.sandiegotech.org/dhammapada/chapter-24/) Craving
+25. [Chapter XXV](https://books.sandiegotech.org/dhammapada/chapter-25/) The Monk
+26. [Chapter XXVI](https://books.sandiegotech.org/dhammapada/chapter-26/) The True Brahmin
 
 ## What this edition decided.
 
@@ -2208,7 +2208,7 @@ The review set these rules and swept the whole work for each.
 
 ### Where it differs from the older translations
 
-The edition records 79 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/dhammapada/translation/#differences), and in the app one tap from the text.
+The edition records 79 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/dhammapada/translation/#differences), and in the app one tap from the text.
 
 ### *manopubbangama dhamma*
 
@@ -2290,7 +2290,7 @@ The original Pali is not in the bundle yet. Bundling the original for every work
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/dhammapada/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/dhammapada/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -2326,20 +2326,20 @@ Cite this edition: The Dhammapada. Lectio Edition. San Diego Institute of Techno
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/dhammapada/dhammapada.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/dhammapada/dhammapada.txt) 66 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/dhammapada/dhammapada.md) 66 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/dhammapada-671536a76578.zip) 1.1 MB
-- [This edition's record as data](https://sandiegotech.org/dhammapada/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/dhammapada/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/dhammapada/dhammapada.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/dhammapada/dhammapada.txt) 66 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/dhammapada/dhammapada.md) 66 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/dhammapada-671536a76578.zip) 1.1 MB
+- [This edition's record as data](https://books.sandiegotech.org/dhammapada/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/dhammapada/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Tao Te Ching](https://sandiegotech.org/tao-te-ching/)[The Bhagavad Gita](https://sandiegotech.org/bhagavad-gita/)
+[The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/)[The Bhagavad Gita](https://books.sandiegotech.org/bhagavad-gita/)
 
-Read next: [The Bhagavad Gita](https://sandiegotech.org/bhagavad-gita/), [The Tao Te Ching](https://sandiegotech.org/tao-te-ching/), [Meditations](https://sandiegotech.org/meditations/)
+Read next: [The Bhagavad Gita](https://books.sandiegotech.org/bhagavad-gita/), [The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/), [Meditations](https://books.sandiegotech.org/meditations/)
 
 ---
 
@@ -2380,26 +2380,26 @@ The first 249 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 18 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter I](https://sandiegotech.org/bhagavad-gita/chapter-1/)
+[Start at Chapter I](https://books.sandiegotech.org/bhagavad-gita/chapter-1/)
 
-1. [Chapter I](https://sandiegotech.org/bhagavad-gita/chapter-1/) The Distress of Arjuna
-2. [Chapter II](https://sandiegotech.org/bhagavad-gita/chapter-2/) The Deathless Self and the Way of Action
-3. [Chapter III](https://sandiegotech.org/bhagavad-gita/chapter-3/) Action as Sacrifice
-4. [Chapter IV](https://sandiegotech.org/bhagavad-gita/chapter-4/) The Way of Knowledge and Sacrifice
-5. [Chapter V](https://sandiegotech.org/bhagavad-gita/chapter-5/) The Renouncing of Works
-6. [Chapter VI](https://sandiegotech.org/bhagavad-gita/chapter-6/) The Discipline of Meditation
-7. [Chapter VII](https://sandiegotech.org/bhagavad-gita/chapter-7/) Knowing the Supreme
-8. [Chapter VIII](https://sandiegotech.org/bhagavad-gita/chapter-8/) The Hour of Death and the Imperishable
-9. [Chapter IX](https://sandiegotech.org/bhagavad-gita/chapter-9/) The Royal Knowledge and the Royal Secret
-10. [Chapter X](https://sandiegotech.org/bhagavad-gita/chapter-10/) The Divine Glories
-11. [Chapter XI](https://sandiegotech.org/bhagavad-gita/chapter-11/) The Vision of the Universal Form
-12. [Chapter XII](https://sandiegotech.org/bhagavad-gita/chapter-12/) The Way of Devotion
-13. [Chapter XIII](https://sandiegotech.org/bhagavad-gita/chapter-13/) The Field and the Knower of the Field
-14. [Chapter XIV](https://sandiegotech.org/bhagavad-gita/chapter-14/) The Three Qualities of Nature
-15. [Chapter XV](https://sandiegotech.org/bhagavad-gita/chapter-15/) The Supreme Person
-16. [Chapter XVI](https://sandiegotech.org/bhagavad-gita/chapter-16/) The Divine and the Demonic
-17. [Chapter XVII](https://sandiegotech.org/bhagavad-gita/chapter-17/) The Threefold Faith
-18. [Chapter XVIII](https://sandiegotech.org/bhagavad-gita/chapter-18/) Freedom Through Surrender and Letting Go
+1. [Chapter I](https://books.sandiegotech.org/bhagavad-gita/chapter-1/) The Distress of Arjuna
+2. [Chapter II](https://books.sandiegotech.org/bhagavad-gita/chapter-2/) The Deathless Self and the Way of Action
+3. [Chapter III](https://books.sandiegotech.org/bhagavad-gita/chapter-3/) Action as Sacrifice
+4. [Chapter IV](https://books.sandiegotech.org/bhagavad-gita/chapter-4/) The Way of Knowledge and Sacrifice
+5. [Chapter V](https://books.sandiegotech.org/bhagavad-gita/chapter-5/) The Renouncing of Works
+6. [Chapter VI](https://books.sandiegotech.org/bhagavad-gita/chapter-6/) The Discipline of Meditation
+7. [Chapter VII](https://books.sandiegotech.org/bhagavad-gita/chapter-7/) Knowing the Supreme
+8. [Chapter VIII](https://books.sandiegotech.org/bhagavad-gita/chapter-8/) The Hour of Death and the Imperishable
+9. [Chapter IX](https://books.sandiegotech.org/bhagavad-gita/chapter-9/) The Royal Knowledge and the Royal Secret
+10. [Chapter X](https://books.sandiegotech.org/bhagavad-gita/chapter-10/) The Divine Glories
+11. [Chapter XI](https://books.sandiegotech.org/bhagavad-gita/chapter-11/) The Vision of the Universal Form
+12. [Chapter XII](https://books.sandiegotech.org/bhagavad-gita/chapter-12/) The Way of Devotion
+13. [Chapter XIII](https://books.sandiegotech.org/bhagavad-gita/chapter-13/) The Field and the Knower of the Field
+14. [Chapter XIV](https://books.sandiegotech.org/bhagavad-gita/chapter-14/) The Three Qualities of Nature
+15. [Chapter XV](https://books.sandiegotech.org/bhagavad-gita/chapter-15/) The Supreme Person
+16. [Chapter XVI](https://books.sandiegotech.org/bhagavad-gita/chapter-16/) The Divine and the Demonic
+17. [Chapter XVII](https://books.sandiegotech.org/bhagavad-gita/chapter-17/) The Threefold Faith
+18. [Chapter XVIII](https://books.sandiegotech.org/bhagavad-gita/chapter-18/) Freedom Through Surrender and Letting Go
 
 ## What this edition decided.
 
@@ -2413,7 +2413,7 @@ The review wrote a term sheet for the whole work and brought every chapter into 
 
 ### Where it differs from the older translations
 
-The edition records 60 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/bhagavad-gita/translation/#differences), and in the app one tap from the text.
+The edition records 60 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/bhagavad-gita/translation/#differences), and in the app one tap from the text.
 
 ### *karmany evadhikaras te*
 
@@ -2495,7 +2495,7 @@ The original Sanskrit is not in the bundle yet. Bundling the original for every 
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/bhagavad-gita/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/bhagavad-gita/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -2529,20 +2529,20 @@ Cite this edition: The Bhagavad Gita. Lectio Edition. San Diego Institute of Tec
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.txt) 110 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/bhagavad-gita/bhagavad-gita.md) 110 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/bhagavad-gita-7738bb430192.zip) 1.2 MB
-- [This edition's record as data](https://sandiegotech.org/bhagavad-gita/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/bhagavad-gita/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/bhagavad-gita/bhagavad-gita.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/bhagavad-gita/bhagavad-gita.txt) 110 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/bhagavad-gita/bhagavad-gita.md) 110 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/bhagavad-gita-7738bb430192.zip) 1.2 MB
+- [This edition's record as data](https://books.sandiegotech.org/bhagavad-gita/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/bhagavad-gita/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Dhammapada](https://sandiegotech.org/dhammapada/)[The Epic of Gilgamesh](https://sandiegotech.org/gilgamesh/)
+[The Dhammapada](https://books.sandiegotech.org/dhammapada/)[The Epic of Gilgamesh](https://books.sandiegotech.org/gilgamesh/)
 
-Read next: [The Dhammapada](https://sandiegotech.org/dhammapada/), [The Tao Te Ching](https://sandiegotech.org/tao-te-ching/), [Genesis](https://sandiegotech.org/genesis/)
+Read next: [The Dhammapada](https://books.sandiegotech.org/dhammapada/), [The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/), [Genesis](https://books.sandiegotech.org/genesis/)
 
 ---
 
@@ -2583,19 +2583,19 @@ The first 198 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 11 tablets, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Tablet I](https://sandiegotech.org/gilgamesh/tablet-1/)
+[Start at Tablet I](https://books.sandiegotech.org/gilgamesh/tablet-1/)
 
-1. [Tablet I](https://sandiegotech.org/gilgamesh/tablet-1/) The Coming of Enkidu
-2. [Tablet II](https://sandiegotech.org/gilgamesh/tablet-2/) Bread, Beer, and the Wrestling at the Gate
-3. [Tablet III](https://sandiegotech.org/gilgamesh/tablet-3/) The Mother's Prayer
-4. [Tablet IV](https://sandiegotech.org/gilgamesh/tablet-4/) The Road to the Cedars
-5. [Tablet V](https://sandiegotech.org/gilgamesh/tablet-5/) Humbaba and the Cedars
-6. [Tablet VI](https://sandiegotech.org/gilgamesh/tablet-6/) Ishtar and the Bull of Heaven
-7. [Tablet VII](https://sandiegotech.org/gilgamesh/tablet-7/) The Doom of Enkidu
-8. [Tablet VIII](https://sandiegotech.org/gilgamesh/tablet-8/) The Mourning of Gilgamesh
-9. [Tablet IX](https://sandiegotech.org/gilgamesh/tablet-9/) The Road of the Sun
-10. [Tablet X](https://sandiegotech.org/gilgamesh/tablet-10/) The Ale-Wife, the Boatman, and the Waters of Death
-11. [Tablet XI](https://sandiegotech.org/gilgamesh/tablet-11/) The Flood, the Plant, and the Walls of Uruk
+1. [Tablet I](https://books.sandiegotech.org/gilgamesh/tablet-1/) The Coming of Enkidu
+2. [Tablet II](https://books.sandiegotech.org/gilgamesh/tablet-2/) Bread, Beer, and the Wrestling at the Gate
+3. [Tablet III](https://books.sandiegotech.org/gilgamesh/tablet-3/) The Mother's Prayer
+4. [Tablet IV](https://books.sandiegotech.org/gilgamesh/tablet-4/) The Road to the Cedars
+5. [Tablet V](https://books.sandiegotech.org/gilgamesh/tablet-5/) Humbaba and the Cedars
+6. [Tablet VI](https://books.sandiegotech.org/gilgamesh/tablet-6/) Ishtar and the Bull of Heaven
+7. [Tablet VII](https://books.sandiegotech.org/gilgamesh/tablet-7/) The Doom of Enkidu
+8. [Tablet VIII](https://books.sandiegotech.org/gilgamesh/tablet-8/) The Mourning of Gilgamesh
+9. [Tablet IX](https://books.sandiegotech.org/gilgamesh/tablet-9/) The Road of the Sun
+10. [Tablet X](https://books.sandiegotech.org/gilgamesh/tablet-10/) The Ale-Wife, the Boatman, and the Waters of Death
+11. [Tablet XI](https://books.sandiegotech.org/gilgamesh/tablet-11/) The Flood, the Plant, and the Walls of Uruk
 
 ## What this edition decided.
 
@@ -2609,7 +2609,7 @@ The first draft added to the story. It explained, moralized and supplied feeling
 
 ### Where it differs from the older translations
 
-The edition records 33 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/gilgamesh/translation/#differences), and in the app one tap from the text.
+The edition records 33 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/gilgamesh/translation/#differences), and in the app one tap from the text.
 
 ### *sha naqba imuru*
 
@@ -2687,7 +2687,7 @@ No older translation of Gilgamesh is in the bundle. The public-domain versions a
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/gilgamesh/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/gilgamesh/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -2729,20 +2729,20 @@ Cite this edition: The Epic of Gilgamesh. Lectio Edition. San Diego Institute of
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/gilgamesh/gilgamesh.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/gilgamesh/gilgamesh.txt) 79 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/gilgamesh/gilgamesh.md) 79 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/gilgamesh-d3b097a6d7e5.zip) 1.1 MB
-- [This edition's record as data](https://sandiegotech.org/gilgamesh/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/gilgamesh/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/gilgamesh/gilgamesh.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/gilgamesh/gilgamesh.txt) 79 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/gilgamesh/gilgamesh.md) 79 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/gilgamesh-d3b097a6d7e5.zip) 1.1 MB
+- [This edition's record as data](https://books.sandiegotech.org/gilgamesh/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/gilgamesh/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Bhagavad Gita](https://sandiegotech.org/bhagavad-gita/)[Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/)
+[The Bhagavad Gita](https://books.sandiegotech.org/bhagavad-gita/)[Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/)
 
-Read next: [Genesis](https://sandiegotech.org/genesis/), [The Iliad](https://sandiegotech.org/iliad/), [The Odyssey](https://sandiegotech.org/odyssey/)
+Read next: [Genesis](https://books.sandiegotech.org/genesis/), [The Iliad](https://books.sandiegotech.org/iliad/), [The Odyssey](https://books.sandiegotech.org/odyssey/)
 
 ---
 
@@ -2783,18 +2783,18 @@ The first 205 words of the Lectio Edition, as they stand in the bundle the app r
 
 All ten books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/nicomachean-ethics/book-1/)
+[Start at Book I](https://books.sandiegotech.org/nicomachean-ethics/book-1/)
 
-1. [Book I](https://sandiegotech.org/nicomachean-ethics/book-1/) The Good for Man
-2. [Book II](https://sandiegotech.org/nicomachean-ethics/book-2/) Virtue as a Mean
-3. [Book III](https://sandiegotech.org/nicomachean-ethics/book-3/) Choice, Courage, and Temperance
-4. [Book IV](https://sandiegotech.org/nicomachean-ethics/book-4/) The Virtues of Character
-5. [Book V](https://sandiegotech.org/nicomachean-ethics/book-5/) Justice
-6. [Book VI](https://sandiegotech.org/nicomachean-ethics/book-6/) Practical Wisdom
-7. [Book VII](https://sandiegotech.org/nicomachean-ethics/book-7/) Self-Control and Pleasure
-8. [Book VIII](https://sandiegotech.org/nicomachean-ethics/book-8/) Friendship
-9. [Book IX](https://sandiegotech.org/nicomachean-ethics/book-9/) Self-Love and the Need for Friends
-10. [Book X](https://sandiegotech.org/nicomachean-ethics/book-10/) Pleasure and the Contemplative Life
+1. [Book I](https://books.sandiegotech.org/nicomachean-ethics/book-1/) The Good for Man
+2. [Book II](https://books.sandiegotech.org/nicomachean-ethics/book-2/) Virtue as a Mean
+3. [Book III](https://books.sandiegotech.org/nicomachean-ethics/book-3/) Choice, Courage, and Temperance
+4. [Book IV](https://books.sandiegotech.org/nicomachean-ethics/book-4/) The Virtues of Character
+5. [Book V](https://books.sandiegotech.org/nicomachean-ethics/book-5/) Justice
+6. [Book VI](https://books.sandiegotech.org/nicomachean-ethics/book-6/) Practical Wisdom
+7. [Book VII](https://books.sandiegotech.org/nicomachean-ethics/book-7/) Self-Control and Pleasure
+8. [Book VIII](https://books.sandiegotech.org/nicomachean-ethics/book-8/) Friendship
+9. [Book IX](https://books.sandiegotech.org/nicomachean-ethics/book-9/) Self-Love and the Need for Friends
+10. [Book X](https://books.sandiegotech.org/nicomachean-ethics/book-10/) Pleasure and the Contemplative Life
 
 ## What this edition decided.
 
@@ -2810,7 +2810,7 @@ This edition took more correction than any other: 206 fixes, most of them to mak
 
 ### Where it differs from the older translations
 
-The edition records 30 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/nicomachean-ethics/translation/#differences), and in the app one tap from the text.
+The edition records 30 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/nicomachean-ethics/translation/#differences), and in the app one tap from the text.
 
 ### εὐδαιμονία (*eudaimonia*)
 
@@ -2902,7 +2902,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/nicomachean-ethics/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/nicomachean-ethics/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -2939,20 +2939,20 @@ Cite this edition: Aristotle. Nicomachean Ethics. Lectio Edition. San Diego Inst
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.epub) 1.2 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.txt) 408 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/nicomachean-ethics/nicomachean-ethics.md) 408 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/nicomachean-ethics-859300acac94.zip) 1.4 MB
-- [This edition's record as data](https://sandiegotech.org/nicomachean-ethics/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/nicomachean-ethics/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/nicomachean-ethics/nicomachean-ethics.epub) 1.2 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/nicomachean-ethics/nicomachean-ethics.txt) 408 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/nicomachean-ethics/nicomachean-ethics.md) 408 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/nicomachean-ethics-859300acac94.zip) 1.4 MB
+- [This edition's record as data](https://books.sandiegotech.org/nicomachean-ethics/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/nicomachean-ethics/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Epic of Gilgamesh](https://sandiegotech.org/gilgamesh/)[Confessions](https://sandiegotech.org/confessions/)
+[The Epic of Gilgamesh](https://books.sandiegotech.org/gilgamesh/)[Confessions](https://books.sandiegotech.org/confessions/)
 
-Read next: [The Republic](https://sandiegotech.org/republic/), [Meditations](https://sandiegotech.org/meditations/), [The Analects](https://sandiegotech.org/analects/)
+Read next: [The Republic](https://books.sandiegotech.org/republic/), [Meditations](https://books.sandiegotech.org/meditations/), [The Analects](https://books.sandiegotech.org/analects/)
 
 ---
 
@@ -2991,21 +2991,21 @@ The first 227 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 13 books, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Book I](https://sandiegotech.org/confessions/book-1/)
+[Start at Book I](https://books.sandiegotech.org/confessions/book-1/)
 
-1. [Book I](https://sandiegotech.org/confessions/book-1/) Infancy and Boyhood
-2. [Book II](https://sandiegotech.org/confessions/book-2/) The Stolen Pears
-3. [Book III](https://sandiegotech.org/confessions/book-3/) The Cauldron of Carthage
-4. [Book IV](https://sandiegotech.org/confessions/book-4/) The Death of a Friend
-5. [Book V](https://sandiegotech.org/confessions/book-5/) Faustus and Ambrose
-6. [Book VI](https://sandiegotech.org/confessions/book-6/) More Wretched, and You Nearer
-7. [Book VII](https://sandiegotech.org/confessions/book-7/) The Unchangeable Light
-8. [Book VIII](https://sandiegotech.org/confessions/book-8/) Take It and Read
-9. [Book IX](https://sandiegotech.org/confessions/book-9/) Baptism, and the Death of Monica
-10. [Book X](https://sandiegotech.org/confessions/book-10/) The Palaces of Memory
-11. [Book XI](https://sandiegotech.org/confessions/book-11/) Time and Eternity
-12. [Book XII](https://sandiegotech.org/confessions/book-12/) The Heaven of Heavens
-13. [Book XIII](https://sandiegotech.org/confessions/book-13/) The Sabbath Without Evening
+1. [Book I](https://books.sandiegotech.org/confessions/book-1/) Infancy and Boyhood
+2. [Book II](https://books.sandiegotech.org/confessions/book-2/) The Stolen Pears
+3. [Book III](https://books.sandiegotech.org/confessions/book-3/) The Cauldron of Carthage
+4. [Book IV](https://books.sandiegotech.org/confessions/book-4/) The Death of a Friend
+5. [Book V](https://books.sandiegotech.org/confessions/book-5/) Faustus and Ambrose
+6. [Book VI](https://books.sandiegotech.org/confessions/book-6/) More Wretched, and You Nearer
+7. [Book VII](https://books.sandiegotech.org/confessions/book-7/) The Unchangeable Light
+8. [Book VIII](https://books.sandiegotech.org/confessions/book-8/) Take It and Read
+9. [Book IX](https://books.sandiegotech.org/confessions/book-9/) Baptism, and the Death of Monica
+10. [Book X](https://books.sandiegotech.org/confessions/book-10/) The Palaces of Memory
+11. [Book XI](https://books.sandiegotech.org/confessions/book-11/) Time and Eternity
+12. [Book XII](https://books.sandiegotech.org/confessions/book-12/) The Heaven of Heavens
+13. [Book XIII](https://books.sandiegotech.org/confessions/book-13/) The Sabbath Without Evening
 
 ## What this edition decided.
 
@@ -3020,7 +3020,7 @@ The review set these rules for the whole work.
 
 ### Where it differs from the older translations
 
-The edition records 39 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/confessions/translation/#differences), and in the app one tap from the text.
+The edition records 39 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/confessions/translation/#differences), and in the app one tap from the text.
 
 ### *inquietum est cor nostrum, donec requiescat in te*
 
@@ -3112,7 +3112,7 @@ The original Latin is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/confessions/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/confessions/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -3147,20 +3147,20 @@ Cite this edition: Saint Augustine. Confessions. Lectio Edition. San Diego Insti
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/confessions/confessions.epub) 1.3 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/confessions/confessions.txt) 606 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/confessions/confessions.md) 606 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/confessions-86d9dac7deb4.zip) 1.5 MB
-- [This edition's record as data](https://sandiegotech.org/confessions/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/confessions/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/confessions/confessions.epub) 1.3 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/confessions/confessions.txt) 606 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/confessions/confessions.md) 606 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/confessions-86d9dac7deb4.zip) 1.5 MB
+- [This edition's record as data](https://books.sandiegotech.org/confessions/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/confessions/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/)[The Divine Comedy](https://sandiegotech.org/divine-comedy/)
+[Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/)[The Divine Comedy](https://books.sandiegotech.org/divine-comedy/)
 
-Read next: [The Gospel of Mark](https://sandiegotech.org/mark/), [Meditations](https://sandiegotech.org/meditations/), [The Divine Comedy](https://sandiegotech.org/divine-comedy/)
+Read next: [The Gospel of Mark](https://books.sandiegotech.org/mark/), [Meditations](https://books.sandiegotech.org/meditations/), [The Divine Comedy](https://books.sandiegotech.org/divine-comedy/)
 
 ---
 
@@ -3221,108 +3221,108 @@ The first 150 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 100 cantos, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Inferno: Canto I](https://sandiegotech.org/divine-comedy/inferno-canto-1/)
+[Start at Inferno: Canto I](https://books.sandiegotech.org/divine-comedy/inferno-canto-1/)
 
-1. [Inferno: Canto I](https://sandiegotech.org/divine-comedy/inferno-canto-1/)
-2. [Inferno: Canto II](https://sandiegotech.org/divine-comedy/inferno-canto-2/)
-3. [Inferno: Canto III](https://sandiegotech.org/divine-comedy/inferno-canto-3/)
-4. [Inferno: Canto IV](https://sandiegotech.org/divine-comedy/inferno-canto-4/)
-5. [Inferno: Canto V](https://sandiegotech.org/divine-comedy/inferno-canto-5/)
-6. [Inferno: Canto VI](https://sandiegotech.org/divine-comedy/inferno-canto-6/)
-7. [Inferno: Canto VII](https://sandiegotech.org/divine-comedy/inferno-canto-7/)
-8. [Inferno: Canto VIII](https://sandiegotech.org/divine-comedy/inferno-canto-8/)
-9. [Inferno: Canto IX](https://sandiegotech.org/divine-comedy/inferno-canto-9/)
-10. [Inferno: Canto X](https://sandiegotech.org/divine-comedy/inferno-canto-10/)
-11. [Inferno: Canto XI](https://sandiegotech.org/divine-comedy/inferno-canto-11/)
-12. [Inferno: Canto XII](https://sandiegotech.org/divine-comedy/inferno-canto-12/)
-13. [Inferno: Canto XIII](https://sandiegotech.org/divine-comedy/inferno-canto-13/)
-14. [Inferno: Canto XIV](https://sandiegotech.org/divine-comedy/inferno-canto-14/)
-15. [Inferno: Canto XV](https://sandiegotech.org/divine-comedy/inferno-canto-15/)
-16. [Inferno: Canto XVI](https://sandiegotech.org/divine-comedy/inferno-canto-16/)
-17. [Inferno: Canto XVII](https://sandiegotech.org/divine-comedy/inferno-canto-17/)
-18. [Inferno: Canto XVIII](https://sandiegotech.org/divine-comedy/inferno-canto-18/)
-19. [Inferno: Canto XIX](https://sandiegotech.org/divine-comedy/inferno-canto-19/)
-20. [Inferno: Canto XX](https://sandiegotech.org/divine-comedy/inferno-canto-20/)
-21. [Inferno: Canto XXI](https://sandiegotech.org/divine-comedy/inferno-canto-21/)
-22. [Inferno: Canto XXII](https://sandiegotech.org/divine-comedy/inferno-canto-22/)
-23. [Inferno: Canto XXIII](https://sandiegotech.org/divine-comedy/inferno-canto-23/)
-24. [Inferno: Canto XXIV](https://sandiegotech.org/divine-comedy/inferno-canto-24/)
-25. [Inferno: Canto XXV](https://sandiegotech.org/divine-comedy/inferno-canto-25/)
-26. [Inferno: Canto XXVI](https://sandiegotech.org/divine-comedy/inferno-canto-26/)
-27. [Inferno: Canto XXVII](https://sandiegotech.org/divine-comedy/inferno-canto-27/)
-28. [Inferno: Canto XXVIII](https://sandiegotech.org/divine-comedy/inferno-canto-28/)
-29. [Inferno: Canto XXIX](https://sandiegotech.org/divine-comedy/inferno-canto-29/)
-30. [Inferno: Canto XXX](https://sandiegotech.org/divine-comedy/inferno-canto-30/)
-31. [Inferno: Canto XXXI](https://sandiegotech.org/divine-comedy/inferno-canto-31/)
-32. [Inferno: Canto XXXII](https://sandiegotech.org/divine-comedy/inferno-canto-32/)
-33. [Inferno: Canto XXXIII](https://sandiegotech.org/divine-comedy/inferno-canto-33/)
-34. [Inferno: Canto XXXIV](https://sandiegotech.org/divine-comedy/inferno-canto-34/)
-35. [Purgatorio: Canto I](https://sandiegotech.org/divine-comedy/purgatorio-canto-1/)
-36. [Purgatorio: Canto II](https://sandiegotech.org/divine-comedy/purgatorio-canto-2/)
-37. [Purgatorio: Canto III](https://sandiegotech.org/divine-comedy/purgatorio-canto-3/)
-38. [Purgatorio: Canto IV](https://sandiegotech.org/divine-comedy/purgatorio-canto-4/)
-39. [Purgatorio: Canto V](https://sandiegotech.org/divine-comedy/purgatorio-canto-5/)
-40. [Purgatorio: Canto VI](https://sandiegotech.org/divine-comedy/purgatorio-canto-6/)
-41. [Purgatorio: Canto VII](https://sandiegotech.org/divine-comedy/purgatorio-canto-7/)
-42. [Purgatorio: Canto VIII](https://sandiegotech.org/divine-comedy/purgatorio-canto-8/)
-43. [Purgatorio: Canto IX](https://sandiegotech.org/divine-comedy/purgatorio-canto-9/)
-44. [Purgatorio: Canto X](https://sandiegotech.org/divine-comedy/purgatorio-canto-10/)
-45. [Purgatorio: Canto XI](https://sandiegotech.org/divine-comedy/purgatorio-canto-11/)
-46. [Purgatorio: Canto XII](https://sandiegotech.org/divine-comedy/purgatorio-canto-12/)
-47. [Purgatorio: Canto XIII](https://sandiegotech.org/divine-comedy/purgatorio-canto-13/)
-48. [Purgatorio: Canto XIV](https://sandiegotech.org/divine-comedy/purgatorio-canto-14/)
-49. [Purgatorio: Canto XV](https://sandiegotech.org/divine-comedy/purgatorio-canto-15/)
-50. [Purgatorio: Canto XVI](https://sandiegotech.org/divine-comedy/purgatorio-canto-16/)
-51. [Purgatorio: Canto XVII](https://sandiegotech.org/divine-comedy/purgatorio-canto-17/)
-52. [Purgatorio: Canto XVIII](https://sandiegotech.org/divine-comedy/purgatorio-canto-18/)
-53. [Purgatorio: Canto XIX](https://sandiegotech.org/divine-comedy/purgatorio-canto-19/)
-54. [Purgatorio: Canto XX](https://sandiegotech.org/divine-comedy/purgatorio-canto-20/)
-55. [Purgatorio: Canto XXI](https://sandiegotech.org/divine-comedy/purgatorio-canto-21/)
-56. [Purgatorio: Canto XXII](https://sandiegotech.org/divine-comedy/purgatorio-canto-22/)
-57. [Purgatorio: Canto XXIII](https://sandiegotech.org/divine-comedy/purgatorio-canto-23/)
-58. [Purgatorio: Canto XXIV](https://sandiegotech.org/divine-comedy/purgatorio-canto-24/)
-59. [Purgatorio: Canto XXV](https://sandiegotech.org/divine-comedy/purgatorio-canto-25/)
-60. [Purgatorio: Canto XXVI](https://sandiegotech.org/divine-comedy/purgatorio-canto-26/)
-61. [Purgatorio: Canto XXVII](https://sandiegotech.org/divine-comedy/purgatorio-canto-27/)
-62. [Purgatorio: Canto XXVIII](https://sandiegotech.org/divine-comedy/purgatorio-canto-28/)
-63. [Purgatorio: Canto XXIX](https://sandiegotech.org/divine-comedy/purgatorio-canto-29/)
-64. [Purgatorio: Canto XXX](https://sandiegotech.org/divine-comedy/purgatorio-canto-30/)
-65. [Purgatorio: Canto XXXI](https://sandiegotech.org/divine-comedy/purgatorio-canto-31/)
-66. [Purgatorio: Canto XXXII](https://sandiegotech.org/divine-comedy/purgatorio-canto-32/)
-67. [Purgatorio: Canto XXXIII](https://sandiegotech.org/divine-comedy/purgatorio-canto-33/)
-68. [Paradiso: Canto I](https://sandiegotech.org/divine-comedy/paradiso-canto-1/)
-69. [Paradiso: Canto II](https://sandiegotech.org/divine-comedy/paradiso-canto-2/)
-70. [Paradiso: Canto III](https://sandiegotech.org/divine-comedy/paradiso-canto-3/)
-71. [Paradiso: Canto IV](https://sandiegotech.org/divine-comedy/paradiso-canto-4/)
-72. [Paradiso: Canto V](https://sandiegotech.org/divine-comedy/paradiso-canto-5/)
-73. [Paradiso: Canto VI](https://sandiegotech.org/divine-comedy/paradiso-canto-6/)
-74. [Paradiso: Canto VII](https://sandiegotech.org/divine-comedy/paradiso-canto-7/)
-75. [Paradiso: Canto VIII](https://sandiegotech.org/divine-comedy/paradiso-canto-8/)
-76. [Paradiso: Canto IX](https://sandiegotech.org/divine-comedy/paradiso-canto-9/)
-77. [Paradiso: Canto X](https://sandiegotech.org/divine-comedy/paradiso-canto-10/)
-78. [Paradiso: Canto XI](https://sandiegotech.org/divine-comedy/paradiso-canto-11/)
-79. [Paradiso: Canto XII](https://sandiegotech.org/divine-comedy/paradiso-canto-12/)
-80. [Paradiso: Canto XIII](https://sandiegotech.org/divine-comedy/paradiso-canto-13/)
-81. [Paradiso: Canto XIV](https://sandiegotech.org/divine-comedy/paradiso-canto-14/)
-82. [Paradiso: Canto XV](https://sandiegotech.org/divine-comedy/paradiso-canto-15/)
-83. [Paradiso: Canto XVI](https://sandiegotech.org/divine-comedy/paradiso-canto-16/)
-84. [Paradiso: Canto XVII](https://sandiegotech.org/divine-comedy/paradiso-canto-17/)
-85. [Paradiso: Canto XVIII](https://sandiegotech.org/divine-comedy/paradiso-canto-18/)
-86. [Paradiso: Canto XIX](https://sandiegotech.org/divine-comedy/paradiso-canto-19/)
-87. [Paradiso: Canto XX](https://sandiegotech.org/divine-comedy/paradiso-canto-20/)
-88. [Paradiso: Canto XXI](https://sandiegotech.org/divine-comedy/paradiso-canto-21/)
-89. [Paradiso: Canto XXII](https://sandiegotech.org/divine-comedy/paradiso-canto-22/)
-90. [Paradiso: Canto XXIII](https://sandiegotech.org/divine-comedy/paradiso-canto-23/)
-91. [Paradiso: Canto XXIV](https://sandiegotech.org/divine-comedy/paradiso-canto-24/)
-92. [Paradiso: Canto XXV](https://sandiegotech.org/divine-comedy/paradiso-canto-25/)
-93. [Paradiso: Canto XXVI](https://sandiegotech.org/divine-comedy/paradiso-canto-26/)
-94. [Paradiso: Canto XXVII](https://sandiegotech.org/divine-comedy/paradiso-canto-27/)
-95. [Paradiso: Canto XXVIII](https://sandiegotech.org/divine-comedy/paradiso-canto-28/)
-96. [Paradiso: Canto XXIX](https://sandiegotech.org/divine-comedy/paradiso-canto-29/)
-97. [Paradiso: Canto XXX](https://sandiegotech.org/divine-comedy/paradiso-canto-30/)
-98. [Paradiso: Canto XXXI](https://sandiegotech.org/divine-comedy/paradiso-canto-31/)
-99. [Paradiso: Canto XXXII](https://sandiegotech.org/divine-comedy/paradiso-canto-32/)
-100. [Paradiso: Canto XXXIII](https://sandiegotech.org/divine-comedy/paradiso-canto-33/)
+1. [Inferno: Canto I](https://books.sandiegotech.org/divine-comedy/inferno-canto-1/)
+2. [Inferno: Canto II](https://books.sandiegotech.org/divine-comedy/inferno-canto-2/)
+3. [Inferno: Canto III](https://books.sandiegotech.org/divine-comedy/inferno-canto-3/)
+4. [Inferno: Canto IV](https://books.sandiegotech.org/divine-comedy/inferno-canto-4/)
+5. [Inferno: Canto V](https://books.sandiegotech.org/divine-comedy/inferno-canto-5/)
+6. [Inferno: Canto VI](https://books.sandiegotech.org/divine-comedy/inferno-canto-6/)
+7. [Inferno: Canto VII](https://books.sandiegotech.org/divine-comedy/inferno-canto-7/)
+8. [Inferno: Canto VIII](https://books.sandiegotech.org/divine-comedy/inferno-canto-8/)
+9. [Inferno: Canto IX](https://books.sandiegotech.org/divine-comedy/inferno-canto-9/)
+10. [Inferno: Canto X](https://books.sandiegotech.org/divine-comedy/inferno-canto-10/)
+11. [Inferno: Canto XI](https://books.sandiegotech.org/divine-comedy/inferno-canto-11/)
+12. [Inferno: Canto XII](https://books.sandiegotech.org/divine-comedy/inferno-canto-12/)
+13. [Inferno: Canto XIII](https://books.sandiegotech.org/divine-comedy/inferno-canto-13/)
+14. [Inferno: Canto XIV](https://books.sandiegotech.org/divine-comedy/inferno-canto-14/)
+15. [Inferno: Canto XV](https://books.sandiegotech.org/divine-comedy/inferno-canto-15/)
+16. [Inferno: Canto XVI](https://books.sandiegotech.org/divine-comedy/inferno-canto-16/)
+17. [Inferno: Canto XVII](https://books.sandiegotech.org/divine-comedy/inferno-canto-17/)
+18. [Inferno: Canto XVIII](https://books.sandiegotech.org/divine-comedy/inferno-canto-18/)
+19. [Inferno: Canto XIX](https://books.sandiegotech.org/divine-comedy/inferno-canto-19/)
+20. [Inferno: Canto XX](https://books.sandiegotech.org/divine-comedy/inferno-canto-20/)
+21. [Inferno: Canto XXI](https://books.sandiegotech.org/divine-comedy/inferno-canto-21/)
+22. [Inferno: Canto XXII](https://books.sandiegotech.org/divine-comedy/inferno-canto-22/)
+23. [Inferno: Canto XXIII](https://books.sandiegotech.org/divine-comedy/inferno-canto-23/)
+24. [Inferno: Canto XXIV](https://books.sandiegotech.org/divine-comedy/inferno-canto-24/)
+25. [Inferno: Canto XXV](https://books.sandiegotech.org/divine-comedy/inferno-canto-25/)
+26. [Inferno: Canto XXVI](https://books.sandiegotech.org/divine-comedy/inferno-canto-26/)
+27. [Inferno: Canto XXVII](https://books.sandiegotech.org/divine-comedy/inferno-canto-27/)
+28. [Inferno: Canto XXVIII](https://books.sandiegotech.org/divine-comedy/inferno-canto-28/)
+29. [Inferno: Canto XXIX](https://books.sandiegotech.org/divine-comedy/inferno-canto-29/)
+30. [Inferno: Canto XXX](https://books.sandiegotech.org/divine-comedy/inferno-canto-30/)
+31. [Inferno: Canto XXXI](https://books.sandiegotech.org/divine-comedy/inferno-canto-31/)
+32. [Inferno: Canto XXXII](https://books.sandiegotech.org/divine-comedy/inferno-canto-32/)
+33. [Inferno: Canto XXXIII](https://books.sandiegotech.org/divine-comedy/inferno-canto-33/)
+34. [Inferno: Canto XXXIV](https://books.sandiegotech.org/divine-comedy/inferno-canto-34/)
+35. [Purgatorio: Canto I](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-1/)
+36. [Purgatorio: Canto II](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-2/)
+37. [Purgatorio: Canto III](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-3/)
+38. [Purgatorio: Canto IV](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-4/)
+39. [Purgatorio: Canto V](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-5/)
+40. [Purgatorio: Canto VI](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-6/)
+41. [Purgatorio: Canto VII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-7/)
+42. [Purgatorio: Canto VIII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-8/)
+43. [Purgatorio: Canto IX](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-9/)
+44. [Purgatorio: Canto X](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-10/)
+45. [Purgatorio: Canto XI](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-11/)
+46. [Purgatorio: Canto XII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-12/)
+47. [Purgatorio: Canto XIII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-13/)
+48. [Purgatorio: Canto XIV](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-14/)
+49. [Purgatorio: Canto XV](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-15/)
+50. [Purgatorio: Canto XVI](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-16/)
+51. [Purgatorio: Canto XVII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-17/)
+52. [Purgatorio: Canto XVIII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-18/)
+53. [Purgatorio: Canto XIX](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-19/)
+54. [Purgatorio: Canto XX](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-20/)
+55. [Purgatorio: Canto XXI](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-21/)
+56. [Purgatorio: Canto XXII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-22/)
+57. [Purgatorio: Canto XXIII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-23/)
+58. [Purgatorio: Canto XXIV](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-24/)
+59. [Purgatorio: Canto XXV](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-25/)
+60. [Purgatorio: Canto XXVI](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-26/)
+61. [Purgatorio: Canto XXVII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-27/)
+62. [Purgatorio: Canto XXVIII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-28/)
+63. [Purgatorio: Canto XXIX](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-29/)
+64. [Purgatorio: Canto XXX](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-30/)
+65. [Purgatorio: Canto XXXI](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-31/)
+66. [Purgatorio: Canto XXXII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-32/)
+67. [Purgatorio: Canto XXXIII](https://books.sandiegotech.org/divine-comedy/purgatorio-canto-33/)
+68. [Paradiso: Canto I](https://books.sandiegotech.org/divine-comedy/paradiso-canto-1/)
+69. [Paradiso: Canto II](https://books.sandiegotech.org/divine-comedy/paradiso-canto-2/)
+70. [Paradiso: Canto III](https://books.sandiegotech.org/divine-comedy/paradiso-canto-3/)
+71. [Paradiso: Canto IV](https://books.sandiegotech.org/divine-comedy/paradiso-canto-4/)
+72. [Paradiso: Canto V](https://books.sandiegotech.org/divine-comedy/paradiso-canto-5/)
+73. [Paradiso: Canto VI](https://books.sandiegotech.org/divine-comedy/paradiso-canto-6/)
+74. [Paradiso: Canto VII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-7/)
+75. [Paradiso: Canto VIII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-8/)
+76. [Paradiso: Canto IX](https://books.sandiegotech.org/divine-comedy/paradiso-canto-9/)
+77. [Paradiso: Canto X](https://books.sandiegotech.org/divine-comedy/paradiso-canto-10/)
+78. [Paradiso: Canto XI](https://books.sandiegotech.org/divine-comedy/paradiso-canto-11/)
+79. [Paradiso: Canto XII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-12/)
+80. [Paradiso: Canto XIII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-13/)
+81. [Paradiso: Canto XIV](https://books.sandiegotech.org/divine-comedy/paradiso-canto-14/)
+82. [Paradiso: Canto XV](https://books.sandiegotech.org/divine-comedy/paradiso-canto-15/)
+83. [Paradiso: Canto XVI](https://books.sandiegotech.org/divine-comedy/paradiso-canto-16/)
+84. [Paradiso: Canto XVII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-17/)
+85. [Paradiso: Canto XVIII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-18/)
+86. [Paradiso: Canto XIX](https://books.sandiegotech.org/divine-comedy/paradiso-canto-19/)
+87. [Paradiso: Canto XX](https://books.sandiegotech.org/divine-comedy/paradiso-canto-20/)
+88. [Paradiso: Canto XXI](https://books.sandiegotech.org/divine-comedy/paradiso-canto-21/)
+89. [Paradiso: Canto XXII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-22/)
+90. [Paradiso: Canto XXIII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-23/)
+91. [Paradiso: Canto XXIV](https://books.sandiegotech.org/divine-comedy/paradiso-canto-24/)
+92. [Paradiso: Canto XXV](https://books.sandiegotech.org/divine-comedy/paradiso-canto-25/)
+93. [Paradiso: Canto XXVI](https://books.sandiegotech.org/divine-comedy/paradiso-canto-26/)
+94. [Paradiso: Canto XXVII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-27/)
+95. [Paradiso: Canto XXVIII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-28/)
+96. [Paradiso: Canto XXIX](https://books.sandiegotech.org/divine-comedy/paradiso-canto-29/)
+97. [Paradiso: Canto XXX](https://books.sandiegotech.org/divine-comedy/paradiso-canto-30/)
+98. [Paradiso: Canto XXXI](https://books.sandiegotech.org/divine-comedy/paradiso-canto-31/)
+99. [Paradiso: Canto XXXII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-32/)
+100. [Paradiso: Canto XXXIII](https://books.sandiegotech.org/divine-comedy/paradiso-canto-33/)
 
 ## What this edition decided.
 
@@ -3337,7 +3337,7 @@ Three reviewers took one canticle each and wrote their rules separately. They we
 
 ### Where it differs from the older translations
 
-The edition records 309 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/divine-comedy/translation/#differences), and in the app one tap from the text.
+The edition records 309 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/divine-comedy/translation/#differences), and in the app one tap from the text.
 
 ### *selva oscura*
 
@@ -3429,7 +3429,7 @@ The original Italian is not in the bundle yet. Bundling the original for every w
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/divine-comedy/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/divine-comedy/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -3471,20 +3471,20 @@ Cite this edition: Dante Alighieri. The Divine Comedy. Lectio Edition. San Diego
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/divine-comedy/divine-comedy.epub) 1.3 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/divine-comedy/divine-comedy.txt) 611 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/divine-comedy/divine-comedy.md) 630 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/divine-comedy-96cbd0a09005.zip) 1.8 MB
-- [This edition's record as data](https://sandiegotech.org/divine-comedy/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/divine-comedy/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/divine-comedy/divine-comedy.epub) 1.3 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/divine-comedy/divine-comedy.txt) 611 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/divine-comedy/divine-comedy.md) 630 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/divine-comedy-96cbd0a09005.zip) 1.8 MB
+- [This edition's record as data](https://books.sandiegotech.org/divine-comedy/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/divine-comedy/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[Confessions](https://sandiegotech.org/confessions/)[Hamlet](https://sandiegotech.org/hamlet/)
+[Confessions](https://books.sandiegotech.org/confessions/)[Hamlet](https://books.sandiegotech.org/hamlet/)
 
-Read next: [The Aeneid](https://sandiegotech.org/aeneid/), [Confessions](https://sandiegotech.org/confessions/), [Genesis](https://sandiegotech.org/genesis/)
+Read next: [The Aeneid](https://books.sandiegotech.org/aeneid/), [Confessions](https://books.sandiegotech.org/confessions/), [Genesis](https://books.sandiegotech.org/genesis/)
 
 ---
 
@@ -3583,13 +3583,13 @@ The first 150 words of the Lectio Edition, as they stand in the bundle the app r
 
 All five acts, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Act I](https://sandiegotech.org/hamlet/act-1/)
+[Start at Act I](https://books.sandiegotech.org/hamlet/act-1/)
 
-1. [Act I](https://sandiegotech.org/hamlet/act-1/)
-2. [Act II](https://sandiegotech.org/hamlet/act-2/)
-3. [Act III](https://sandiegotech.org/hamlet/act-3/)
-4. [Act IV](https://sandiegotech.org/hamlet/act-4/)
-5. [Act V](https://sandiegotech.org/hamlet/act-5/)
+1. [Act I](https://books.sandiegotech.org/hamlet/act-1/)
+2. [Act II](https://books.sandiegotech.org/hamlet/act-2/)
+3. [Act III](https://books.sandiegotech.org/hamlet/act-3/)
+4. [Act IV](https://books.sandiegotech.org/hamlet/act-4/)
+5. [Act V](https://books.sandiegotech.org/hamlet/act-5/)
 
 ## What this edition decided.
 
@@ -3605,7 +3605,7 @@ The first draft changed too much. Most of the review's 147 fixes put Shakespeare
 
 ### Where it differs from the older translations
 
-The edition records 12 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/hamlet/translation/#differences), and in the app one tap from the text.
+The edition records 12 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/hamlet/translation/#differences), and in the app one tap from the text.
 
 ### "Buzz, buzz"
 
@@ -3685,7 +3685,7 @@ What opens by default for this work is the original English, not the Lectio Edit
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/hamlet/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/hamlet/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -3719,20 +3719,20 @@ Cite this edition: William Shakespeare. Hamlet. Lectio Edition. San Diego Instit
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/hamlet/hamlet.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/hamlet/hamlet.txt) 178 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/hamlet/hamlet.md) 185 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/hamlet-b955b7079792.zip) 1.2 MB
-- [This edition's record as data](https://sandiegotech.org/hamlet/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/hamlet/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/hamlet/hamlet.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/hamlet/hamlet.txt) 178 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/hamlet/hamlet.md) 185 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/hamlet-b955b7079792.zip) 1.2 MB
+- [This edition's record as data](https://books.sandiegotech.org/hamlet/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/hamlet/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Divine Comedy](https://sandiegotech.org/divine-comedy/)[The Gospel of Mark](https://sandiegotech.org/mark/)
+[The Divine Comedy](https://books.sandiegotech.org/divine-comedy/)[The Gospel of Mark](https://books.sandiegotech.org/mark/)
 
-Read next: [The Divine Comedy](https://sandiegotech.org/divine-comedy/), [The Prince](https://sandiegotech.org/the-prince/), [The Iliad](https://sandiegotech.org/iliad/)
+Read next: [The Divine Comedy](https://books.sandiegotech.org/divine-comedy/), [The Prince](https://books.sandiegotech.org/the-prince/), [The Iliad](https://books.sandiegotech.org/iliad/)
 
 ---
 
@@ -3775,24 +3775,24 @@ The first 155 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 16 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter 1](https://sandiegotech.org/mark/chapter-1/)
+[Start at Chapter 1](https://books.sandiegotech.org/mark/chapter-1/)
 
-1. [Chapter 1](https://sandiegotech.org/mark/chapter-1/) The Beginning of the Good News
-2. [Chapter 2](https://sandiegotech.org/mark/chapter-2/) Authority, and the Company He Keeps
-3. [Chapter 3](https://sandiegotech.org/mark/chapter-3/) The Twelve, and the Divided House
-4. [Chapter 4](https://sandiegotech.org/mark/chapter-4/) What the Sower Went Out to Do
-5. [Chapter 5](https://sandiegotech.org/mark/chapter-5/) Legion, and the Girl Who Got Up
-6. [Chapter 6](https://sandiegotech.org/mark/chapter-6/) No Honor at Home; Bread in the Wilderness
-7. [Chapter 7](https://sandiegotech.org/mark/chapter-7/) What Actually Makes a Person Unclean
-8. [Chapter 8](https://sandiegotech.org/mark/chapter-8/) Who Do You Say I Am
-9. [Chapter 9](https://sandiegotech.org/mark/chapter-9/) The Mountain, and the Argument on the Road
-10. [Chapter 10](https://sandiegotech.org/mark/chapter-10/) The Road Up to Jerusalem
-11. [Chapter 11](https://sandiegotech.org/mark/chapter-11/) Into the City, and Into the Temple
-12. [Chapter 12](https://sandiegotech.org/mark/chapter-12/) The Vineyard, the Coin, and the Widow
-13. [Chapter 13](https://sandiegotech.org/mark/chapter-13/) Not One Stone Left on Another
-14. [Chapter 14](https://sandiegotech.org/mark/chapter-14/) The Supper, the Garden, the Courtyard
-15. [Chapter 15](https://sandiegotech.org/mark/chapter-15/) The Cross
-16. [Chapter 16](https://sandiegotech.org/mark/chapter-16/) The Empty Tomb
+1. [Chapter 1](https://books.sandiegotech.org/mark/chapter-1/) The Beginning of the Good News
+2. [Chapter 2](https://books.sandiegotech.org/mark/chapter-2/) Authority, and the Company He Keeps
+3. [Chapter 3](https://books.sandiegotech.org/mark/chapter-3/) The Twelve, and the Divided House
+4. [Chapter 4](https://books.sandiegotech.org/mark/chapter-4/) What the Sower Went Out to Do
+5. [Chapter 5](https://books.sandiegotech.org/mark/chapter-5/) Legion, and the Girl Who Got Up
+6. [Chapter 6](https://books.sandiegotech.org/mark/chapter-6/) No Honor at Home; Bread in the Wilderness
+7. [Chapter 7](https://books.sandiegotech.org/mark/chapter-7/) What Actually Makes a Person Unclean
+8. [Chapter 8](https://books.sandiegotech.org/mark/chapter-8/) Who Do You Say I Am
+9. [Chapter 9](https://books.sandiegotech.org/mark/chapter-9/) The Mountain, and the Argument on the Road
+10. [Chapter 10](https://books.sandiegotech.org/mark/chapter-10/) The Road Up to Jerusalem
+11. [Chapter 11](https://books.sandiegotech.org/mark/chapter-11/) Into the City, and Into the Temple
+12. [Chapter 12](https://books.sandiegotech.org/mark/chapter-12/) The Vineyard, the Coin, and the Widow
+13. [Chapter 13](https://books.sandiegotech.org/mark/chapter-13/) Not One Stone Left on Another
+14. [Chapter 14](https://books.sandiegotech.org/mark/chapter-14/) The Supper, the Garden, the Courtyard
+15. [Chapter 15](https://books.sandiegotech.org/mark/chapter-15/) The Cross
+16. [Chapter 16](https://books.sandiegotech.org/mark/chapter-16/) The Empty Tomb
 
 ## What this edition decided.
 
@@ -3807,7 +3807,7 @@ These rules were set before drafting, in a charter for the biblical books, and t
 
 ### Where it differs from the older translations
 
-The edition records 13 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/mark/translation/#differences), and in the app one tap from the text.
+The edition records 13 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/mark/translation/#differences), and in the app one tap from the text.
 
 ### εὐαγγέλιον (*euangelion*)
 
@@ -3899,7 +3899,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/mark/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/mark/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -3933,20 +3933,20 @@ Cite this edition: The Gospel of Mark. Lectio Edition. San Diego Institute of Te
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/mark/mark.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/mark/mark.txt) 74 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/mark/mark.md) 74 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/mark-9c3d85ab50a3.zip) 1.1 MB
-- [This edition's record as data](https://sandiegotech.org/mark/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/mark/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/mark/mark.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/mark/mark.txt) 74 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/mark/mark.md) 74 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/mark-9c3d85ab50a3.zip) 1.1 MB
+- [This edition's record as data](https://books.sandiegotech.org/mark/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/mark/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[Hamlet](https://sandiegotech.org/hamlet/)[Genesis](https://sandiegotech.org/genesis/)
+[Hamlet](https://books.sandiegotech.org/hamlet/)[Genesis](https://books.sandiegotech.org/genesis/)
 
-Read next: [Genesis](https://sandiegotech.org/genesis/), [Confessions](https://sandiegotech.org/confessions/), [The Dhammapada](https://sandiegotech.org/dhammapada/)
+Read next: [Genesis](https://books.sandiegotech.org/genesis/), [Confessions](https://books.sandiegotech.org/confessions/), [The Dhammapada](https://books.sandiegotech.org/dhammapada/)
 
 ---
 
@@ -3991,58 +3991,58 @@ The first 247 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 50 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter 1](https://sandiegotech.org/genesis/chapter-1/)
+[Start at Chapter 1](https://books.sandiegotech.org/genesis/chapter-1/)
 
-1. [Chapter 1](https://sandiegotech.org/genesis/chapter-1/) The Seven Days
-2. [Chapter 2](https://sandiegotech.org/genesis/chapter-2/) The Garden
-3. [Chapter 3](https://sandiegotech.org/genesis/chapter-3/) The Serpent
-4. [Chapter 4](https://sandiegotech.org/genesis/chapter-4/) Cain and Abel
-5. [Chapter 5](https://sandiegotech.org/genesis/chapter-5/) From Adam to Noah
-6. [Chapter 6](https://sandiegotech.org/genesis/chapter-6/) The Earth Filled With Violence
-7. [Chapter 7](https://sandiegotech.org/genesis/chapter-7/) The Flood
-8. [Chapter 8](https://sandiegotech.org/genesis/chapter-8/) The Waters Go Down
-9. [Chapter 9](https://sandiegotech.org/genesis/chapter-9/) The Bow in the Cloud
-10. [Chapter 10](https://sandiegotech.org/genesis/chapter-10/) The Table of Nations
-11. [Chapter 11](https://sandiegotech.org/genesis/chapter-11/) Babel, and the Line to Abram
-12. [Chapter 12](https://sandiegotech.org/genesis/chapter-12/) Go
-13. [Chapter 13](https://sandiegotech.org/genesis/chapter-13/) Abram and Lot Part
-14. [Chapter 14](https://sandiegotech.org/genesis/chapter-14/) The War of the Kings, and Melchizedek
-15. [Chapter 15](https://sandiegotech.org/genesis/chapter-15/) Count the Stars
-16. [Chapter 16](https://sandiegotech.org/genesis/chapter-16/) Hagar
-17. [Chapter 17](https://sandiegotech.org/genesis/chapter-17/) New Names
-18. [Chapter 18](https://sandiegotech.org/genesis/chapter-18/) Three Visitors, and the Argument
-19. [Chapter 19](https://sandiegotech.org/genesis/chapter-19/) Sodom
-20. [Chapter 20](https://sandiegotech.org/genesis/chapter-20/) Abimelech
-21. [Chapter 21](https://sandiegotech.org/genesis/chapter-21/) Laughter, and the Wilderness
-22. [Chapter 22](https://sandiegotech.org/genesis/chapter-22/) The Binding
-23. [Chapter 23](https://sandiegotech.org/genesis/chapter-23/) The Cave at Machpelah
-24. [Chapter 24](https://sandiegotech.org/genesis/chapter-24/) Rebekah at the Well
-25. [Chapter 25](https://sandiegotech.org/genesis/chapter-25/) Two Nations
-26. [Chapter 26](https://sandiegotech.org/genesis/chapter-26/) Isaac Digs the Wells Again
-27. [Chapter 27](https://sandiegotech.org/genesis/chapter-27/) The Stolen Blessing
-28. [Chapter 28](https://sandiegotech.org/genesis/chapter-28/) The Ladder at Bethel
-29. [Chapter 29](https://sandiegotech.org/genesis/chapter-29/) Jacob Meets His Match
-30. [Chapter 30](https://sandiegotech.org/genesis/chapter-30/) The Sisters, and the Flocks
-31. [Chapter 31](https://sandiegotech.org/genesis/chapter-31/) The Flight, and the Heap of Witness
-32. [Chapter 32](https://sandiegotech.org/genesis/chapter-32/) The Night at the Jabbok
-33. [Chapter 33](https://sandiegotech.org/genesis/chapter-33/) The Face of a Brother
-34. [Chapter 34](https://sandiegotech.org/genesis/chapter-34/) Dinah
-35. [Chapter 35](https://sandiegotech.org/genesis/chapter-35/) Bethel Again, and Rachel's Grave
-36. [Chapter 36](https://sandiegotech.org/genesis/chapter-36/) The Line of Esau
-37. [Chapter 37](https://sandiegotech.org/genesis/chapter-37/) The Dreamer and the Coat
-38. [Chapter 38](https://sandiegotech.org/genesis/chapter-38/) Judah and Tamar
-39. [Chapter 39](https://sandiegotech.org/genesis/chapter-39/) In the Egyptian's House
-40. [Chapter 40](https://sandiegotech.org/genesis/chapter-40/) The Cupbearer and the Baker
-41. [Chapter 41](https://sandiegotech.org/genesis/chapter-41/) Pharaoh's Dreams
-42. [Chapter 42](https://sandiegotech.org/genesis/chapter-42/) The Brothers Come Down
-43. [Chapter 43](https://sandiegotech.org/genesis/chapter-43/) Benjamin
-44. [Chapter 44](https://sandiegotech.org/genesis/chapter-44/) The Silver Cup
-45. [Chapter 45](https://sandiegotech.org/genesis/chapter-45/) I Am Joseph
-46. [Chapter 46](https://sandiegotech.org/genesis/chapter-46/) Down to Egypt
-47. [Chapter 47](https://sandiegotech.org/genesis/chapter-47/) Jacob Before Pharaoh, and the Famine
-48. [Chapter 48](https://sandiegotech.org/genesis/chapter-48/) The Crossed Hands
-49. [Chapter 49](https://sandiegotech.org/genesis/chapter-49/) Jacob Blesses His Sons
-50. [Chapter 50](https://sandiegotech.org/genesis/chapter-50/) God Meant It for Good
+1. [Chapter 1](https://books.sandiegotech.org/genesis/chapter-1/) The Seven Days
+2. [Chapter 2](https://books.sandiegotech.org/genesis/chapter-2/) The Garden
+3. [Chapter 3](https://books.sandiegotech.org/genesis/chapter-3/) The Serpent
+4. [Chapter 4](https://books.sandiegotech.org/genesis/chapter-4/) Cain and Abel
+5. [Chapter 5](https://books.sandiegotech.org/genesis/chapter-5/) From Adam to Noah
+6. [Chapter 6](https://books.sandiegotech.org/genesis/chapter-6/) The Earth Filled With Violence
+7. [Chapter 7](https://books.sandiegotech.org/genesis/chapter-7/) The Flood
+8. [Chapter 8](https://books.sandiegotech.org/genesis/chapter-8/) The Waters Go Down
+9. [Chapter 9](https://books.sandiegotech.org/genesis/chapter-9/) The Bow in the Cloud
+10. [Chapter 10](https://books.sandiegotech.org/genesis/chapter-10/) The Table of Nations
+11. [Chapter 11](https://books.sandiegotech.org/genesis/chapter-11/) Babel, and the Line to Abram
+12. [Chapter 12](https://books.sandiegotech.org/genesis/chapter-12/) Go
+13. [Chapter 13](https://books.sandiegotech.org/genesis/chapter-13/) Abram and Lot Part
+14. [Chapter 14](https://books.sandiegotech.org/genesis/chapter-14/) The War of the Kings, and Melchizedek
+15. [Chapter 15](https://books.sandiegotech.org/genesis/chapter-15/) Count the Stars
+16. [Chapter 16](https://books.sandiegotech.org/genesis/chapter-16/) Hagar
+17. [Chapter 17](https://books.sandiegotech.org/genesis/chapter-17/) New Names
+18. [Chapter 18](https://books.sandiegotech.org/genesis/chapter-18/) Three Visitors, and the Argument
+19. [Chapter 19](https://books.sandiegotech.org/genesis/chapter-19/) Sodom
+20. [Chapter 20](https://books.sandiegotech.org/genesis/chapter-20/) Abimelech
+21. [Chapter 21](https://books.sandiegotech.org/genesis/chapter-21/) Laughter, and the Wilderness
+22. [Chapter 22](https://books.sandiegotech.org/genesis/chapter-22/) The Binding
+23. [Chapter 23](https://books.sandiegotech.org/genesis/chapter-23/) The Cave at Machpelah
+24. [Chapter 24](https://books.sandiegotech.org/genesis/chapter-24/) Rebekah at the Well
+25. [Chapter 25](https://books.sandiegotech.org/genesis/chapter-25/) Two Nations
+26. [Chapter 26](https://books.sandiegotech.org/genesis/chapter-26/) Isaac Digs the Wells Again
+27. [Chapter 27](https://books.sandiegotech.org/genesis/chapter-27/) The Stolen Blessing
+28. [Chapter 28](https://books.sandiegotech.org/genesis/chapter-28/) The Ladder at Bethel
+29. [Chapter 29](https://books.sandiegotech.org/genesis/chapter-29/) Jacob Meets His Match
+30. [Chapter 30](https://books.sandiegotech.org/genesis/chapter-30/) The Sisters, and the Flocks
+31. [Chapter 31](https://books.sandiegotech.org/genesis/chapter-31/) The Flight, and the Heap of Witness
+32. [Chapter 32](https://books.sandiegotech.org/genesis/chapter-32/) The Night at the Jabbok
+33. [Chapter 33](https://books.sandiegotech.org/genesis/chapter-33/) The Face of a Brother
+34. [Chapter 34](https://books.sandiegotech.org/genesis/chapter-34/) Dinah
+35. [Chapter 35](https://books.sandiegotech.org/genesis/chapter-35/) Bethel Again, and Rachel's Grave
+36. [Chapter 36](https://books.sandiegotech.org/genesis/chapter-36/) The Line of Esau
+37. [Chapter 37](https://books.sandiegotech.org/genesis/chapter-37/) The Dreamer and the Coat
+38. [Chapter 38](https://books.sandiegotech.org/genesis/chapter-38/) Judah and Tamar
+39. [Chapter 39](https://books.sandiegotech.org/genesis/chapter-39/) In the Egyptian's House
+40. [Chapter 40](https://books.sandiegotech.org/genesis/chapter-40/) The Cupbearer and the Baker
+41. [Chapter 41](https://books.sandiegotech.org/genesis/chapter-41/) Pharaoh's Dreams
+42. [Chapter 42](https://books.sandiegotech.org/genesis/chapter-42/) The Brothers Come Down
+43. [Chapter 43](https://books.sandiegotech.org/genesis/chapter-43/) Benjamin
+44. [Chapter 44](https://books.sandiegotech.org/genesis/chapter-44/) The Silver Cup
+45. [Chapter 45](https://books.sandiegotech.org/genesis/chapter-45/) I Am Joseph
+46. [Chapter 46](https://books.sandiegotech.org/genesis/chapter-46/) Down to Egypt
+47. [Chapter 47](https://books.sandiegotech.org/genesis/chapter-47/) Jacob Before Pharaoh, and the Famine
+48. [Chapter 48](https://books.sandiegotech.org/genesis/chapter-48/) The Crossed Hands
+49. [Chapter 49](https://books.sandiegotech.org/genesis/chapter-49/) Jacob Blesses His Sons
+50. [Chapter 50](https://books.sandiegotech.org/genesis/chapter-50/) God Meant It for Good
 
 ## What this edition decided.
 
@@ -4057,7 +4057,7 @@ These rules come from the charter written for the biblical books and from the re
 
 ### Where it differs from the older translations
 
-The edition records 34 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://sandiegotech.org/genesis/translation/#differences), and in the app one tap from the text.
+The edition records 34 divergences: places where it departs from the older English, each with its reason. Here are 7. [The full record is on the translation page](https://books.sandiegotech.org/genesis/translation/#differences), and in the app one tap from the text.
 
 ### בְּרֵאשִׁית בָּרָא (*bereshit bara*)
 
@@ -4139,7 +4139,7 @@ The original Hebrew is not in the bundle yet. Bundling the original for every wo
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/genesis/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/genesis/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -4178,20 +4178,20 @@ Cite this edition: Genesis. Lectio Edition. San Diego Institute of Technology, 2
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/genesis/genesis.epub) 1.0 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/genesis/genesis.txt) 191 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/genesis/genesis.md) 191 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/genesis-ecc25291e7ec.zip) 1.1 MB
-- [This edition's record as data](https://sandiegotech.org/genesis/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/genesis/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/genesis/genesis.epub) 1.0 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/genesis/genesis.txt) 191 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/genesis/genesis.md) 191 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/genesis-ecc25291e7ec.zip) 1.1 MB
+- [This edition's record as data](https://books.sandiegotech.org/genesis/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/genesis/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Gospel of Mark](https://sandiegotech.org/mark/)[Apology, Crito & Phaedo](https://sandiegotech.org/apology-crito-phaedo/)
+[The Gospel of Mark](https://books.sandiegotech.org/mark/)[Apology, Crito & Phaedo](https://books.sandiegotech.org/apology-crito-phaedo/)
 
-Read next: [The Gospel of Mark](https://sandiegotech.org/mark/), [The Epic of Gilgamesh](https://sandiegotech.org/gilgamesh/), [Confessions](https://sandiegotech.org/confessions/)
+Read next: [The Gospel of Mark](https://books.sandiegotech.org/mark/), [The Epic of Gilgamesh](https://books.sandiegotech.org/gilgamesh/), [Confessions](https://books.sandiegotech.org/confessions/)
 
 ---
 
@@ -4230,18 +4230,18 @@ The first 244 words of the Lectio Edition, as they stand in the bundle the app r
 
 All ten sections, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Apology · The Defense](https://sandiegotech.org/apology-crito-phaedo/apology-the-defense/)
+[Start at Apology · The Defense](https://books.sandiegotech.org/apology-crito-phaedo/apology-the-defense/)
 
-1. [Apology · The Defense](https://sandiegotech.org/apology-crito-phaedo/apology-the-defense/) The Defense
-2. [Apology · The Counter-Penalty](https://sandiegotech.org/apology-crito-phaedo/apology-the-counter-penalty/) The Counter-Penalty
-3. [Apology · The Last Words](https://sandiegotech.org/apology-crito-phaedo/apology-the-last-words/) The Last Words
-4. [Crito](https://sandiegotech.org/apology-crito-phaedo/crito/) Crito
-5. [Phaedo · The Philosopher's Death](https://sandiegotech.org/apology-crito-phaedo/phaedo-the-philosophers-death/) The Philosopher's Death
-6. [Phaedo · Opposites and Recollection](https://sandiegotech.org/apology-crito-phaedo/phaedo-opposites-and-recollection/) Opposites and Recollection
-7. [Phaedo · The Soul's Kinship](https://sandiegotech.org/apology-crito-phaedo/phaedo-the-souls-kinship/) The Soul's Kinship
-8. [Phaedo · Two Objections](https://sandiegotech.org/apology-crito-phaedo/phaedo-two-objections/) Two Objections
-9. [Phaedo · The Final Argument](https://sandiegotech.org/apology-crito-phaedo/phaedo-the-final-argument/) The Final Argument
-10. [Phaedo · The True Earth and the Death](https://sandiegotech.org/apology-crito-phaedo/phaedo-the-true-earth-and-the-death/) The True Earth and the Death
+1. [Apology · The Defense](https://books.sandiegotech.org/apology-crito-phaedo/apology-the-defense/) The Defense
+2. [Apology · The Counter-Penalty](https://books.sandiegotech.org/apology-crito-phaedo/apology-the-counter-penalty/) The Counter-Penalty
+3. [Apology · The Last Words](https://books.sandiegotech.org/apology-crito-phaedo/apology-the-last-words/) The Last Words
+4. [Crito](https://books.sandiegotech.org/apology-crito-phaedo/crito/) Crito
+5. [Phaedo · The Philosopher's Death](https://books.sandiegotech.org/apology-crito-phaedo/phaedo-the-philosophers-death/) The Philosopher's Death
+6. [Phaedo · Opposites and Recollection](https://books.sandiegotech.org/apology-crito-phaedo/phaedo-opposites-and-recollection/) Opposites and Recollection
+7. [Phaedo · The Soul's Kinship](https://books.sandiegotech.org/apology-crito-phaedo/phaedo-the-souls-kinship/) The Soul's Kinship
+8. [Phaedo · Two Objections](https://books.sandiegotech.org/apology-crito-phaedo/phaedo-two-objections/) Two Objections
+9. [Phaedo · The Final Argument](https://books.sandiegotech.org/apology-crito-phaedo/phaedo-the-final-argument/) The Final Argument
+10. [Phaedo · The True Earth and the Death](https://books.sandiegotech.org/apology-crito-phaedo/phaedo-the-true-earth-and-the-death/) The True Earth and the Death
 
 ## What this edition decided.
 
@@ -4258,7 +4258,7 @@ A style sheet was written before the first section. These are the rules a reader
 
 ### Where it differs from the older translations
 
-The edition records 31 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/apology-crito-phaedo/translation/#differences), and in the app one tap from the text.
+The edition records 31 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/apology-crito-phaedo/translation/#differences), and in the app one tap from the text.
 
 ### ἕτερα δὲ δαιμόνια καινά
 
@@ -4350,7 +4350,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/apology-crito-phaedo/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/apology-crito-phaedo/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -4383,20 +4383,20 @@ Cite this edition: Plato. Apology, Crito & Phaedo. Lectio Edition. San Diego Ins
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.txt) 241 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.md) 241 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/apology-crito-phaedo-2bda102f475f.zip) 1.2 MB
-- [This edition's record as data](https://sandiegotech.org/apology-crito-phaedo/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/apology-crito-phaedo/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.txt) 241 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.md) 241 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/apology-crito-phaedo-2bda102f475f.zip) 1.2 MB
+- [This edition's record as data](https://books.sandiegotech.org/apology-crito-phaedo/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/apology-crito-phaedo/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[Genesis](https://sandiegotech.org/genesis/)[The Art of War](https://sandiegotech.org/the-art-of-war/)
+[Genesis](https://books.sandiegotech.org/genesis/)[The Art of War](https://books.sandiegotech.org/the-art-of-war/)
 
-Read next: [The Republic](https://sandiegotech.org/republic/), [Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/), [Meditations](https://sandiegotech.org/meditations/)
+Read next: [The Republic](https://books.sandiegotech.org/republic/), [Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/), [Meditations](https://books.sandiegotech.org/meditations/)
 
 ---
 
@@ -4447,21 +4447,21 @@ The first 160 words of the Lectio Edition, as they stand in the bundle the app r
 
 All 13 chapters, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Chapter I](https://sandiegotech.org/the-art-of-war/chapter-1/)
+[Start at Chapter I](https://books.sandiegotech.org/the-art-of-war/chapter-1/)
 
-1. [Chapter I](https://sandiegotech.org/the-art-of-war/chapter-1/) First Calculations
-2. [Chapter II](https://sandiegotech.org/the-art-of-war/chapter-2/) Waging War
-3. [Chapter III](https://sandiegotech.org/the-art-of-war/chapter-3/) Attack by Strategy
-4. [Chapter IV](https://sandiegotech.org/the-art-of-war/chapter-4/) Form
-5. [Chapter V](https://sandiegotech.org/the-art-of-war/chapter-5/) Momentum
-6. [Chapter VI](https://sandiegotech.org/the-art-of-war/chapter-6/) The Hollow and the Solid
-7. [Chapter VII](https://sandiegotech.org/the-art-of-war/chapter-7/) The Contest of Armies
-8. [Chapter VIII](https://sandiegotech.org/the-art-of-war/chapter-8/) The Nine Changes
-9. [Chapter IX](https://sandiegotech.org/the-art-of-war/chapter-9/) The Army on the March
-10. [Chapter X](https://sandiegotech.org/the-art-of-war/chapter-10/) Terrain
-11. [Chapter XI](https://sandiegotech.org/the-art-of-war/chapter-11/) The Nine Grounds
-12. [Chapter XII](https://sandiegotech.org/the-art-of-war/chapter-12/) Attack by Fire
-13. [Chapter XIII](https://sandiegotech.org/the-art-of-war/chapter-13/) The Use of Spies
+1. [Chapter I](https://books.sandiegotech.org/the-art-of-war/chapter-1/) First Calculations
+2. [Chapter II](https://books.sandiegotech.org/the-art-of-war/chapter-2/) Waging War
+3. [Chapter III](https://books.sandiegotech.org/the-art-of-war/chapter-3/) Attack by Strategy
+4. [Chapter IV](https://books.sandiegotech.org/the-art-of-war/chapter-4/) Form
+5. [Chapter V](https://books.sandiegotech.org/the-art-of-war/chapter-5/) Momentum
+6. [Chapter VI](https://books.sandiegotech.org/the-art-of-war/chapter-6/) The Hollow and the Solid
+7. [Chapter VII](https://books.sandiegotech.org/the-art-of-war/chapter-7/) The Contest of Armies
+8. [Chapter VIII](https://books.sandiegotech.org/the-art-of-war/chapter-8/) The Nine Changes
+9. [Chapter IX](https://books.sandiegotech.org/the-art-of-war/chapter-9/) The Army on the March
+10. [Chapter X](https://books.sandiegotech.org/the-art-of-war/chapter-10/) Terrain
+11. [Chapter XI](https://books.sandiegotech.org/the-art-of-war/chapter-11/) The Nine Grounds
+12. [Chapter XII](https://books.sandiegotech.org/the-art-of-war/chapter-12/) Attack by Fire
+13. [Chapter XIII](https://books.sandiegotech.org/the-art-of-war/chapter-13/) The Use of Spies
 
 ## What this edition decided.
 
@@ -4478,7 +4478,7 @@ A style sheet was written before the first chapter. A second reader then checked
 
 ### Where it differs from the older translations
 
-The edition records 46 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/the-art-of-war/translation/#differences), and in the app one tap from the text.
+The edition records 46 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/the-art-of-war/translation/#differences), and in the app one tap from the text.
 
 ### 道
 
@@ -4570,7 +4570,7 @@ The original Classical Chinese is not in the bundle yet. Bundling the original f
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/the-art-of-war/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/the-art-of-war/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -4602,20 +4602,20 @@ Cite this edition: Sun Tzu. The Art of War. Lectio Edition. San Diego Institute 
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/the-art-of-war/the-art-of-war.epub) 1.0 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/the-art-of-war/the-art-of-war.txt) 46 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/the-art-of-war/the-art-of-war.md) 46 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/the-art-of-war-73471cfe22da.zip) 1.1 MB
-- [This edition's record as data](https://sandiegotech.org/the-art-of-war/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/the-art-of-war/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/the-art-of-war/the-art-of-war.epub) 1.0 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/the-art-of-war/the-art-of-war.txt) 46 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/the-art-of-war/the-art-of-war.md) 46 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/the-art-of-war-73471cfe22da.zip) 1.1 MB
+- [This edition's record as data](https://books.sandiegotech.org/the-art-of-war/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/the-art-of-war/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[Apology, Crito & Phaedo](https://sandiegotech.org/apology-crito-phaedo/)[The Golden Sayings](https://sandiegotech.org/golden-sayings/)
+[Apology, Crito & Phaedo](https://books.sandiegotech.org/apology-crito-phaedo/)[The Golden Sayings](https://books.sandiegotech.org/golden-sayings/)
 
-Read next: [The Tao Te Ching](https://sandiegotech.org/tao-te-ching/), [The Analects](https://sandiegotech.org/analects/), [The Prince](https://sandiegotech.org/the-prince/)
+Read next: [The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/), [The Analects](https://books.sandiegotech.org/analects/), [The Prince](https://books.sandiegotech.org/the-prince/)
 
 ---
 
@@ -4654,18 +4654,18 @@ The first 224 words of the Lectio Edition, as they stand in the bundle the app r
 
 All ten sections, free, one page each. It is the same text the app reads, and it is a beta, so it will be corrected as the review goes on.
 
-[Start at Sayings I–XXV](https://sandiegotech.org/golden-sayings/sayings-1-25/)
+[Start at Sayings I–XXV](https://books.sandiegotech.org/golden-sayings/sayings-1-25/)
 
-1. [Sayings I–XXV](https://sandiegotech.org/golden-sayings/sayings-1-25/)
-2. [Sayings XXVI–LII](https://sandiegotech.org/golden-sayings/sayings-26-52/)
-3. [Sayings LIII–LXVIII](https://sandiegotech.org/golden-sayings/sayings-53-68/)
-4. [Sayings LXIX–LXXXIII](https://sandiegotech.org/golden-sayings/sayings-69-83/)
-5. [Sayings LXXXIV–CIX](https://sandiegotech.org/golden-sayings/sayings-84-109/)
-6. [Sayings CX–CXXXV](https://sandiegotech.org/golden-sayings/sayings-110-135/)
-7. [Sayings CXXXVI–CLVII](https://sandiegotech.org/golden-sayings/sayings-136-157/)
-8. [Sayings CLVIII–CLXXXIX](https://sandiegotech.org/golden-sayings/sayings-158-189/)
-9. [Fragments](https://sandiegotech.org/golden-sayings/fragments/) Fragments Attributed to Epictetus
-10. [The Hymn of Cleanthes](https://sandiegotech.org/golden-sayings/the-hymn-of-cleanthes/) The Hymn of Cleanthes
+1. [Sayings I–XXV](https://books.sandiegotech.org/golden-sayings/sayings-1-25/)
+2. [Sayings XXVI–LII](https://books.sandiegotech.org/golden-sayings/sayings-26-52/)
+3. [Sayings LIII–LXVIII](https://books.sandiegotech.org/golden-sayings/sayings-53-68/)
+4. [Sayings LXIX–LXXXIII](https://books.sandiegotech.org/golden-sayings/sayings-69-83/)
+5. [Sayings LXXXIV–CIX](https://books.sandiegotech.org/golden-sayings/sayings-84-109/)
+6. [Sayings CX–CXXXV](https://books.sandiegotech.org/golden-sayings/sayings-110-135/)
+7. [Sayings CXXXVI–CLVII](https://books.sandiegotech.org/golden-sayings/sayings-136-157/)
+8. [Sayings CLVIII–CLXXXIX](https://books.sandiegotech.org/golden-sayings/sayings-158-189/)
+9. [Fragments](https://books.sandiegotech.org/golden-sayings/fragments/) Fragments Attributed to Epictetus
+10. [The Hymn of Cleanthes](https://books.sandiegotech.org/golden-sayings/the-hymn-of-cleanthes/) The Hymn of Cleanthes
 
 ## What this edition decided.
 
@@ -4682,7 +4682,7 @@ A style sheet was written before the first saying was drafted. These are its mai
 
 ### Where it differs from the older translations
 
-The edition records 30 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://sandiegotech.org/golden-sayings/translation/#differences), and in the app one tap from the text.
+The edition records 30 divergences: places where it departs from the older English, each with its reason. Here are 8. [The full record is on the translation page](https://books.sandiegotech.org/golden-sayings/translation/#differences), and in the app one tap from the text.
 
 ### ἀκούσας ψόφον τῆς θυρίδος
 
@@ -4774,7 +4774,7 @@ The original Greek is not in the bundle yet. Bundling the original for every wor
 
 ## The record for this edition.
 
-Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://sandiegotech.org/golden-sayings/translation/) has every recorded difference and the fixes from the review.
+Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. [The method is described here.](https://sandiegotech.org/lectio/mission/) [The translation in detail](https://books.sandiegotech.org/golden-sayings/translation/) has every recorded difference and the fixes from the review.
 
 **Status:** [Beta. Open for review.](https://sandiegotech.org/lectio/#scholars) The first review, by machine readers, is done and its fixes are applied. The readers' review and the editor's own full read have not happened yet. Both come before the release stamp, and only a release is printed.
 
@@ -4810,17 +4810,17 @@ Cite this edition: Epictetus. The Golden Sayings. Lectio Edition. San Diego Inst
 
 Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to read, share and adapt with credit, not to sell.
 
-- [EPUB, for a reading app or an e-reader](https://sandiegotech.org/golden-sayings/golden-sayings.epub) 1.1 MB
-- [Plain text, the whole edition in one file](https://sandiegotech.org/golden-sayings/golden-sayings.txt) 123 KB
-- [Markdown, the whole edition in one file](https://sandiegotech.org/golden-sayings/golden-sayings.md) 123 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/golden-sayings-0b6ad803a5fb.zip) 1.2 MB
-- [This edition's record as data](https://sandiegotech.org/golden-sayings/edition.json)
-- [Every fix from the review, as data](https://sandiegotech.org/golden-sayings/fixes.json)
+- [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/golden-sayings/golden-sayings.epub) 1.1 MB
+- [Plain text, the whole edition in one file](https://books.sandiegotech.org/golden-sayings/golden-sayings.txt) 123 KB
+- [Markdown, the whole edition in one file](https://books.sandiegotech.org/golden-sayings/golden-sayings.md) 123 KB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/golden-sayings-0b6ad803a5fb.zip) 1.2 MB
+- [This edition's record as data](https://books.sandiegotech.org/golden-sayings/edition.json)
+- [Every fix from the review, as data](https://books.sandiegotech.org/golden-sayings/fixes.json)
 
 ## No printed edition or PDF yet.
 
 Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.
 
-[The Art of War](https://sandiegotech.org/the-art-of-war/)[The shelf](https://sandiegotech.org/)
+[The Art of War](https://books.sandiegotech.org/the-art-of-war/)[The shelf](https://books.sandiegotech.org/)
 
-Read next: [Meditations](https://sandiegotech.org/meditations/), [Nicomachean Ethics](https://sandiegotech.org/nicomachean-ethics/), [The Tao Te Ching](https://sandiegotech.org/tao-te-ching/)
+Read next: [Meditations](https://books.sandiegotech.org/meditations/), [Nicomachean Ethics](https://books.sandiegotech.org/nicomachean-ethics/), [The Tao Te Ching](https://books.sandiegotech.org/tao-te-ching/)
