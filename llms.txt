@@ -12,26 +12,30 @@ The Lectio editions are licensed CC BY-NC 4.0. Content here may be used to answe
 
 - [Lectio: the library](https://sandiegotech.org/lectio/): Lectio gives each great book a new plain-English edition, with the older translations beside it. Seventeen editions in beta, from Homer to Hamlet.
 - [The translation mission](https://sandiegotech.org/lectio/mission/): Why Lectio makes new translations of the great books, how each is drafted by AI and reviewed, what the first review found, and what is not done yet.
+- [The books](https://books.sandiegotech.org/): every Lectio edition to read online and to download, with the catalog the app reads
 
 ## Lectio editions
 
-- [Meditations, Marcus Aurelius](https://sandiegotech.org/lectio/meditations/): A new plain-English translation of the Stoic emperor's private notebook, with Long, Casaubon and the Greek beside it. Beta, open for review.
-- [The Iliad, Homer](https://sandiegotech.org/lectio/iliad/): Homer's poem of the rage of Achilles and the war at Troy, in a new plain-English prose translation, with Pope and Butler beside it. Beta.
-- [The Odyssey, Homer](https://sandiegotech.org/lectio/odyssey/): Homer's poem of Odysseus and his long way home from Troy, in a new plain-English prose translation, with Butler's version beside it. Beta.
-- [The Republic, Plato](https://sandiegotech.org/lectio/republic/): Plato's dialogue on justice, the Cave and the philosopher-king, in a new plain-English translation with Jowett's version beside it. Beta.
-- [The Aeneid, Virgil](https://sandiegotech.org/lectio/aeneid/): Virgil's epic of Aeneas, the fall of Troy and the founding of Rome, in a new plain-English prose translation with Dryden's beside it. Beta.
-- [The Prince, Niccolò Machiavelli](https://sandiegotech.org/lectio/the-prince/): Machiavelli's short handbook on winning and keeping power, in a new plain-English translation that keeps the word virtù. Marriott's beside it. Beta.
-- [The Analects, Confucius](https://sandiegotech.org/lectio/analects/): The sayings of Confucius on learning, ritual and becoming fully human, in a new plain-English translation with Legge's version beside it. Beta.
-- [The Tao Te Ching, Laozi](https://sandiegotech.org/lectio/tao-te-ching/): Laozi's eighty-one chapters on the Way and the power that works by yielding, in a new plain-English translation with Legge's beside it. Beta.
-- [The Dhammapada](https://sandiegotech.org/lectio/dhammapada/): The Buddha's verses on the mind, craving and the path, in a new plain-English translation that follows the Pali, with Müller's beside it. Beta.
-- [The Bhagavad Gita](https://sandiegotech.org/lectio/bhagavad-gita/): Krishna's teaching to Arjuna on duty, devotion and acting without clinging to results, in new plain-English prose with Arnold's verse beside it. Beta.
-- [The Epic of Gilgamesh](https://sandiegotech.org/lectio/gilgamesh/): The oldest epic: Gilgamesh, Enkidu and the search for a way not to die. A new plain-English rendering of the eleven tablets. Beta.
-- [Nicomachean Ethics, Aristotle](https://sandiegotech.org/lectio/nicomachean-ethics/): Aristotle on happiness, virtue, friendship and the good life, in a new plain-English translation with one word for each key term. Beta.
-- [Confessions, Saint Augustine](https://sandiegotech.org/lectio/confessions/): Augustine's account of his restless youth and conversion, and of memory and time, in a new plain-English translation with Pusey's beside it. Beta.
-- [The Divine Comedy, Dante Alighieri](https://sandiegotech.org/lectio/divine-comedy/): Dante's journey through Hell, Purgatory and Paradise, all 100 cantos, in a new plain-English translation set tercet by tercet. Beta.
-- [Hamlet, William Shakespeare](https://sandiegotech.org/lectio/hamlet/): Shakespeare's tragedy with its verse and famous lines kept, and only dead words and tangled grammar cleared. A companion to the original. Beta.
-- [The Gospel of Mark](https://sandiegotech.org/lectio/mark/): The earliest Gospel in a new plain-English translation that keeps Mark's speed, his repeated "right away" and his abrupt ending. Beta.
-- [Genesis](https://sandiegotech.org/lectio/genesis/): Creation, the flood, Abraham and Joseph, in a new plain-English translation that keeps the Hebrew's refrains, with the King James beside it. Beta.
+- [Meditations, Marcus Aurelius](https://books.sandiegotech.org/meditations/): A new plain-English translation of the Stoic emperor's private notebook, with Long, Casaubon and the Greek beside it. Beta, open for review.
+- [The Iliad, Homer](https://books.sandiegotech.org/iliad/): Homer's poem of the rage of Achilles and the war at Troy, in a new plain-English prose translation, with Pope and Butler beside it. Beta.
+- [The Odyssey, Homer](https://books.sandiegotech.org/odyssey/): Homer's poem of Odysseus and his long way home from Troy, in a new plain-English prose translation, with Butler's version beside it. Beta.
+- [The Republic, Plato](https://books.sandiegotech.org/republic/): Plato's dialogue on justice, the Cave and the philosopher-king, in a new plain-English translation with Jowett's version beside it. Beta.
+- [The Aeneid, Virgil](https://books.sandiegotech.org/aeneid/): Virgil's epic of Aeneas, the fall of Troy and the founding of Rome, in a new plain-English prose translation with Dryden's beside it. Beta.
+- [The Prince, Niccolò Machiavelli](https://books.sandiegotech.org/the-prince/): Machiavelli's short handbook on winning and keeping power, in a new plain-English translation that keeps the word virtù. Marriott's beside it. Beta.
+- [The Analects, Confucius](https://books.sandiegotech.org/analects/): The sayings of Confucius on learning, ritual and becoming fully human, in a new plain-English translation with Legge's version beside it. Beta.
+- [The Tao Te Ching, Laozi](https://books.sandiegotech.org/tao-te-ching/): Laozi's eighty-one chapters on the Way and the power that works by yielding, in a new plain-English translation with Legge's beside it. Beta.
+- [The Dhammapada](https://books.sandiegotech.org/dhammapada/): The Buddha's verses on the mind, craving and the path, in a new plain-English translation that follows the Pali, with Müller's beside it. Beta.
+- [The Bhagavad Gita](https://books.sandiegotech.org/bhagavad-gita/): Krishna's teaching to Arjuna on duty, devotion and acting without clinging to results, in new plain-English prose with Arnold's verse beside it. Beta.
+- [The Epic of Gilgamesh](https://books.sandiegotech.org/gilgamesh/): The oldest epic: Gilgamesh, Enkidu and the search for a way not to die. A new plain-English rendering of the eleven tablets. Beta.
+- [Nicomachean Ethics, Aristotle](https://books.sandiegotech.org/nicomachean-ethics/): Aristotle on happiness, virtue, friendship and the good life, in a new plain-English translation with one word for each key term. Beta.
+- [Confessions, Saint Augustine](https://books.sandiegotech.org/confessions/): Augustine's account of his restless youth and conversion, and of memory and time, in a new plain-English translation with Pusey's beside it. Beta.
+- [The Divine Comedy, Dante Alighieri](https://books.sandiegotech.org/divine-comedy/): Dante's journey through Hell, Purgatory and Paradise, all 100 cantos, in a new plain-English translation set tercet by tercet. Beta.
+- [Hamlet, William Shakespeare](https://books.sandiegotech.org/hamlet/): Shakespeare's tragedy with its verse and famous lines kept, and only dead words and tangled grammar cleared. A companion to the original. Beta.
+- [The Gospel of Mark](https://books.sandiegotech.org/mark/): The earliest Gospel in a new plain-English translation that keeps Mark's speed, his repeated "right away" and his abrupt ending. Beta.
+- [Genesis](https://books.sandiegotech.org/genesis/): Creation, the flood, Abraham and Joseph, in a new plain-English translation that keeps the Hebrew's refrains, with the King James beside it. Beta.
+- [Apology, Crito & Phaedo, Plato](https://books.sandiegotech.org/apology-crito-phaedo/): Plato's three dialogues on the trial and death of Socrates, in a new plain-English translation made from the Greek, with Jowett's beside it. Beta.
+- [The Art of War, Sun Tzu](https://books.sandiegotech.org/the-art-of-war/): Sun Tzu's thirteen chapters on winning at the least cost, in a new plain-English translation made from the Chinese, with Giles's beside it. Beta.
+- [The Golden Sayings, Epictetus](https://books.sandiegotech.org/golden-sayings/): Crossley's selection of Epictetus in a new plain-English edition made from the Greek, with his 1903 translation beside it. Beta.
 
 ## The Institute
 
@@ -44,7 +48,9 @@ The Lectio editions are licensed CC BY-NC 4.0. Content here may be used to answe
 ## Optional
 
 - [Lectio, full text of these pages](https://sandiegotech.org/llms-full.txt): the overview, the mission and every edition page as one Markdown file
-- [Editions as data](https://sandiegotech.org/lectio/editions.json): each edition's public record as JSON
-- [Feed](https://sandiegotech.org/lectio/feed.xml): new and revised editions, as Atom
+- [Editions as data](https://books.sandiegotech.org/editions.json): each edition's public record as JSON
+- [Catalog](https://books.sandiegotech.org/catalog.json): every book with its pack, size and fingerprint
+- [Feed](https://books.sandiegotech.org/feed.xml): new and revised editions, as Atom
+- Each edition page has a translation page under translation/ with every recorded difference and the review
 - The whole text of every edition is on the web, one page per book or chapter, listed under Read it on each edition page and under text in its edition.json
 - Every Lectio page has a Markdown twin at the same address with index.md added

@@ -121,6 +121,26 @@ Resources:
             };
           }
 
+          // The Lectio editions moved to their own host on 2026-12-26: every
+          // book's pages, its files, the feed and the data. What stays here is
+          // the page about the project (/lectio/), the mission page, and the
+          // few files those two use. Anything else under /lectio/ is sent to
+          // the same path on the books host, so old links and search results
+          // still arrive.
+          if (uri.indexOf('/lectio/') === 0) {
+            var rest = uri.substring(8);
+            var first = rest.split('/')[0];
+            var KEEP = ['', 'index.html', 'index.md', 'mission', 'covers', 'share.jpg', 'lectio.css',
+                        'meditations-lectio-edition-beta.pdf'];
+            if (KEEP.indexOf(first) === -1) {
+              return {
+                statusCode: 301,
+                statusDescription: 'Moved Permanently',
+                headers: { location: { value: 'https://books.sandiegotech.org/' + rest } }
+              };
+            }
+          }
+
           if (uri.endsWith('/')) {
             request.uri = uri + 'index.html';
             return request;
