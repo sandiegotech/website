@@ -358,7 +358,7 @@ The Lectio Edition gives the twelve books in plain current English, with nothing
 
 ## How it begins.
 
-> **Book I · What I Learned, and From Whom**
+> **Book I**
 
 > From my grandfather Verus, I learned to be good-natured and to keep my temper under control.
 
@@ -380,7 +380,7 @@ All 12 books, free, one page each. It is the same text the app reads, and it is 
 
 [Start at Book I](https://sandiegotech.org/meditations/book-1/)
 
-1. [Book I](https://sandiegotech.org/meditations/book-1/) What I Learned, and From Whom
+1. [Book I](https://sandiegotech.org/meditations/book-1/)
 2. [Book II](https://sandiegotech.org/meditations/book-2/)
 3. [Book III](https://sandiegotech.org/meditations/book-3/)
 4. [Book IV](https://sandiegotech.org/meditations/book-4/)
@@ -540,7 +540,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://sandiegotech.org/meditations/meditations.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://sandiegotech.org/meditations/meditations.txt) 229 KB
 - [Markdown, the whole edition in one file](https://sandiegotech.org/meditations/meditations.md) 229 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/meditations-73bee31c5eda.zip) 1.4 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://sandiegotech.org/packs/meditations-ba7870f01139.zip) 1.4 MB
 - [This edition's record as data](https://sandiegotech.org/meditations/edition.json)
 - [Every fix from the review, as data](https://sandiegotech.org/meditations/fixes.json)
 
