@@ -2112,7 +2112,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/tao-te-ching/tao-te-ching.epub) 1.0 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/tao-te-ching/tao-te-ching.txt) 47 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/tao-te-ching/tao-te-ching.md) 47 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/tao-te-ching-11f30f0fd860.zip) 1.1 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/tao-te-ching-fecf448a100d.zip) 1.1 MB
 - [This edition's record as data](https://books.sandiegotech.org/tao-te-ching/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/tao-te-ching/fixes.json)
 
@@ -2329,7 +2329,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/dhammapada/dhammapada.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/dhammapada/dhammapada.txt) 66 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/dhammapada/dhammapada.md) 66 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/dhammapada-671536a76578.zip) 1.1 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/dhammapada-c72cbc69391c.zip) 1.1 MB
 - [This edition's record as data](https://books.sandiegotech.org/dhammapada/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/dhammapada/fixes.json)
 
@@ -2532,7 +2532,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/bhagavad-gita/bhagavad-gita.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/bhagavad-gita/bhagavad-gita.txt) 110 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/bhagavad-gita/bhagavad-gita.md) 110 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/bhagavad-gita-7738bb430192.zip) 1.2 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/bhagavad-gita-c97202d48bf0.zip) 1.2 MB
 - [This edition's record as data](https://books.sandiegotech.org/bhagavad-gita/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/bhagavad-gita/fixes.json)
 
@@ -3936,7 +3936,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/mark/mark.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/mark/mark.txt) 74 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/mark/mark.md) 74 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/mark-9c3d85ab50a3.zip) 1.1 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/mark-6f37c81e75bc.zip) 1.1 MB
 - [This edition's record as data](https://books.sandiegotech.org/mark/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/mark/fixes.json)
 
@@ -4181,7 +4181,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/genesis/genesis.epub) 1.0 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/genesis/genesis.txt) 191 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/genesis/genesis.md) 191 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/genesis-ecc25291e7ec.zip) 1.1 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/genesis-276c2d468315.zip) 1.1 MB
 - [This edition's record as data](https://books.sandiegotech.org/genesis/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/genesis/fixes.json)
 
@@ -4386,7 +4386,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.txt) 241 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/apology-crito-phaedo/apology-crito-phaedo.md) 241 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/apology-crito-phaedo-2bda102f475f.zip) 1.2 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/apology-crito-phaedo-42c490f8bdb3.zip) 1.2 MB
 - [This edition's record as data](https://books.sandiegotech.org/apology-crito-phaedo/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/apology-crito-phaedo/fixes.json)
 
@@ -4605,7 +4605,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/the-art-of-war/the-art-of-war.epub) 1.0 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/the-art-of-war/the-art-of-war.txt) 46 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/the-art-of-war/the-art-of-war.md) 46 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/the-art-of-war-73471cfe22da.zip) 1.1 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/the-art-of-war-db7e570a94c2.zip) 1.1 MB
 - [This edition's record as data](https://books.sandiegotech.org/the-art-of-war/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/the-art-of-war/fixes.json)
 
@@ -4813,7 +4813,7 @@ Each file is made from the bundle the app reads, so it carries this revision and
 - [EPUB, for a reading app or an e-reader](https://books.sandiegotech.org/golden-sayings/golden-sayings.epub) 1.1 MB
 - [Plain text, the whole edition in one file](https://books.sandiegotech.org/golden-sayings/golden-sayings.txt) 123 KB
 - [Markdown, the whole edition in one file](https://books.sandiegotech.org/golden-sayings/golden-sayings.md) 123 KB
-- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/golden-sayings-0b6ad803a5fb.zip) 1.2 MB
+- [The pack the app reads: every edition of this work, its notes and cover](https://books.sandiegotech.org/packs/golden-sayings-44e62df736ca.zip) 1.2 MB
 - [This edition's record as data](https://books.sandiegotech.org/golden-sayings/edition.json)
 - [Every fix from the review, as data](https://books.sandiegotech.org/golden-sayings/fixes.json)
 
