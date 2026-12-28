@@ -29,6 +29,12 @@ if [ "${1:-}" != "--site" ]; then
       CertificateArn="$CERT_ARN"
 fi
 
+# Before anything is published: every image, stylesheet and script a page
+# asks for must be a file this site serves itself. Stops the deploy (set -e)
+# and names each bad reference. See check_assets.py for the two failure modes.
+echo "→ Checking image, stylesheet and script references"
+python3 ./check_assets.py
+
 # Derived from disk rather than maintained by hand: a page added without a
 # sitemap entry, or edited without touching its lastmod, would otherwise ship
 # a sitemap that disagrees with the site. Both had happened.
